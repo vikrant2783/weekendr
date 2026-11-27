@@ -909,8 +909,8 @@ body{font-family:'DM Sans',sans-serif;background:#EDF5F0;min-height:100vh;}
   <div class="fs" style="margin-bottom:24px;">
     <div class="fs-tt" data-i18n="fs_who">Who's Going?</div>
     <div class="fs-sel" id="sPeople">
-      <div class="fs-opt on" onclick="selSurprisePpl(this,'1')">🙋 <span data-i18n="ppl_solo">Solo</span></div>
-      <div class="fs-opt" onclick="selSurprisePpl(this,'2')">👫 <span data-i18n="ppl_couple">Couple</span></div>
+      <div class="fs-opt" onclick="selSurprisePpl(this,'1')">🙋 <span data-i18n="ppl_solo">Solo</span></div>
+      <div class="fs-opt on" onclick="selSurprisePpl(this,'2')">👫 <span data-i18n="ppl_couple">Couple</span></div>
       <div class="fs-opt" onclick="selSurprisePpl(this,'4')">👨‍👩‍👧 <span data-i18n="ppl_family">Family</span></div>
       <div class="fs-opt" onclick="selSurprisePpl(this,'6')">👥 <span data-i18n="ppl_group">Group</span></div>
     </div>
@@ -948,8 +948,8 @@ body{font-family:'DM Sans',sans-serif;background:#EDF5F0;min-height:100vh;}
   <div class="fs">
     <div class="fs-tt" data-i18n="fs_who">Who's Going?</div>
     <div class="fs-sel" id="ePeople">
-      <div class="fs-opt on" onclick="selOpt('ePeople',this,'1')">🙋 <span data-i18n="ppl_solo">Solo</span></div>
-      <div class="fs-opt" onclick="selOpt('ePeople',this,'2')">👫 <span data-i18n="ppl_couple">Couple</span></div>
+      <div class="fs-opt" onclick="selOpt('ePeople',this,'1')">🙋 <span data-i18n="ppl_solo">Solo</span></div>
+      <div class="fs-opt on" onclick="selOpt('ePeople',this,'2')">👫 <span data-i18n="ppl_couple">Couple</span></div>
       <div class="fs-opt" onclick="selOpt('ePeople',this,'4')">👨‍👩‍👧 <span data-i18n="ppl_family">Family</span></div>
       <div class="fs-opt" onclick="selOpt('ePeople',this,'6')">&#127881; <span data-i18n="ppl_group6">Group (6)</span></div>
       <div class="fs-opt" onclick="selOpt('ePeople',this,'8')">&#128101; <span data-i18n="ppl_group8">Group (8)</span></div>
@@ -1168,7 +1168,7 @@ function applyLang(){
 }
 // Short reusable labels for dynamically-built results HTML
 var RTXT={
-  en:{unique_stays:'Unique Stays',rv_hdr:'RV Options',rv_resort:'RV Resort',rv_park:'RV Park',rv_camp:'RV Camping',group_hdr:'Group Weekend',group_people:'people',group_per_person:'per person',group_book_hotel:'Book Hotels',group_venue:'Find Venue',group_activities:'Group Activities',deal_hdr:'Where to Stay',deal_off:' off',deal_book:'Book ↗',share_cta_title:'Save this weekend',share_cta_sub:'Tap to download a shareable card',share_send:'\ud83d\udce4 Send',share_download:'\u2b07\ufe0f Save Image',value_score:'VALUE SCORE',why_title:'Why this destination',why_budget:'Fits your budget',why_close:'Quick drive away',why_activities:'Lots to do',why_scenic:'Beautiful scenery',why_value:'Great value',why_romantic:'Perfect for couples',why_curated:'Hand-picked for you',budget_est:'\ud83d\udcb0 Estimated Budget',bb_stay:'Stay',bb_gas:'Gas',bb_food:'Food',bb_activities:'Activities',bb_total:'Total',open_maps:'Open in Google Maps',where_stay:'WHERE TO STAY',hotels:'Hotels',hotel_desc:'Booking.com · cheapest first',budget:'Budget',mid:'Mid',premium:'Premium',top_picks:'TOP PICKS',bookable:'BOOKABLE ACTIVITIES',book:'Book ↗',visit:'Visit ↗',local_events:'LOCAL EVENTS',join:'Join',guided_tour:'Viator · Guided Tour',local_weekend:'Local Weekend',insider_weekend:' Insider Weekend',local_guide:'Local Guide',hotels_acts_events:'Hotels · Activities · Events · Itinerary · ',
+  en:{ai_matched:'Got it! Tap \u2192 to see results: ',unique_stays:'Unique Stays',rv_hdr:'RV Options',rv_resort:'RV Resort',rv_park:'RV Park',rv_camp:'RV Camping',group_hdr:'Group Weekend',group_people:'people',group_per_person:'per person',group_book_hotel:'Book Hotels',group_venue:'Find Venue',group_activities:'Group Activities',deal_hdr:'Where to Stay',deal_off:' off',deal_book:'Book ↗',share_cta_title:'Save this weekend',share_cta_sub:'Tap to download a shareable card',share_send:'\ud83d\udce4 Send',share_download:'\u2b07\ufe0f Save Image',value_score:'VALUE SCORE',why_title:'Why this destination',why_budget:'Fits your budget',why_close:'Quick drive away',why_activities:'Lots to do',why_scenic:'Beautiful scenery',why_value:'Great value',why_romantic:'Perfect for couples',why_curated:'Hand-picked for you',budget_est:'\ud83d\udcb0 Estimated Budget',bb_stay:'Stay',bb_gas:'Gas',bb_food:'Food',bb_activities:'Activities',bb_total:'Total',open_maps:'Open in Google Maps',where_stay:'WHERE TO STAY',hotels:'Hotels',hotel_desc:'Booking.com · cheapest first',budget:'Budget',mid:'Mid',premium:'Premium',top_picks:'TOP PICKS',bookable:'BOOKABLE ACTIVITIES',book:'Book ↗',visit:'Visit ↗',local_events:'LOCAL EVENTS',join:'Join',guided_tour:'Viator · Guided Tour',local_weekend:'Local Weekend',insider_weekend:' Insider Weekend',local_guide:'Local Guide',hotels_acts_events:'Hotels · Activities · Events · Itinerary · ',
     stay_treehouse:'Treehouse',stay_treehouse_d:'Treetop escape with mountain views',
     stay_mtncabin:'Mountain Cabin',stay_mtncabin_d:'Cozy cabin near trails and peaks',
     stay_mtncabin_d2:'Cozy cabin near trails & nature',
@@ -1199,7 +1199,7 @@ var RTXT={
     surprise_title:'Your Surprise Picks',surprise_eyebrow:'✨ Hand-picked hidden gems',
     surprise_sub_one:'Your one hidden gem this weekend',surprise_sub_two:'Two hidden gems, just for you',
     surprise_label:'HIDDEN GEM'},
-  es:{unique_stays:'Alojamientos Únicos',group_hdr:'Fin de Semana Grupal',group_people:'personas',group_per_person:'por persona',group_book_hotel:'Reservar Hoteles',group_venue:'Buscar Lugar',group_activities:'Actividades Grupales',deal_hdr:'Dónde Quedarse',deal_off:'% descuento',deal_book:'Reservar ↗',share_cta_title:'Guarda este finde',share_cta_sub:'Toca para descargar una tarjeta',share_send:'\ud83d\udce4 Enviar',share_download:'\u2b07\ufe0f Guardar',value_score:'PUNTUACI\u00d3N',why_title:'Por qu\u00e9 este destino',why_budget:'Se ajusta a tu presupuesto',why_close:'Manejo corto',why_activities:'Mucho que hacer',why_scenic:'Paisajes hermosos',why_value:'Excelente relaci\u00f3n calidad-precio',why_romantic:'Perfecto para parejas',why_curated:'Elegido especialmente para ti',budget_est:'\ud83d\udcb0 Presupuesto Estimado',bb_stay:'Hospedaje',bb_gas:'Gasolina',bb_food:'Comida',bb_activities:'Actividades',bb_total:'Total',open_maps:'Abrir en Google Maps',where_stay:'DÓNDE QUEDARTE',hotels:'Hoteles',hotel_desc:'Booking.com · más barato primero',budget:'Económico',mid:'Medio',premium:'Premium',top_picks:'LO MEJOR',bookable:'ACTIVIDADES RESERVABLES',book:'Reservar ↗',visit:'Visitar ↗',local_events:'EVENTOS LOCALES',join:'Unirme',guided_tour:'Viator · Tour Guiado',local_weekend:'Fin de Semana Local',insider_weekend:' Guía de Insider',local_guide:'Guía Local',hotels_acts_events:'Hoteles · Actividades · Eventos · Itinerario · ',
+  es:{ai_matched:'\u00a1Listo! Toca \u2192 para ver resultados: ',unique_stays:'Alojamientos Únicos',group_hdr:'Fin de Semana Grupal',group_people:'personas',group_per_person:'por persona',group_book_hotel:'Reservar Hoteles',group_venue:'Buscar Lugar',group_activities:'Actividades Grupales',deal_hdr:'Dónde Quedarse',deal_off:'% descuento',deal_book:'Reservar ↗',share_cta_title:'Guarda este finde',share_cta_sub:'Toca para descargar una tarjeta',share_send:'\ud83d\udce4 Enviar',share_download:'\u2b07\ufe0f Guardar',value_score:'PUNTUACI\u00d3N',why_title:'Por qu\u00e9 este destino',why_budget:'Se ajusta a tu presupuesto',why_close:'Manejo corto',why_activities:'Mucho que hacer',why_scenic:'Paisajes hermosos',why_value:'Excelente relaci\u00f3n calidad-precio',why_romantic:'Perfecto para parejas',why_curated:'Elegido especialmente para ti',budget_est:'\ud83d\udcb0 Presupuesto Estimado',bb_stay:'Hospedaje',bb_gas:'Gasolina',bb_food:'Comida',bb_activities:'Actividades',bb_total:'Total',open_maps:'Abrir en Google Maps',where_stay:'DÓNDE QUEDARTE',hotels:'Hoteles',hotel_desc:'Booking.com · más barato primero',budget:'Económico',mid:'Medio',premium:'Premium',top_picks:'LO MEJOR',bookable:'ACTIVIDADES RESERVABLES',book:'Reservar ↗',visit:'Visitar ↗',local_events:'EVENTOS LOCALES',join:'Unirme',guided_tour:'Viator · Tour Guiado',local_weekend:'Fin de Semana Local',insider_weekend:' Guía de Insider',local_guide:'Guía Local',hotels_acts_events:'Hoteles · Actividades · Eventos · Itinerario · ',
     stay_treehouse:'Casa del Árbol',stay_treehouse_d:'Escape entre copas con vistas a la montaña',
     stay_mtncabin:'Cabaña de Montaña',stay_mtncabin_d:'Cabaña acogedora cerca de senderos y picos',
     stay_mtncabin_d2:'Cabaña acogedora cerca de senderos y naturaleza',
@@ -2245,13 +2245,14 @@ function goMode(){
 }
 
 function goSurprise(){
+  if((typeof selCorporate!=='undefined'&&selCorporate)||parseInt(selPeople)>=10){selPeople='2';selCorporate=false;var _sp=document.getElementById('sPeople');if(_sp){var _o=_sp.querySelectorAll('.fs-opt');for(var i=0;i<_o.length;i++)_o[i].className='fs-opt';if(_o[1])_o[1].className='fs-opt on';}}
   var sc=document.getElementById('sCity');
   if(sc&&selCity)sc.value=selCity.name;
   show('surpriseScreen');
 }
 
 function selSurprisePpl(el,val){
-  selPeople=val;
+  selPeople=val;selCorporate=(parseInt(val)>=10);
   var opts=document.getElementById('sPeople').querySelectorAll('.fs-opt');
   for(var i=0;i<opts.length;i++)opts[i].className='fs-opt';
   el.className='fs-opt on';
@@ -2867,6 +2868,7 @@ function showPersonality(){
   setTimeout(function(){el.classList.add('pc-show');},30);
 }
 function startRoulette(){
+  if((typeof selCorporate!=='undefined'&&selCorporate)||parseInt(selPeople)>=10){selPeople='2';selCorporate=false;}
   if(!selCity){var ci=document.getElementById('homeCity');if(ci){ci.style.borderColor='#e05a2b';ci.focus();setTimeout(function(){ci.style.borderColor='#C8E4D4';},1500);}return;}
   var all=(typeof DESTS!=='undefined'&&DESTS[selCity.code])?DESTS[selCity.code].slice():[];
   for(var i=all.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1));var t=all[i];all[i]=all[j];all[j]=t;}
@@ -2899,6 +2901,7 @@ function rouletteGo(){
   },350);
 }
 function startBattle(){
+  if((typeof selCorporate!=='undefined'&&selCorporate)||parseInt(selPeople)>=10){selPeople='2';selCorporate=false;}
   if(!selCity){var ci=document.getElementById('homeCity');if(ci){ci.style.borderColor='#e05a2b';ci.focus();setTimeout(function(){ci.style.borderColor='#C8E4D4';},1500);}return;}
   var all=(typeof DESTS!=='undefined'&&DESTS[selCity.code])?DESTS[selCity.code].slice():[];
   if(all.length<2)return;
