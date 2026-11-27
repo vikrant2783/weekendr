@@ -2990,7 +2990,7 @@ function _renderBattle(d1,d2){
   }
   var winnerD=(v[0]>v[1])?d1:(v[1]>v[0]?d2:null);
   var tieMsg=voted&&v[0]===v[1];
-  el.innerHTML='<div class="battle-title">WHERE WOULD YOU GO?</div>'
+  el.innerHTML=(_battleShared?'<div style="text-align:center;font-size:0.78rem;color:#2D8C6A;font-weight:700;margin-bottom:8px">\u{1F5F3}\uFE0F A friend shared this face-off with you \u2014 cast your vote!</div>':'')+'<div class="battle-title">WHERE WOULD YOU GO?</div>'
     +'<div class="battle-row">'+cardHtml(d1,0)+'<div class="vs-circle">VS</div>'+cardHtml(d2,1)+'</div>'
     +(voted
       ?('<div class="battle-result-box">'
@@ -3000,9 +3000,11 @@ function _renderBattle(d1,d2){
         +'<div class="br-actions">'
         +(winnerD?('<button class="br-book-btn" data-url="'+bookUrl(winnerD)+'" onclick="goTo(this.dataset.url)">🏨 Book '+winnerD.n+'</button>'):'')
         +'<button class="br-share-btn" onclick="generateShareCard()">📸 Share</button>'
-        +'</div></div>')
+        +'</div><div style="font-size:0.66rem;color:#88a898;margin-top:8px">Votes counted on this device \u2014 share the battle to poll your whole group</div></div>')
       :'<div class="battle-hint">Tap to cast your vote 👇</div>')
-    +'<button class="battle-next" onclick="startBattle()">⚡ New Battle</button>';
+    +'<button class="battle-next" onclick="startBattle()">⚡ New Battle</button>'
+    +'<button class="battle-next" style="background:#25D366;color:#fff;margin-left:8px" onclick="shareBattleWA()">🗳️ Ask friends on WhatsApp</button>'
+    +(_battleShared&&voted?'<button class="battle-next" style="background:#128C7E;color:#fff;margin-left:8px" onclick="sendVoteBackWA()">📲 Send my vote back</button>':'');
   el._d1=d1;el._d2=d2;
 }
 function castVote(key,side){
@@ -3011,6 +3013,27 @@ function castVote(key,side){
   _battleVotes[key][side]++;
   var el=document.getElementById('battleContainer');
   if(el&&el._d1)_renderBattle(el._d1,el._d2);
+}
+var _battleShared=false;
+function _destSlug(n){return (n||'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/^-+|-+$/g,'');}
+function battleShareUrl(){
+  var el=document.getElementById('battleContainer');
+  if(!el||!el._d1||!el._d2||!selCity)return 'https://wkndo.com/';
+  return 'https://wkndo.com/?battle='+selCity.code+'~'+_destSlug(el._d1.n)+'~'+_destSlug(el._d2.n);
+}
+function shareBattleWA(){
+  var el=document.getElementById('battleContainer');
+  if(!el||!el._d1||!el._d2)return;
+  var txt='\u{1F5F3}\uFE0F Weekend Battle: '+el._d1.n+' vs '+el._d2.n+' \u2014 which one wins your vote?\nTap, vote, and send it back \ud83d\udc47\n'+battleShareUrl();
+  window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank');
+}
+function sendVoteBackWA(){
+  var el=document.getElementById('battleContainer');
+  if(!el||!el._d1||!el._d2)return;
+  var key=el._d1.n+'__vs__'+el._d2.n;var v=_battleVotes[key]||[0,0];
+  var mine=v[0]>v[1]?el._d1.n:(v[1]>v[0]?el._d2.n:null);
+  var txt=mine?('My vote: '+mine+' \ud83c\udfc6\nWeekend Battle \u2014 '+el._d1.n+' vs '+el._d2.n+'\nVote here \ud83d\udc47\n'+battleShareUrl()):battleShareUrl();
+  window.open('https://wa.me/?text='+encodeURIComponent(txt),'_blank');
 }
 
 function closePersonality(){var c=document.getElementById('personalityCard');if(c)c.remove();}
@@ -3754,6 +3777,19 @@ buildHomeStrip();
 (function(){
   try{
     var qp=new URLSearchParams(window.location.search);
+    var battleParam=qp.get('battle');
+    if(battleParam){
+      var bp=battleParam.split('~');
+      if(bp.length===3){
+        var bc=CITIES.find(function(c){return c.code===bp[0].toLowerCase();});
+        if(bc){
+          pickCity(bc.code,bc.name+', '+bc.state,bc.icon);
+          var bd=getDests(bc.code),f1=null,f2=null;
+          for(var bi=0;bi<bd.length;bi++){var sg=_destSlug(bd[bi].n);if(sg===bp[1])f1=bd[bi];if(sg===bp[2])f2=bd[bi];}
+          if(f1&&f2){_battleShared=true;setTimeout(function(){show('battleScreen');_renderBattle(f1,f2);},80);return;}
+        }
+      }
+    }
     var cityParam=qp.get('city');
     if(cityParam){
       var match=CITIES.find(function(c){return c.code===cityParam.toLowerCase();});
