@@ -721,7 +721,7 @@ body{font-family:'DM Sans',sans-serif;background:#EDF5F0;min-height:100vh;}
   <div class="trust-bar">
     <span class="trust-item">&#127775; 12,000+ weekends planned</span>
     <span class="trust-dot">&middot;</span>
-    <span class="trust-item">Real prices from Booking &amp; Viator</span>
+    <span class="trust-item">Live prices on Booking &amp; Viator</span>
     <span class="trust-dot">&middot;</span>
     <span class="trust-item">No signup needed</span>
   </div>
@@ -812,7 +812,7 @@ body{font-family:'DM Sans',sans-serif;background:#EDF5F0;min-height:100vh;}
 <div class="wftr">
   <div class="wftr-lg">wkndo<b>.</b></div>
   <div class="wftr-tg" data-i18n="ftr_tagline">Your Weekend Getaway</div>
-  <p data-i18n="ftr_p1">Real prices &middot; Cheapest first &middot; Always free<br>We earn a small commission if you book &mdash; you never pay extra.</p>
+  <p data-i18n="ftr_p1">Live prices &middot; Cheapest first &middot; Always free<br>We earn a small commission if you book &mdash; you never pay extra.</p>
   <p style="margin-top:14px;font-style:italic;color:#a8c9b8;" data-i18n="ftr_human">Built by a couple of people who kept over-planning their own weekends &mdash; so we built this instead. 🌿</p>
   <div style="margin-top:22px;padding-top:18px;border-top:1px solid #C8E4D4;font-size:0.7rem;line-height:2.1;color:#88a898;">
     <div style="font-weight:700;color:#4a8a68;margin-bottom:6px;letter-spacing:0.05em;text-transform:uppercase;font-size:0.62rem;">Popular Weekend Trips</div>
@@ -1057,7 +1057,7 @@ var I18N={
     free_pill:'Free Forever &middot; No Signup',
     ftr_caption:'Escape · Explore · or Be Surprised',
     ftr_tagline:'Your Weekend Getaway',
-    ftr_p1:'Real prices &middot; Cheapest first &middot; Always free<br>We earn a small commission if you book &mdash; you never pay extra.',
+    ftr_p1:'Live prices &middot; Cheapest first &middot; Always free<br>We earn a small commission if you book &mdash; you never pay extra.',
     ftr_human:'Built by a couple of people who kept over-planning their own weekends &mdash; so we built this instead. 🌿',
     mode_greet:'How do you want to spend<br>your weekend?',
     mode_sub:"You've already done the hard part — now pick your adventure.",
@@ -1755,7 +1755,8 @@ function formatEvDate(d){
 function getCuratedVenues(destName){
   var n=(destName||'').toLowerCase();
   var V={
-    'key largo':[{name:'John Pennekamp Coral Reef State Park',category:'Nature',address:'102601 Overseas Hwy, Key Largo, FL',rating:4.8,price:'$',url:'https://www.floridastateparks.org/pennekamp',hours:'Daily 8am-sunset'},{name:'Caribbean Club Bar',category:'Bar',address:'104080 Overseas Hwy, Key Largo, FL',rating:4.6,price:'$',url:'https://maps.google.com/?q=Caribbean+Club+Key+Largo',hours:'Daily 7am-2am'},{name:'Key Largo Fisheries',category:'Seafood Market',address:'1313 Ocean Bay Dr, Key Largo, FL',rating:4.7,price:'$$',url:'https://maps.google.com/?q=Key+Largo+Fisheries',hours:'Mon-Sat 8am-6pm'}],
+    'key largo':[{name:'John Pennekamp Coral Reef State Park',category:'Nature',address:'102601 Overseas Hwy, Key Largo, FL',rating:4.8,price:'$',url:'https://maps.google.com/?q=John+Pennekamp+Coral+Reef+State+Park',hours:'Daily 8am-sunset'},{name:'Caribbean Club Bar',category:'Bar',address:'104080 Overseas Hwy, Key Largo, FL',rating:4.6,price:'$',url:'https://maps.google.com/?q=Caribbean+Club+Key+Largo',hours:'Daily 7am-2am'},{name:'Key Largo Fisheries',category:'Seafood Market',address:'1313 Ocean Bay Dr, Key Largo, FL',rating:4.7,price:'$$',url:'https://maps.google.com/?q=Key+Largo+Fisheries',hours:'Mon-Sat 8am-6pm'}],
+    'key west':[{name:'Ernest Hemingway Home and Museum',category:'Museum',address:'907 Whitehead St, Key West, FL',rating:4.8,price:'$$',url:'https://maps.google.com/?q=Hemingway+Home+Key+West',hours:'Daily 9am-5pm'},{name:'Mallory Square Sunset Celebration',category:'Landmark',address:'400 Wall St, Key West, FL',rating:4.7,price:'Free',url:'https://maps.google.com/?q=Mallory+Square+Key+West',hours:'Nightly at sunset'},{name:'Southernmost Point Buoy',category:'Landmark',address:'Whitehead St & South St, Key West, FL',rating:4.6,price:'Free',url:'https://maps.google.com/?q=Southernmost+Point+Key+West',hours:'Daily 24hrs'}],
     'naples':[{name:'Naples Pier',category:'Landmark',address:'12th Ave S, Naples, FL',rating:4.9,price:'Free',url:'https://maps.google.com/?q=Naples+Pier+Florida',hours:'Daily 24hrs'},{name:'5th Avenue South',category:'Dining & Shopping',address:'5th Ave S, Naples, FL',rating:4.7,price:'$$',url:'https://maps.google.com/?q=5th+Avenue+South+Naples',hours:'Daily 10am-10pm'},{name:'Clam Pass Beach',category:'Beach',address:'470 Seagate Dr, Naples, FL',rating:4.8,price:'Free',url:'https://maps.google.com/?q=Clam+Pass+Beach+Naples',hours:'Daily 8am-sunset'}],
     'tampa':[{name:'Armature Works',category:'Food Hall',address:'1910 N Ola Ave, Tampa, FL',rating:4.7,price:'$$',url:'https://www.armatureworks.com',hours:'Mon-Thu 11am-10pm'},{name:'Tampa Riverwalk',category:'Waterfront',address:'Tampa Riverwalk, Tampa, FL',rating:4.8,price:'Free',url:'https://maps.google.com/?q=Tampa+Riverwalk',hours:'Open 24hrs'},{name:'Ybor City',category:'Historic District',address:'Ybor City, Tampa, FL',rating:4.6,price:'Free',url:'https://maps.google.com/?q=Ybor+City+Tampa',hours:'Nightly from 9pm'}],
     'orlando':[{name:'Disney Springs',category:'Entertainment',address:'1486 Buena Vista Dr, Orlando, FL',rating:4.7,price:'Free entry',url:'https://www.disneysprings.com',hours:'Daily 10am-11pm'},{name:'ICON Park',category:'Attractions',address:'8375 International Dr, Orlando, FL',rating:4.5,price:'$$',url:'https://iconparkorlando.com',hours:'Daily 10am-midnight'},{name:'Lake Eola Park',category:'Park',address:'195 N Rosalind Ave, Orlando, FL',rating:4.8,price:'Free',url:'https://maps.google.com/?q=Lake+Eola+Park+Orlando',hours:'Daily 6am-midnight'}],
@@ -2431,8 +2432,9 @@ function _budgetBreakdown(d,nights,peopleCount){
   var cars=Math.ceil(peopleCount/5);
   var gas=Math.round(d.dr*16*cars);
   var food=Math.round(35*peopleCount*nights*0.75);
-  var actBase=d.acts&&d.acts.length?parseInt(String(d.acts[0].price).replace(/[^\d]/g,''))||25:25;
-  var activities=Math.round(actBase*Math.min(peopleCount,20));
+  var _actPrices=(d.acts||[]).map(function(a){return parseInt(String(a.price||'').replace(/[^\d]/g,''))||0;}).filter(function(x){return x>0;}).sort(function(a,b){return a-b;});
+  var _actSum=_actPrices.slice(0,2).reduce(function(s2,x){return s2+x;},0);
+  var activities=Math.round(_actSum*Math.min(peopleCount,20));
   var total=hotel+gas+food+activities;
   return {hotel:hotel,gas:gas,food:food,activities:activities,total:total,rooms:rooms,cars:cars};
 }
@@ -2556,15 +2558,9 @@ function buildDestCard(d,wk,isIndia,accent){
           var _rvLocE=encodeURIComponent(_rvLoc);
           var _rvLocP=d.n.replace(/ /g,'+')+'%2C+'+d.st.replace(/ /g,'+');
           var _rvGL=(_rCi?_rCi+' · '+_rvPpl+' guests':_rvLoc);
-          var _u1='https://rvshare.com/search?location='+_rvLocP
-            +(wk.ci?'&start='+_rCi:'')
-            +(wk.co?'&end='+_rCo:'')
-            +'&sleeps='+_rvPpl;
-          var _u2='https://www.hipcamp.com/en-US/search?q='+encodeURIComponent(d.n+' '+d.st)
-            +(wk.ci?'&arrive='+wk.ci:'')
-            +(wk.co?'&depart='+wk.co:'')
-            +'&adults='+_rvPpl;
-          var _u3='https://thedyrt.com/search?location='+_rvLocE;
+          var _u1='https://www.rvshare.com/rv-rental?location='+_rvLocE;
+          var _u2='https://www.hipcamp.com/en-US/search?q='+encodeURIComponent(d.n+' '+d.st);
+          var _u3='https://thedyrt.com/search?q='+_rvLocE;
           html+='<div class="rv-section">';
           html+='<div class="rv-section-hdr">🛻 RV Stays Near '+d.n+'</div>';
           html+='<div class="rv-grid">';
@@ -2709,12 +2705,13 @@ function buildDestCard(d,wk,isIndia,accent){
           if(_seenActs[a.name])continue;
           _seenActs[a.name]=true;_actCount++;
           var aUrl=actUrl(a.name,d.n+(d.st?', '+d.st:''),wk.ci,wk.co);
+          if(a.price&&(String(a.price).toLowerCase()==='free'||String(a.price)==='$0')){aUrl='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(a.name+' '+d.n+' '+d.st);}
           var _aBadge=(_activeVibes.length&&actVibeMatch(a,_activeVibes))?'<span style="background:#2D8C6A;color:#fff;font-size:0.6rem;font-weight:700;padding:2px 7px;border-radius:100px;margin-left:6px;">'+(selLang==='es'?'COINCIDE':'MATCH')+'</span>':'';
           var _isFreeAct=a.price&&(String(a.price).toLowerCase()==='free'||String(a.price)==='$0');
           var _freeBadge=_isFreeAct?'<span style="background:#2D8C6A;color:#fff;font-size:0.6rem;font-weight:700;padding:2px 7px;border-radius:100px;margin-left:6px;">FREE</span>':'';
           html+='<div class="ev-item" data-url="'+aUrl+'" onclick="goTo(this.dataset.url)">'+
             '<div class="ev-left">'+
-              '<div class="ev-cat">&#x1F3AF; '+rt('guided_tour')+_aBadge+_freeBadge+'</div>'+
+              '<div class="ev-cat">&#x1F3AF; '+(_isFreeAct?'Free to visit':rt('guided_tour'))+_aBadge+_freeBadge+'</div>'+
               '<div class="ev-name">'+a.name+'</div>'+
               '<div class="ev-desc-sm">'+a.desc+'</div>'+
             '</div>'+
@@ -2773,7 +2770,7 @@ function buildDestCard(d,wk,isIndia,accent){
           var _gTotal=_gHotel+_gFood+_gAct+_gGas;
           var _gPP=Math.round(_gTotal/_ppl);
           var _gHotelUrl='https://www.booking.com/searchresults.html?ss='+encodeURIComponent(d.n+', '+d.st)+'&checkin='+wk.ci+'&checkout='+wk.co+'&group_adults='+Math.min(_ppl,30)+'&no_rooms='+_gRooms+'&nflt=class%3D3%3Bclass%3D4&order=price&selected_currency=USD';
-          var _gVenueUrl='https://www.peerspace.com/s?query='+encodeURIComponent(d.n+' '+d.st)+'&activity=corporate-retreat&guestCount='+_ppl;
+          var _gVenueUrl='https://www.google.com/maps/search/?api=1&query='+encodeURIComponent('event venues near '+d.n+', '+d.st);
           var _gActUrl='https://www.viator.com/searchResults/all?text='+encodeURIComponent(d.n+' group activities')+'&startDate='+wk.ci+'&pax='+Math.min(_ppl,20);
           html+='<div class="dc-group-box">';
           html+='<div class="dc-group-hdr">\ud83c\udfe2 '+rt('group_hdr')+' ('+_ppl+' '+rt('group_people')+')</div>';
