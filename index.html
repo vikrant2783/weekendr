@@ -2802,14 +2802,14 @@ function buildDestCard(d,wk,isIndia,accent){
 
         html+='</div>'; // close dest-card
         (function(dn,ds,ci,co,evId){
-          fetch('/api/discover',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({cityName:dn,stateName:ds,startDate:ci,endDate:co,vibe:selVibe,lat:getCityLat(dn),lng:getCityLng(dn)})})
+          fetch('/api/events',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({cityName:dn,stateName:ds,startDate:ci,endDate:co,vibe:selVibe,lat:getCityLat(dn),lng:getCityLng(dn)})})
           .then(function(r){return r.json();})
           .then(function(data){
             var el=document.getElementById(evId);if(!el)return;
             var nh='';
-            if(data.events&&data.events.length>0&&!data.eventsFallback){
+            if(data.events&&data.events.length>0){
               nh+='<div class="ev-subhead">\u{1F3AB} '+rt('local_events')+'</div>';
-              data.events.forEach(function(ev){nh+='<div class="ev-item" onclick="goTo(\"'+ev.url+'\")">'+'<div class="ev-left">'+'<div class="ev-cat">'+ev.group+'</div>'+'<div class="ev-name">'+ev.name+'</div>'+'<div class="ev-venue">'+ev.venue+'</div>'+'<div class="ev-date">'+ev.date+'</div>'+'</div>'+'<div class="ev-right"><div class="ev-price">'+ev.price+'</div><button class="ev-book">'+rt('join')+'</button></div></div>';});
+              data.events.forEach(function(ev){nh+='<div class="ev-item" onclick="goTo(\"'+ev.url+'\")">'+'<div class="ev-left">'+'<div class="ev-cat">'+(ev.category||ev.group||'Event')+'</div>'+'<div class="ev-name">'+ev.name+'</div>'+'<div class="ev-venue">'+ev.venue+'</div>'+'<div class="ev-date">'+(typeof formatEvDate==='function'?formatEvDate(ev.date):ev.date)+'</div>'+'</div>'+'<div class="ev-right"><div class="ev-price">'+ev.price+'</div><button class="ev-book">'+rt('join')+'</button></div></div>';});
             }
             if(nh)el.innerHTML=nh;
           }).catch(function(){});
@@ -3224,24 +3224,24 @@ function runLocal(){
     document.getElementById('rBody').innerHTML=html;
     showRes();
 
-    // Load live events async from /api/discover
+    // Load live events async from /api/events
     (function(cn,ci,co,evId){
-      fetch('/api/discover',{method:'POST',
+      fetch('/api/events',{method:'POST',
         headers:{'Content-Type':'application/json'},
         body:JSON.stringify({cityName:cn,startDate:ci,endDate:co,vibe:'all',lat:getCityLat(cn),lng:getCityLng(cn)})
       }).then(function(r){return r.json();})
       .then(function(data){
         var el=document.getElementById(evId);if(!el)return;
         var nh='';
-        if(data.events&&data.events.length>0&&!data.eventsFallback){
+        if(data.events&&data.events.length>0){
           nh+='<div class="ev-subhead">🎫 '+rt('local_events')+'</div>';
           data.events.forEach(function(ev){
             nh+='<div class="ev-item" data-url="'+ev.url+'" onclick="goTo(this.dataset.url)">'+
               '<div class="ev-left">'+
-                '<div class="ev-cat">👥 '+ev.group+'</div>'+
+                '<div class="ev-cat">🎫 '+(ev.category||ev.group||'Event')+'</div>'+
                 '<div class="ev-name">'+ev.name+'</div>'+
                 '<div class="ev-venue">📍 '+ev.venue+'</div>'+
-                '<div class="ev-date">📅 '+ev.date+'</div>'+
+                '<div class="ev-date">📅 '+(typeof formatEvDate==='function'?formatEvDate(ev.date):ev.date)+'</div>'+
               '</div>'+
               '<div class="ev-right"><div class="ev-price">'+ev.price+'</div>'+
               '<button class="ev-book">'+rt('join')+' ↗</button></div></div>';
