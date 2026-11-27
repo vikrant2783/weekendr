@@ -956,6 +956,16 @@ body{font-family:'DM Sans',sans-serif;background:#EDF5F0;min-height:100vh;}
       <div class="fs-opt" onclick="selOpt('ePeople',this,'15')">&#127970; <span data-i18n="ppl_corporate">Corporate (15+)</span></div>
     </div>
   </div>
+  <div class="fs" id="eWithWrap">
+    <div class="fs-tt" data-i18n="fs_with">Traveling With</div>
+    <div class="fs-sel" id="eWith">
+      <div class="fs-opt on" onclick="selWith(this,'any')">&#127758; <span data-i18n="with_any">Everyone</span></div>
+      <div class="fs-opt" onclick="selWith(this,'dog')">&#128021; <span data-i18n="with_dog">A dog</span></div>
+      <div class="fs-opt" onclick="selWith(this,'kids')">&#128103; <span data-i18n="with_kids">Kids</span></div>
+      <div class="fs-opt" onclick="selWith(this,'both')">&#128021;+&#128103; <span data-i18n="with_both">Dog + kids</span></div>
+    </div>
+    <div style="font-size:0.68rem;color:#88a898;margin-top:6px;padding:0 2px;">Honest filters: dog trips show the real pet-fee catch; kids trips count kid-friendly activities.</div>
+  </div>
   <div class="fs" id="eBudgetWrap">
     <div class="fs-tt" id="eBudgetLbl" data-i18n="fs_budget">Budget per Night</div>
     <div class="fs-sel" id="eBudget">
@@ -1093,6 +1103,7 @@ var I18N={
     fs_drive:'Max Drive Time',
     fs_who:"Who's Going?",
     fs_totalcap:"Total Trip Budget \u2014 everything included",
+    fs_with:"Traveling With",with_any:"Everyone",with_dog:"A dog",with_kids:"Kids",with_both:"Dog + kids",
     fs_budget:'Budget per Night',
     dr_1:'1 hr',dr_2:'2 hrs',dr_3:'3 hrs',dr_5:'5 hrs',dr_8:'8 hrs',dr_10:'10 hrs',dr_any:'Any',
     ppl_solo:'Solo',ppl_couple:'Couple',ppl_family:'Family',ppl_group6:'Group (6)',ppl_group8:'Group (8)',ppl_corporate:'Corporate (15+)',
@@ -1149,6 +1160,7 @@ var I18N={
     fs_drive:'Tiempo Máximo de Manejo',
     fs_who:'¿Quién Va?',
     fs_totalcap:'Presupuesto Total del Viaje \u2014 todo incluido',
+    fs_with:'Viajando Con',with_any:'Todos',with_dog:'Un perro',with_kids:'Ni\u00f1os',with_both:'Perro + ni\u00f1os',
     fs_budget:'Presupuesto por Noche',
     dr_1:'1 hora',dr_2:'2 horas',dr_3:'3 horas',dr_5:'5 horas',dr_8:'8 horas',dr_10:'10 horas',dr_any:'Cualquiera',
     ppl_solo:'Solo',ppl_couple:'Pareja',ppl_family:'Familia',ppl_group:'Grupo',
@@ -1312,6 +1324,7 @@ function addDays(d,n){var r=new Date(d);r.setDate(r.getDate()+n);return r;}
 // Country
 var selPeople='2';
 var selTotalCap=0;
+var selTravelWith='any';
 var selCorporate=false;
 var selPeople='2';
 
@@ -1710,6 +1723,7 @@ function setCountry(c){
   selCity=null;
   selDrive='2';
   var _tcw=document.getElementById('eTotalCapWrap');if(_tcw)_tcw.style.display=(c==='india'?'none':'');
+  var _ww=document.getElementById('eWithWrap');if(_ww)_ww.style.display=(c==='india'?'none':'');
   buildHomeStrip();
 }
 function getCities(){return curCountry==='india'?INDIA_CITIES:CITIES;}
@@ -2510,6 +2524,31 @@ function _dealsForDest(d,wk){
   return deals;
 }
 
+function _dogScore(d){
+  var t=((d.ch||[]).map(function(c){return c.t;}).join(' ')+' '+(d.desc||'')).toLowerCase();
+  var good=['beach','nature','lake','hiking','outdoor','trail','state park','mountain','river','waterfall','camping','scenic','coast','island','forest','garden','kayak','fishing'];
+  var bad=['theme park','nightlife','nightclub','casino','winery','brewery','distillery','spa retreat'];
+  var g=0,b=0;
+  good.forEach(function(k){if(t.indexOf(k)>=0)g++;});
+  bad.forEach(function(k){if(t.indexOf(k)>=0)b++;});
+  return g-b;
+}
+function _kidCount(d){
+  var adult=['bar crawl','pub crawl','nightlife','nightclub','brewery','winery','distillery','casino','cocktail','wine tasting'];
+  var n=0;(d.acts||[]).forEach(function(a){var t=((a.name||'')+' '+(a.desc||'')).toLowerCase();var bad=false;for(var i=0;i<adult.length;i++){if(t.indexOf(adult[i])>=0){bad=true;break;}}if(!bad)n++;});
+  return n;
+}
+function selWith(el,val){
+  selTravelWith=val;
+  var nl=document.getElementById('eWith').querySelectorAll('.fs-opt');
+  for(var i=0;i<nl.length;i++)nl[i].className='fs-opt';
+  el.className='fs-opt on';
+}
+function resetTravelWith(){
+  selTravelWith='any';
+  var w=document.getElementById('eWith');
+  if(w){var o=w.querySelectorAll('.fs-opt');for(var i=0;i<o.length;i++)o[i].className='fs-opt';if(o[0])o[0].className='fs-opt on';}
+}
 function buildDestCard(d,wk,isIndia,accent){
   var html='';
         var _hdrGrad=accent||'#0d2015,#1a4d2e';
@@ -2536,6 +2575,19 @@ function buildDestCard(d,wk,isIndia,accent){
         html+='</div></div>';
 
         // ── Value Score + Why This Destination ──────────────────────
+        // Crew notes: honest dog / kids guidance
+        if(typeof selTravelWith!=='undefined'&&selTravelWith!=='any'&&!isIndia){
+          var _crew='';
+          if(selTravelWith==='dog'||selTravelWith==='both'){
+            var _ds=_dogScore(d);
+            _crew+='<div style="background:#FFF8EC;border:1.5px solid #F0DDB8;border-radius:12px;padding:9px 12px;margin-bottom:10px;font-size:0.74rem;color:#6b5320">\ud83d\udc15 <b>'+(_ds>=2?'Great for dogs':(_ds>=0?'Okay for dogs':'Tough with a dog'))+'</b> \u2014 outdoor spots are the win here. Honest catch: most hotels charge a <b>$25\u2013$100/night pet fee</b> that is NOT in the estimate below, and pet-friendly often means small dogs only. Check before you book.</div>';
+          }
+          if(selTravelWith==='kids'||selTravelWith==='both'){
+            var _kc=_kidCount(d),_kt=(d.acts||[]).length||4;
+            _crew+='<div style="background:#F2F7FF;border:1.5px solid #C4D8F5;border-radius:12px;padding:9px 12px;margin-bottom:10px;font-size:0.74rem;color:#2c4a73">\ud83d\udc67 <b>'+_kc+' of '+_kt+' listed activities are kid-friendly</b> \u2014 adult-only ones (bar crawls, nightlife, wineries) excluded \u2014 not a generic family tag.</div>';
+          }
+          html+=_crew;
+        }
         var _vScore=_valueScore(d);
         var _vColor=_vScore>=85?'#2D8C6A':(_vScore>=72?'#d4920a':'#a85a2d');
         var _whyList=_whyReasons(d,typeof selBudget!=='undefined'?selBudget:'all');
@@ -3087,6 +3139,24 @@ function runEscape(){
         _eh+='<div style="font-size:0.8rem;color:#88a898;margin-bottom:20px">'+(selLang==='es'?'Prueba otro estilo o amplía el tiempo de manejo':'Try a different vibe or expand drive time')+'</div>';
         _eh+='<button onclick="selVibes=[];selVibe=\'all\';runEscape()" style="background:#2D8C6A;color:#fff;border:none;border-radius:100px;padding:12px 24px;font-size:0.85rem;font-weight:600;cursor:pointer">'+(selLang==='es'?'Ver Todo':'Show All')+' &#8594;</button></div>';
         document.getElementById('rBody').innerHTML=_eh;showRes();return;
+      }
+    }
+    // Traveling-with filter: honest dog/kids suitability computed from destination data
+    if(selTravelWith!=='any'&&!isIndia){
+      var _twDog=(selTravelWith==='dog'||selTravelWith==='both');
+      var _twKids=(selTravelWith==='kids'||selTravelWith==='both');
+      filtered=filtered.filter(function(d){
+        if(_twDog&&_dogScore(d)<0)return false;
+        if(_twKids&&_kidCount(d)===0)return false;
+        return true;
+      });
+      if(!filtered.length){
+        var _eh3='<div style="text-align:center;padding:40px 20px">';
+        _eh3+='<div style="font-size:2rem;margin-bottom:12px">\ud83d\udc15</div>';
+        _eh3+='<div style="font-size:1rem;font-weight:700;color:#1a2e22;margin-bottom:8px">'+(selLang==='es'?'Ning\u00fan viaje encaja con tu grupo':'No trips fit that crew nearby')+'</div>';
+        _eh3+='<div style="font-size:0.8rem;color:#88a898;margin-bottom:20px">'+(selLang==='es'?'Ampl\u00eda el tiempo de manejo o muestra todos':'Widen the drive time, or show trips for everyone')+'</div>';
+        _eh3+='<button onclick="resetTravelWith();runEscape()" style="background:#2D8C6A;color:#fff;border:none;border-radius:100px;padding:12px 24px;font-size:0.85rem;font-weight:600;cursor:pointer">'+(selLang==='es'?'Mostrar todos':'Show everyone')+' &#8594;</button></div>';
+        document.getElementById('rBody').innerHTML=_eh3;showRes();return;
       }
     }
     // Total-cost cap: keep only trips whose FULL estimated total fits (same math as the card's budget box)
