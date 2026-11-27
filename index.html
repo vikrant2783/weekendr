@@ -553,6 +553,12 @@ body{font-family:'DM Sans',sans-serif;background:#EDF5F0;min-height:100vh;}
 /* ── RV tile source + date hint ── */
 .rv-tile-src{font-size:0.52rem;color:rgba(255,255,255,0.45);margin-bottom:2px;text-transform:uppercase;letter-spacing:0.5px;}
 .rv-date-hint{font-size:0.66rem;color:#5a8a72;text-align:center;padding:6px 8px 2px;font-style:italic;}
+.car-tile{display:flex;align-items:center;gap:12px;background:linear-gradient(135deg,#274156,#16283a);border:1px solid #3a5a7a;border-radius:14px;padding:14px;cursor:pointer;}
+.car-tile:active{transform:scale(0.98);}
+.car-tile-txt{flex:1;}
+.car-tile-name{color:#fff;font-weight:800;font-size:0.85rem;margin-bottom:2px;}
+.car-tile-desc{color:rgba(255,255,255,0.65);font-size:0.68rem;}
+.car-tile-arrow{color:#4ade80;font-weight:700;font-size:0.8rem;white-space:nowrap;}
 </style>
 
 <!-- Schema.org Structured Data for SEO + GEO -->
@@ -1292,9 +1298,22 @@ var selPeople='2';
 // surpriseMe removed - using goSurprise/runSurprise flow
 
 
+// ── Affiliate config: paste partner IDs here ONCE, every outbound link picks them up ──
+var AFFIL={bookingAid:'',viatorPid:'',viatorMcid:''};
+function affUrl(u){
+  try{
+    if(!u)return u;
+    if(AFFIL.bookingAid&&u.indexOf('booking.com')>=0&&u.indexOf('aid=')<0)u+=(u.indexOf('?')>=0?'&':'?')+'aid='+AFFIL.bookingAid;
+    if(AFFIL.viatorPid&&u.indexOf('viator.com')>=0&&u.indexOf('pid=')<0)u+=(u.indexOf('?')>=0?'&':'?')+'pid='+AFFIL.viatorPid+(AFFIL.viatorMcid?'&mcid='+AFFIL.viatorMcid:'');
+  }catch(e){}
+  return u;
+}
+function carSearchUrl(loc){
+  return 'https://www.rentalcars.com/SearchResults.do?locationName='+encodeURIComponent(loc);
+}
 function goTo(url){
   var a=document.createElement('a');
-  a.href=url;
+  a.href=affUrl(url);
   a.target='_blank';
   a.rel='noopener noreferrer';
   document.body.appendChild(a);
@@ -2574,6 +2593,13 @@ function buildDestCard(d,wk,isIndia,accent){
           if(_rvDH)html+='<div class="rv-date-hint">📅 '+_rvDH+' · '+_rvPpl+' people</div>';
           html+='</div>';
         }
+        // ── CAR RENTAL BOX (every destination) ──
+        html+='<div class="rv-section">';
+        html+='<div class="rv-section-hdr">\uD83D\uDE97 Need a Car?</div>';
+        html+='<div class="car-tile" data-url="'+carSearchUrl(d.n+', '+d.st)+'" onclick="goTo(this.dataset.url)">';
+        html+='<div class="car-tile-txt"><div class="car-tile-name">Car rentals near '+d.n+'</div><div class="car-tile-desc">Compare prices from all major brands</div></div>';
+        html+='<div class="car-tile-arrow">Search \u2197</div>';
+        html+='</div></div>';
         // ══ WHERE TO STAY - Dest-specific tiles ══
         var wtsAdults=(typeof selPeople!=='undefined'?selPeople:'2');
         // ch = [{t:'Beach',c:'dcc-b'}] - check properly with .some()
