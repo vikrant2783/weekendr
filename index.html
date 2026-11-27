@@ -966,6 +966,17 @@ body{font-family:'DM Sans',sans-serif;background:#EDF5F0;min-height:100vh;}
     </div>
     <div id="eBudgetHint" style="font-size:0.68rem;color:#88a898;margin-top:6px;padding:0 2px;"></div>
   </div>
+  <div class="fs" id="eTotalCapWrap">
+    <div class="fs-tt" data-i18n="fs_totalcap">Total Trip Budget &mdash; everything included</div>
+    <div class="fs-sel" id="eTotalCap">
+      <div class="fs-opt on" onclick="selCap(this,'0')">&#127758; Any</div>
+      <div class="fs-opt" onclick="selCap(this,'200')">Under $200</div>
+      <div class="fs-opt" onclick="selCap(this,'300')">Under $300</div>
+      <div class="fs-opt" onclick="selCap(this,'500')">Under $500</div>
+      <div class="fs-opt" onclick="selCap(this,'800')">Under $800</div>
+    </div>
+    <div style="font-size:0.68rem;color:#88a898;margin-top:6px;padding:0 2px;">Hotel + gas + food + activities &mdash; the full trip, not just the room.</div>
+  </div>
   <button class="find-btn" onclick="runEscape()">&#10022; <span data-i18n="btn_find_escape">Find My Escape</span></button>
 </div>
 </div>
@@ -1081,6 +1092,7 @@ var I18N={
     fs_dates:'Your Dates',
     fs_drive:'Max Drive Time',
     fs_who:"Who's Going?",
+    fs_totalcap:"Total Trip Budget \u2014 everything included",
     fs_budget:'Budget per Night',
     dr_1:'1 hr',dr_2:'2 hrs',dr_3:'3 hrs',dr_5:'5 hrs',dr_8:'8 hrs',dr_10:'10 hrs',dr_any:'Any',
     ppl_solo:'Solo',ppl_couple:'Couple',ppl_family:'Family',ppl_group6:'Group (6)',ppl_group8:'Group (8)',ppl_corporate:'Corporate (15+)',
@@ -1136,6 +1148,7 @@ var I18N={
     fs_dates:'Tus Fechas',
     fs_drive:'Tiempo Máximo de Manejo',
     fs_who:'¿Quién Va?',
+    fs_totalcap:'Presupuesto Total del Viaje \u2014 todo incluido',
     fs_budget:'Presupuesto por Noche',
     dr_1:'1 hora',dr_2:'2 horas',dr_3:'3 horas',dr_5:'5 horas',dr_8:'8 horas',dr_10:'10 horas',dr_any:'Cualquiera',
     ppl_solo:'Solo',ppl_couple:'Pareja',ppl_family:'Familia',ppl_group:'Grupo',
@@ -1298,6 +1311,7 @@ function addDays(d,n){var r=new Date(d);r.setDate(r.getDate()+n);return r;}
 
 // Country
 var selPeople='2';
+var selTotalCap=0;
 var selCorporate=false;
 var selPeople='2';
 
@@ -1695,6 +1709,7 @@ function setCountry(c){
   if(inp){inp.value='';inp.placeholder='Type your city...';}
   selCity=null;
   selDrive='2';
+  var _tcw=document.getElementById('eTotalCapWrap');if(_tcw)_tcw.style.display=(c==='india'?'none':'');
   buildHomeStrip();
 }
 function getCities(){return curCountry==='india'?INDIA_CITIES:CITIES;}
@@ -2199,6 +2214,12 @@ function aiSearchGo(){
   runEscape();
 }
 
+function selCap(el,val){
+  selTotalCap=parseInt(val)||0;
+  var nl=document.getElementById('eTotalCap').querySelectorAll('.fs-opt');
+  for(var i=0;i<nl.length;i++)nl[i].className='fs-opt';
+  el.className='fs-opt on';
+}
 function selOpt(gid,el,val){
   if(gid==='ePeople'){selPeople=val;selCorporate=(parseInt(val)>=10);}
   var nl=document.getElementById(gid).querySelectorAll('.fs-opt');
@@ -3045,6 +3066,20 @@ function runEscape(){
         document.getElementById('rBody').innerHTML=_eh;showRes();return;
       }
     }
+    // Total-cost cap: keep only trips whose FULL estimated total fits (same math as the card's budget box)
+    if(selTotalCap>0&&!isIndia&&!(typeof selCorporate!=='undefined'&&selCorporate)&&(parseInt(selPeople)||2)<6){
+      var _capNights=wk.nights||1,_capPpl=typeof selPeople!=='undefined'?selPeople:'2';
+      filtered=filtered.filter(function(d){return _budgetBreakdown(d,_capNights,_capPpl).total<=selTotalCap;});
+      if(!filtered.length){
+        var _eh2='<div style="text-align:center;padding:40px 20px">';
+        _eh2+='<div style="font-size:2rem;margin-bottom:12px">\ud83d\udcb8</div>';
+        _eh2+='<div style="font-size:1rem;font-weight:700;color:#1a2e22;margin-bottom:8px">'+(selLang==='es'?'Ning\u00fan viaje cabe en tu presupuesto total':'No trips fit under $'+selTotalCap+' total')+'</div>';
+        _eh2+='<div style="font-size:0.8rem;color:#88a898;margin-bottom:20px">'+(selLang==='es'?'El total incluye hotel, gasolina, comida y actividades':'The cap covers everything: hotel, gas, food and activities')+'</div>';
+        _eh2+='<button onclick="selTotalCap=0;runEscape()" style="background:#2D8C6A;color:#fff;border:none;border-radius:100px;padding:12px 24px;font-size:0.85rem;font-weight:600;cursor:pointer">'+(selLang==='es'?'Quitar el l\u00edmite':'Remove the cap')+' &#8594;</button></div>';
+        document.getElementById('rBody').innerHTML=_eh2;showRes();return;
+      }
+      var _capNote='<div style="background:#F2FAF5;border:1.5px solid #C8E4D4;border-radius:12px;padding:10px 14px;margin-bottom:14px;font-size:0.78rem;color:#1a2e22">\ud83d\udcb0 '+(selLang==='es'?'Mostrando viajes con total estimado menor a':'Showing trips with an estimated total under')+' <b>$'+selTotalCap+'</b> \u2014 '+(selLang==='es'?'hotel, gasolina, comida y actividades incluidos':'hotel, gas, food &amp; activities included')+'</div>';
+    }
         filtered.sort(function(a,b){
       // Best value = balance of price + drive time + activities count
       var ap=(a.hotels&&a.hotels[0]?parseInt(String(a.hotels[0].price).replace(/[^\d]/g,''))||999:999);
@@ -3060,6 +3095,7 @@ function runEscape(){
       return aScore-bScore;
     });
     var html='';
+    if(typeof _capNote!=='undefined'&&_capNote)html+=_capNote;
     if(!filtered.length){
       html='<div style="text-align:center;padding:40px 20px"><div style="font-size:2rem;margin-bottom:12px">\ud83d\uddfa\ufe0f</div><div style="font-weight:600;color:#1a2e22;margin-bottom:6px">No destinations within '+maxDr+'hr</div><div style="font-size:0.8rem;color:#88a898">Try increasing your drive time</div></div>';
     } else {
