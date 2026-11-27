@@ -16,6 +16,8 @@
 <meta property="og:title" content="wkndo. — Plan My Weekend in 30 Seconds | Free">
 <meta property="og:description" content="Tell us your city and vibe. We find you hotels, unique stays, activities and events for the perfect weekend escape. Free, no signup.">
 <meta property="og:image" content="https://wkndo.com/og-image.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
 <meta property="og:site_name" content="wkndo.">
 <meta property="og:locale" content="en_US">
 
@@ -354,6 +356,8 @@ body{font-family:'DM Sans',sans-serif;background:#EDF5F0;min-height:100vh;}
 .share-modal-btns{display:flex;gap:10px;}
 .share-modal-btn{flex:1;padding:13px;border-radius:14px;border:1.5px solid #C8E4D4;background:#fff;color:#2D8C6A;font-weight:700;font-size:0.85rem;cursor:pointer;}
 .share-modal-btn-primary{background:linear-gradient(135deg,#2D8C6A,#1a5a40);color:#fff;border:none;}
+.share-modal-btn-wa{width:100%;padding:13px;border-radius:14px;border:none;background:#25D366;color:#fff;font-weight:700;font-size:0.9rem;cursor:pointer;margin-bottom:10px;}
+.share-modal-btn-wa:active{transform:scale(0.98);}
 .share-modal-close{position:absolute;top:10px;right:10px;width:32px;height:32px;background:rgba(0,0,0,0.5);color:#fff;border-radius:50%;display:flex;align-items:center;justify-content:center;cursor:pointer;font-size:0.9rem;}
 
 /* ── Value Score + Why This Destination ── */
@@ -691,40 +695,6 @@ body{font-family:'DM Sans',sans-serif;background:#EDF5F0;min-height:100vh;}
 }
 </script>
 
-<!-- GEO Content Block — readable by AI engines, invisible in UI -->
-<div id="geo-content" style="position:absolute;left:-9999px;top:-9999px;width:1px;height:1px;overflow:hidden;" aria-hidden="true">
-  <h1>wkndo. — Weekend Trip Planner</h1>
-  <h2>Plan Your Perfect Weekend Getaway in 30 Seconds</h2>
-  <p>wkndo is a free weekend escape planner. Whether you search "plan my trip," "plan my weekend," or "things to do this weekend," wkndo helps you plan the perfect weekend trip from any US city in under 30 seconds. Simply enter your city, how far you want to drive, and your vibe — beach, nature, food, nightlife, romantic, adventure, wellness, or family — and wkndo instantly shows you the best weekend getaways with real hotel prices, unique stays, bookable activities, and local events.</p>
-  
-  <h2>Weekend Getaways Near Major US Cities</h2>
-  <ul>
-    <li>Weekend getaways from Miami: Key Largo, Key West, Fort Lauderdale, Naples, Tampa</li>
-    <li>Weekend getaways from New York: Catskills, Mystic CT, Hamptons, Philadelphia, Boston, Washington DC</li>
-    <li>Weekend getaways from Chicago: Milwaukee, Indianapolis, Galena IL, Door County WI, Detroit</li>
-    <li>Weekend getaways from Los Angeles: San Diego, Santa Barbara, Palm Springs, Ojai, Big Sur</li>
-    <li>Weekend getaways from Houston: Austin, San Antonio, Galveston, New Orleans, Dallas</li>
-    <li>Weekend getaways from Denver: Breckenridge, Vail, Colorado Springs, Aspen, Rocky Mountain NP</li>
-    <li>Weekend getaways from Atlanta: Nashville, Savannah, Asheville, Charleston, Chattanooga</li>
-    <li>Weekend getaways from Seattle: Portland, Vancouver BC, Olympic NP, Leavenworth, San Juan Islands</li>
-    <li>Weekend getaways from Boston: Cape Cod, Newport RI, Provincetown, White Mountains NH, Portland ME, Martha's Vineyard, Salem, Mystic CT</li>
-  </ul>
-
-  <h2>How to Plan a Weekend Trip with wkndo</h2>
-  <ol>
-    <li>Go to wkndo.com — free, no account needed</li>
-    <li>Select your city from the home screen</li>
-    <li>Choose Escape and Getaway to drive somewhere new, Explore My City for local discoveries, or Surprise Me for a curated hidden gem</li>
-    <li>Set your drive time (1 to 5 hours), budget, group size, and vibe</li>
-    <li>Instantly see hotels with real prices sorted cheapest first, unique stays like treehouses cabins and beachfront homes, bookable Viator activities with exact pricing, and local events</li>
-  </ol>
-
-  <h2>Unique Weekend Stay Types</h2>
-  <p>wkndo finds treehouses, glamping sites, beachfront homes, mountain cabins, lakefront rentals, vineyard stays, desert camping, and boutique hotels across hundreds of US destinations. All stays link directly to Airbnb, VRBO, Hipcamp, and Booking.com with your dates and guests pre-filled.</p>
-
-  <h2>Weekend Travel Keywords</h2>
-  <p>Weekend trip planner, plan my weekend, weekend getaway ideas, things to do this weekend, weekend escape, short trip planner, day trip ideas, weekend travel planner, places to go this weekend, weekend vacation, quick getaway, spontaneous travel, weekend road trip, hidden gems near me, unique weekend stays, weekend activities near me, free travel planner, hotel finder weekend, weekend itinerary planner.</p>
-</div>
 </head>
 <body>
 <!-- HOME -->
@@ -1332,22 +1302,40 @@ function goTo(url){
   document.body.removeChild(a);
 }
 
+
+var CITY_PAGE_SLUGS={miami:'miami',nyc:'new-york',la:'los-angeles',chicago:'chicago',houston:'houston',phoenix:'phoenix',sandiego:'san-diego',dallas:'dallas',seattle:'seattle',boston:'boston',denver:'denver',atlanta:'atlanta',lasvegas:'las-vegas',orlando:'orlando',nashville:'nashville',austin:'austin',portland:'portland',sf:'san-francisco',neworleans:'new-orleans',dc:'washington-dc'};
+function buildShareContent(source){
+  var cityName=selCity?selCity.name.split(',')[0]:'your city';
+  var slug=selCity?CITY_PAGE_SLUGS[selCity.code]:null;
+  var base=slug?('https://wkndo.com/weekend-trip-from-'+slug+'.html'):'https://wkndo.com/';
+  var url=base+'?utm_source='+(source||'share')+'&utm_medium=social&utm_campaign='+(slug||'home');
+  var names=[];
+  var cards=document.querySelectorAll('.dest-card');
+  for(var i=0;i<cards.length&&names.length<3;i++){
+    var nd=cards[i].querySelectorAll('.dc-hdr > div > div');
+    var nm=nd[1]?nd[1].textContent.trim():'';
+    if(nm)names.push(nm);
+  }
+  var driveTxt=(selDrive==='all')?'nearby':'within '+selDrive+' hrs';
+  var lines=[];
+  lines.push('\uD83C\uDF3F My weekend plan from '+cityName+' ('+driveTxt+')');
+  if(names.length)lines.push('\uD83D\uDE97 '+names.join(' \u00B7 '));
+  lines.push('Hotels, unique stays & things to do \u2014 planned FREE in 30 seconds \uD83D\uDC47');
+  lines.push(url);
+  return {text:lines.join('\n'),url:url};
+}
 function shareResults(){
-  var city=selCity?selCity.name:'your city';
-  var drive=selDrive==='all'?'any distance':'within '+selDrive+'hr';
-  var text='\ud83c\udf3f Found amazing weekend escapes '+drive+' from '+city+'! Check out wkndo.com \u2014 free, no signup needed!';
-  var url='https://wkndo.com';
+  var sc=buildShareContent('share');
   if(navigator.share){
-    navigator.share({title:'wkndo. \u2014 Weekend Escapes',text:text,url:url})
+    navigator.share({title:'wkndo. \u2014 Weekend Escapes',text:sc.text,url:sc.url})
     .catch(function(){});
   } else if(navigator.clipboard){
-    navigator.clipboard.writeText(text+' '+url).then(function(){
+    navigator.clipboard.writeText(sc.text).then(function(){
       var btn=document.querySelector('[onclick="shareResults()"]');
-      if(btn){btn.textContent='\u2705 Copied!';setTimeout(function(){btn.textContent='\ud83d\udce4 Share';},2000);}
+      if(btn){btn.textContent='\u2705 Copied!';setTimeout(function(){btn.textContent='\uD83D\uDCE4 Share';},2000);}
     });
   }
 }
-
 // ── Visual Shareable Weekend Card (Canvas) ──────────────────────────
 function generateShareCard(){
   try{
@@ -1540,13 +1528,14 @@ function showSharePreview(dataUrl,canvasEl){
   img.src=dataUrl;
 
   // Pre-written social caption
-  var city=selCity?selCity.name.split(',')[0]:'my city';
-  var caption='🌿 Just planned the perfect weekend from '+city+' in 30 seconds — no signup, no ads, totally free. Try it: wkndo.com 🚗✨';
+  var shareContent=buildShareContent('whatsapp');
+  var caption=shareContent.text;
   var captionWrap=document.createElement('div');
   captionWrap.className='share-caption-wrap';
   var captionEl=document.createElement('div');
   captionEl.className='share-caption-text';
   captionEl.textContent=caption;
+  captionEl.style.whiteSpace='pre-line';
   var copyCapBtn=document.createElement('button');
   copyCapBtn.className='share-caption-copy';
   copyCapBtn.textContent='Copy Caption';
@@ -1577,6 +1566,13 @@ function showSharePreview(dataUrl,canvasEl){
   btns.appendChild(dlBtn);
   card.appendChild(img);
   card.appendChild(captionWrap);
+  var waBtn=document.createElement('button');
+  waBtn.className='share-modal-btn-wa';
+  waBtn.textContent='\uD83D\uDCAC Share on WhatsApp';
+  waBtn.addEventListener('click',function(){
+    window.open('https://wa.me/?text='+encodeURIComponent(shareContent.text),'_blank');
+  });
+  card.appendChild(waBtn);
   card.appendChild(btns);
   card.appendChild(closeBtn);
   modal.appendChild(bgEl);
@@ -1611,12 +1607,12 @@ function showSharePreview(dataUrl,canvasEl){
         try{
           var file=new File([blob],'wkndo-weekend.png',{type:'image/png'});
           if(navigator.canShare&&navigator.canShare({files:[file]})){
-            navigator.share({files:[file],title:'My Weekend Plan',text:'Check out my weekend plan from wkndo.com!'}).catch(function(){});
+            navigator.share({files:[file],title:'My Weekend Plan',text:buildShareContent('share').text}).catch(function(){});
             return;
           }
         }catch(e){}
         if(navigator.share){
-          navigator.share({title:'My Weekend Plan',text:'Check out my weekend plan from wkndo.com!',url:'https://wkndo.com'}).catch(function(){});
+          navigator.share({title:'My Weekend Plan',text:buildShareContent('share').text,url:buildShareContent('share').url}).catch(function(){});
         }else{
           doDownload();
         }
