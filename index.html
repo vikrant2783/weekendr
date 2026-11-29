@@ -238,25 +238,6 @@ body{font-family:'DM Sans',sans-serif;background:#EDF5F0;min-height:100vh;}
 .wftr-tg{font-size:0.6rem;color:#4a8a68;font-weight:600;letter-spacing:1.5px;text-transform:uppercase;margin-bottom:10px;}
 .wftr p{font-size:0.7rem;color:#88a898;line-height:1.6;}
 
-/* The Thursday Weekend — email signup */
-.tw-card{background:linear-gradient(160deg,#0d2015 0%,#1a3d28 55%,#2d6644 100%);border-radius:22px;padding:24px 20px 20px;margin:18px 0 6px;text-align:center;box-shadow:0 8px 28px rgba(13,32,21,0.35);}
-.tw-eyebrow{font-size:0.62rem;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;color:#ffd98a;margin-bottom:8px;}
-.tw-h{font-family:'Playfair Display',serif;font-weight:900;font-size:1.45rem;color:#fff;line-height:1.2;margin-bottom:8px;}
-.tw-p{font-size:0.84rem;color:#cfe8d8;line-height:1.6;margin:0 auto 16px;max-width:420px;}
-.tw-form{display:flex;flex-direction:column;gap:9px;max-width:420px;margin:0 auto;}
-.tw-inp{width:100%;padding:13px 15px;border-radius:13px;border:1.5px solid #C8E4D4;font-size:0.9rem;font-family:'DM Sans',sans-serif;background:#fff;color:#1a2e22;outline:none;}
-.tw-inp:focus{border-color:#2D8C6A;}
-.tw-btn{width:100%;padding:14px 18px;background:linear-gradient(135deg,#2D8C6A,#1a5a40);color:#fff;border:none;border-radius:13px;font-size:0.92rem;font-weight:700;cursor:pointer;font-family:'DM Sans',sans-serif;box-shadow:0 4px 14px rgba(45,140,106,0.4);}
-.tw-btn:disabled{opacity:0.6;cursor:default;}
-.tw-hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0;}
-.tw-msg{font-size:0.78rem;line-height:1.5;margin-top:11px;min-height:1.1em;color:#ffe1a8;}
-.tw-msg.ok{color:#a9ecc9;}
-.tw-ft{margin:18px auto 4px;max-width:420px;}
-.tw-ft .tw-inp{padding:11px 13px;font-size:0.85rem;}
-.tw-ft .tw-btn{padding:12px 16px;font-size:0.86rem;}
-.wftr .tw-msg{color:#b06a00;}
-.wftr .tw-msg.ok{color:#1a5a40;}
-
 /* Mode Selection Screen */
 .mode-hdr{display:flex;align-items:center;justify-content:space-between;padding:16px 16px 10px;border-bottom:1px solid #F0F7F3;}
 .mode-logo{font-family:'Playfair Display',serif;font-size:1.2rem;color:#1a2e22;font-weight:700;letter-spacing:-0.5px;}
@@ -827,34 +808,11 @@ body{font-family:'DM Sans',sans-serif;background:#EDF5F0;min-height:100vh;}
     <span>⚡</span><span data-i18n="btn_onetap">One-Tap Weekend</span>
   </button>
   <div style="text-align:center;font-size:0.68rem;color:#88a898;margin-top:6px;margin-bottom:12px;" data-i18n="ftr_caption">Escape · Explore · or Be Surprised</div>
-  <div class="tw-card" id="thursdayWeekend">
-    <div class="tw-eyebrow">&#9993;&#65038; Free weekly email</div>
-    <div class="tw-h">The Thursday Weekend</div>
-    <p class="tw-p">One email, every Thursday: the best plan for this weekend in your city. Free, no spam, unsubscribe anytime.</p>
-    <form class="tw-form" onsubmit="return wkndoSubscribe(event,'home')">
-      <input type="email" class="tw-inp" name="email" placeholder="you@email.com" required autocomplete="email" aria-label="Email address">
-      <select class="tw-inp tw-citysel" name="city" required aria-label="Your city"></select>
-      <input type="text" name="website" class="tw-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button type="submit" class="tw-btn">Get my Thursday plan &rarr;</button>
-    </form>
-    <div class="tw-msg" role="status"></div>
-  </div>
 </div>
 <div class="wftr">
   <div class="wftr-lg">wkndo<b>.</b></div>
   <div class="wftr-tg" data-i18n="ftr_tagline">Your Weekend Getaway</div>
   <p data-i18n="ftr_p1">Live prices &middot; Cheapest first &middot; Always free<br>We earn a small commission if you book &mdash; you never pay extra.</p>
-  <div class="tw-ft">
-    <div style="font-weight:700;color:#1a2e22;font-size:0.86rem;margin-bottom:3px;">&#9993;&#65038; The Thursday Weekend</div>
-    <div style="font-size:0.74rem;color:#88a898;line-height:1.5;margin-bottom:10px;">One email, every Thursday: the best plan for this weekend in your city. Free, no spam, unsubscribe anytime.</div>
-    <form class="tw-form" onsubmit="return wkndoSubscribe(event,'footer')">
-      <input type="email" class="tw-inp" name="email" placeholder="you@email.com" required autocomplete="email" aria-label="Email address">
-      <select class="tw-inp tw-citysel" name="city" required aria-label="Your city"></select>
-      <input type="text" name="website" class="tw-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
-      <button type="submit" class="tw-btn">Join free</button>
-    </form>
-    <div class="tw-msg" role="status"></div>
-  </div>
   <p style="margin-top:14px;font-style:italic;color:#a8c9b8;" data-i18n="ftr_human">Built by a couple of people who kept over-planning their own weekends &mdash; so we built this instead. 🌿</p>
   <div style="margin-top:22px;padding-top:18px;border-top:1px solid #C8E4D4;font-size:0.7rem;line-height:2.1;color:#88a898;">
     <div style="font-weight:700;color:#4a8a68;margin-bottom:6px;letter-spacing:0.05em;text-transform:uppercase;font-size:0.62rem;">Popular Weekend Trips</div>
@@ -3914,58 +3872,6 @@ buildHomeStrip();
   }catch(e){}
   pickCity('miami','Miami, FL','🌴');
 })();
-</script>
-<script>
-// The Thursday Weekend — email signup (posts to /api/subscribe)
-(function(){
-  function fillCities(){
-    var sels=document.querySelectorAll('select.tw-citysel');
-    if(!sels.length)return;
-    var list=(typeof CITIES!=='undefined'&&CITIES&&CITIES.length)?CITIES:[];
-    var chosen=(typeof selCity!=='undefined'&&selCity&&selCity.name)?selCity.name.split(',')[0]:'';
-    if(!chosen){var hc=document.getElementById('homeCity');if(hc&&hc.value)chosen=hc.value.split(',')[0].trim();}
-    for(var i=0;i<sels.length;i++){
-      var sel=sels[i];sel.innerHTML='';
-      var ph=document.createElement('option');ph.value='';ph.textContent='Your city…';sel.appendChild(ph);
-      for(var j=0;j<list.length;j++){
-        var o=document.createElement('option');o.value=list[j].name;o.textContent=list[j].name+', '+list[j].state;sel.appendChild(o);
-      }
-      var other=document.createElement('option');other.value='Other';other.textContent='Another city';sel.appendChild(other);
-      if(chosen){for(var k=0;k<sel.options.length;k++){if(sel.options[k].value===chosen){sel.selectedIndex=k;break;}}}
-    }
-  }
-  if(document.readyState==='loading')document.addEventListener('DOMContentLoaded',fillCities);else fillCities();
-})();
-function wkndoSubscribe(ev,source){
-  ev.preventDefault();
-  var form=ev.target;
-  var wrap=form.parentElement;
-  var msg=wrap?wrap.querySelector('.tw-msg'):null;
-  var btn=form.querySelector('.tw-btn');
-  var email=(form.querySelector('input[name="email"]')||{}).value||'';
-  var city=(form.querySelector('select[name="city"]')||{}).value||'';
-  var hp=(form.querySelector('input[name="website"]')||{}).value||'';
-  function say(text,ok){if(msg){msg.textContent=text;msg.className='tw-msg'+(ok?' ok':'');}}
-  if(btn){btn.disabled=true;btn.textContent='Joining…';}
-  fetch('/api/subscribe',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({email:email.trim(),city:city,source:source,website:hp})})
-  .then(function(r){return r.json().then(function(d){return{status:r.status,d:d};});})
-  .then(function(out){
-    if(btn){btn.disabled=false;btn.textContent=source==='footer'?'Join free':'Get my Thursday plan →';}
-    if(out.d&&out.d.ok){
-      form.reset();
-      say(out.d.already?'You are already on the list — see you Thursday! ✉️':'You are in! Your first Thursday Weekend email lands this Thursday. ✉️',true);
-    }else if(out.d&&out.d.code==='not_configured'){
-      say('Almost ready — The Thursday Weekend opens for signups in the next few days. Please check back!',false);
-    }else{
-      say((out.d&&out.d.error)?out.d.error:'Something went wrong — please try again.',false);
-    }
-  })
-  .catch(function(){
-    if(btn){btn.disabled=false;btn.textContent=source==='footer'?'Join free':'Get my Thursday plan →';}
-    say('Connection hiccup — please try again.',false);
-  });
-  return false;
-}
 </script>
 </body>
 </html>
