@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,48 +106,88 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Las Vegas</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Las Vegas — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Las Vegas — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=lasvegas&amp;mode=escape&amp;dest=red-rock-canyon">
       <div class="dest-top"><div class="dest-name">Red Rock Canyon</div><div class="dest-dr">0.5hr drive</div></div>
       <div class="dest-desc">Las Vegas hidden gem. 13-mile scenic drive, world-class rock climbing and ancient petroglyphs.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Nature</span><span>Desert</span><span>Budget</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Calico Hills Hike</span><span class="ap">$15</span></li><li><span>Rock Climbing</span><span class="ap">$30</span></li><li><span>Scenic Loop Drive</span><span class="ap">$15</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=lasvegas&amp;mode=escape&amp;dest=valley-of-fire">
       <div class="dest-top"><div class="dest-name">Valley of Fire</div><div class="dest-dr">1hr drive</div></div>
       <div class="dest-desc">Oldest state park in Nevada. Blazing red sandstone, petroglyphs and Fire formations at sunrise.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Desert</span><span>Scenic</span><span>Photography</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>The Wave Formation</span><span class="ap">$10</span></li><li><span>Elephant Rock Trail</span><span class="ap">$10</span></li><li><span>Petroglyphs</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=lasvegas&amp;mode=escape&amp;dest=death-valley">
       <div class="dest-top"><div class="dest-name">Death Valley</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Hottest place on earth. Mesquite Dunes, Badwater Basin, Artists Drive and incredible stargazing.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Desert</span><span>Unique</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Mesquite Sand Dunes</span><span class="ap">Free</span></li><li><span>Badwater Basin</span><span class="ap">Free</span></li><li><span>Artists Drive Loop</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=lasvegas&amp;mode=escape&amp;dest=zion-national-park">
       <div class="dest-top"><div class="dest-name">Zion National Park</div><div class="dest-dr">2.5hr drive</div></div>
       <div class="dest-desc">Angels Landing, The Narrows, emerald pools. Americas most visited national park with dramatic canyon scenery.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Nature</span><span>Hiking</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Angels Landing Hike</span><span class="ap">$35</span></li><li><span>The Narrows Hike</span><span class="ap">Free</span></li><li><span>Emerald Pools Trail</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=lasvegas&amp;mode=escape&amp;dest=bryce-canyon">
       <div class="dest-top"><div class="dest-name">Bryce Canyon</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Pink cliffs with hoodoos. Unique orange hoodoo formations and incredible stargazing.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Nature</span><span>Desert</span><span>Stargazing</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Navajo Loop Trail</span><span class="ap">$35</span></li><li><span>Sunrise Point</span><span class="ap">Free</span></li><li><span>Horseback Riding</span><span class="ap">$85</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=lasvegas&amp;mode=escape&amp;dest=antelope-canyon">
       <div class="dest-top"><div class="dest-name">Antelope Canyon</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Most photographed slot canyon. Shafts of light through sandstone cracks on Navajo Nation.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Desert</span><span>Culture</span><span>Photography</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Upper Antelope Canyon</span><span class="ap">$80</span></li><li><span>Horseshoe Bend Hike</span><span class="ap">$10</span></li><li><span>Lake Powell Boat Tour</span><span class="ap">$60</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=lasvegas&amp;mode=escape&amp;dest=los-angeles">
       <div class="dest-top"><div class="dest-name">Los Angeles</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Entertainment capital. Hollywood, Getty Museum, Santa Monica Pier and Pacific Coast Highway.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>City</span><span>Beach</span><span>Culture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$150</b> / night</div>
+      <ul class="dest-acts"><li><span>Hollywood Walk of Fame</span><span class="ap">Free</span></li><li><span>Getty Museum</span><span class="ap">Free</span></li><li><span>Santa Monica Pier</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=lasvegas&amp;mode=escape&amp;dest=los-angeles">
       <div class="dest-top"><div class="dest-name">Los Angeles</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Entertainment capital.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>City</span><span>Beach</span><span>Culture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$150</b> / night</div>
+      <ul class="dest-acts"><li><span>Hollywood Walk of Fame</span><span class="ap">Free</span></li><li><span>Getty Museum</span><span class="ap">Free</span></li><li><span>Santa Monica Pier</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=lasvegas&amp;mode=escape&amp;dest=sedona">
       <div class="dest-top"><div class="dest-name">Sedona</div><div class="dest-dr">4.5hr drive</div></div>
       <div class="dest-desc">Red rock magic. Vortex energy sites, Jeep canyon tours and world-class spa resorts.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Desert</span><span>Wellness</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$160</b> / night</div>
+      <ul class="dest-acts"><li><span>Red Rock Jeep Tour</span><span class="ap">$95</span></li><li><span>Cathedral Rock Hike</span><span class="ap">Free</span></li><li><span>Vortex Energy Tour</span><span class="ap">$45</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=lasvegas&amp;mode=escape&amp;dest=grand-canyon">
       <div class="dest-top"><div class="dest-name">Grand Canyon</div><div class="dest-dr">4.5hr drive</div></div>
       <div class="dest-desc">One of the seven natural wonders. Bright Angel Trail, mule rides and helicopter tours.</div>
-    </div>
+      <div class="dest-tags"><span>Nature</span><span>Desert</span><span>Iconic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$180</b> / night</div>
+      <ul class="dest-acts"><li><span>Bright Angel Trail</span><span class="ap">$35</span></li><li><span>Grand Canyon Helicopter</span><span class="ap">$199</span></li><li><span>Desert View Watchtower</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Las Vegas This Weekend</h2>

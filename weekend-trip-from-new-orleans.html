@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,40 +106,72 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from New Orleans</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from New Orleans — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from New Orleans — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=neworleans&amp;mode=escape&amp;dest=baton-rouge">
       <div class="dest-top"><div class="dest-name">Baton Rouge</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Louisiana state capital. USS Kidd museum, live Cajun music and amazing Creole food.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Cajun Food</span><span>Culture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$75</b> / night</div>
+      <ul class="dest-acts"><li><span>Plantation Row Tour</span><span class="ap">$25</span></li><li><span>LSU Campus Walk</span><span class="ap">Free</span></li><li><span>Cajun Food Tour</span><span class="ap">$45</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=neworleans&amp;mode=escape&amp;dest=pensacola-beach">
       <div class="dest-top"><div class="dest-name">Pensacola Beach</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Florida whitest beaches. Stunning beach, Naval Air Museum with Blue Angels and Fort Pickens.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>History</span><span>Family</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Pensacola Beach</span><span class="ap">Free</span></li><li><span>Naval Air Museum</span><span class="ap">Free</span></li><li><span>Blue Angels Practice</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=neworleans&amp;mode=escape&amp;dest=biloxi">
       <div class="dest-top"><div class="dest-name">Biloxi</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Gulf Coast casino city. White sand beaches, historic lighthouse and fresh seafood.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Nightlife</span><span>History</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Beau Rivage Casino</span><span class="ap">Free</span></li><li><span>Biloxi Beach</span><span class="ap">Free</span></li><li><span>Biloxi Lighthouse</span><span class="ap">$5</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=neworleans&amp;mode=escape&amp;dest=lafayette">
       <div class="dest-top"><div class="dest-name">Lafayette</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Cajun heart of Louisiana. Best boudin, Cajun music halls, zydeco dancing and Breaux Bridge crawfish.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Food</span><span>Music</span><span>Culture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Prejeans Cajun Music</span><span class="ap">Free</span></li><li><span>Crawfish Boil</span><span class="ap">$25</span></li><li><span>Vermilionville</span><span class="ap">$10</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=neworleans&amp;mode=escape&amp;dest=mobile">
       <div class="dest-top"><div class="dest-name">Mobile</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Americas original Mardi Gras city. Battleship USS Alabama, historic downtown and great seafood.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Maritime</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$75</b> / night</div>
+      <ul class="dest-acts"><li><span>USS Alabama Battleship</span><span class="ap">$20</span></li><li><span>Battleship Memorial Park</span><span class="ap">$20</span></li><li><span>Azalea Trail Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=neworleans&amp;mode=escape&amp;dest=gulf-shores">
       <div class="dest-top"><div class="dest-name">Gulf Shores</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Alabama Gulf Coast. Pristine white sand beaches, fresh Gulf shrimp and dolphin tours.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Nature</span><span>Family</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Gulf Shores Beach</span><span class="ap">Free</span></li><li><span>Dolphin Cruise</span><span class="ap">$25</span></li><li><span>Gulf State Park Hiking</span><span class="ap">$3</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=neworleans&amp;mode=escape&amp;dest=houston">
       <div class="dest-top"><div class="dest-name">Houston</div><div class="dest-dr">5.5hr drive</div></div>
       <div class="dest-desc">Americas most diverse city. NASA Space Center, Museum District and incredible food from 150 countries.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Culture</span><span>Food</span><span>Family</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>NASA Space Center</span><span class="ap">$35</span></li><li><span>Museum of Natural Science</span><span class="ap">$20</span></li><li><span>Texas BBQ Scene</span><span class="ap">$25</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=neworleans&amp;mode=escape&amp;dest=memphis">
       <div class="dest-top"><div class="dest-name">Memphis</div><div class="dest-dr">6hr drive</div></div>
       <div class="dest-desc">Blues music birthplace. Graceland, Beale Street, legendary BBQ ribs and National Civil Rights Museum.</div>
-    </div>
+      <div class="dest-tags"><span>Music</span><span>Food</span><span>History</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Graceland Tour</span><span class="ap">$45</span></li><li><span>Beale Street Blues</span><span class="ap">$5</span></li><li><span>Central BBQ Memphis</span><span class="ap">$25</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in New Orleans This Weekend</h2>

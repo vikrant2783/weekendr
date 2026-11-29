@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,44 +106,80 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Seattle</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Seattle — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Seattle — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=seattle&amp;mode=escape&amp;dest=mount-rainier">
       <div class="dest-top"><div class="dest-name">Mount Rainier</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Pacific Northwest icon. 14411-foot volcano, wildflower meadows and Paradise visitor area.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Hiking</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Paradise Visitor Area</span><span class="ap">$35</span></li><li><span>Skyline Trail Hike</span><span class="ap">$35</span></li><li><span>Reflection Lakes</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=seattle&amp;mode=escape&amp;dest=leavenworth">
       <div class="dest-top"><div class="dest-name">Leavenworth</div><div class="dest-dr">2.5hr drive</div></div>
       <div class="dest-desc">Bavarian alpine village in the Cascades. Oktoberfest, rock climbing and Christmas lights.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Charming</span><span>Mountains</span><span>Adventure</span></div>
+      <div class="dest-price">🏨 Stays from <b>$140</b> / night</div>
+      <ul class="dest-acts"><li><span>Icicle River Walk</span><span class="ap">Free</span></li><li><span>Rock Climbing Peshastin</span><span class="ap">$25</span></li><li><span>Sleigh Ride Winter</span><span class="ap">$45</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=seattle&amp;mode=escape&amp;dest=olympic-national-park">
       <div class="dest-top"><div class="dest-name">Olympic National Park</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Three ecosystems: rainforest, Pacific coast and glacier peaks. Hoh Rain Forest unmissable.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Rainforest</span><span>Coast</span><span>Mountains</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Hoh Rain Forest Walk</span><span class="ap">$35 park fee</span></li><li><span>Hurricane Ridge Hike</span><span class="ap">$35 park fee</span></li><li><span>Rialto Beach Tide Pools</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=seattle&amp;mode=escape&amp;dest=olympic-national-park">
       <div class="dest-top"><div class="dest-name">Olympic National Park</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Three ecosystems: rainforest, Pacific coast and glacier peaks. Americas most diverse park.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Rainforest</span><span>Coast</span><span>Mountains</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Hoh Rain Forest Walk</span><span class="ap">$35 park fee</span></li><li><span>Hurricane Ridge Hike</span><span class="ap">$35 park fee</span></li><li><span>Rialto Beach Tide Pools</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=seattle&amp;mode=escape&amp;dest=san-juan-islands">
       <div class="dest-top"><div class="dest-name">San Juan Islands</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Pacific Northwest archipelago. Orca whale watching, sea kayaking and stunning island sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Marine Life</span><span>Island</span><span>Adventure</span></div>
+      <div class="dest-price">🏨 Stays from <b>$150</b> / night</div>
+      <ul class="dest-acts"><li><span>Orca Whale Watching</span><span class="ap">$90</span></li><li><span>Lime Kiln Point Sunset</span><span class="ap">Free</span></li><li><span>Sea Kayak Tour</span><span class="ap">$75</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=seattle&amp;mode=escape&amp;dest=portland">
       <div class="dest-top"><div class="dest-name">Portland</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">City of Roses. Powells Books, food cart pods, Forest Park hiking and craft beer paradise.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Food</span><span>Outdoors</span><span>City</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Powell Books Browse</span><span class="ap">Free</span></li><li><span>Food Cart Pod Tour</span><span class="ap">$10</span></li><li><span>Forest Park Hike</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=seattle&amp;mode=escape&amp;dest=cannon-beach">
       <div class="dest-top"><div class="dest-name">Cannon Beach</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Oregon coast paradise. Haystack Rock tide pools, Ecola State Park and art galleries.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Coast</span><span>Art</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Haystack Rock Tide Pools</span><span class="ap">Free</span></li><li><span>Ecola State Park Hike</span><span class="ap">$5</span></li><li><span>Cannon Beach Galleries</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=seattle&amp;mode=escape&amp;dest=bend">
       <div class="dest-top"><div class="dest-name">Bend</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">High Desert adventure hub. Smith Rock climbing, Mt Bachelor skiing and Deschutes Brewery.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Adventure</span><span>Outdoors</span><span>Beer</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Smith Rock State Park</span><span class="ap">$5</span></li><li><span>Mt Bachelor Skiing</span><span class="ap">$95</span></li><li><span>Deschutes Brewery Tour</span><span class="ap">$8</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=seattle&amp;mode=escape&amp;dest=crater-lake">
       <div class="dest-top"><div class="dest-name">Crater Lake</div><div class="dest-dr">5.5hr drive</div></div>
       <div class="dest-desc">Americas deepest lake. Deepest blue water in the world, Wizard Island boat tours.</div>
-    </div>
+      <div class="dest-tags"><span>Scenic</span><span>Nature</span><span>Lake</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Crater Lake Rim Drive</span><span class="ap">$35</span></li><li><span>Wizard Island Boat Tour</span><span class="ap">$45</span></li><li><span>Discovery Point Trail</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Seattle This Weekend</h2>

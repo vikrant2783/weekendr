@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,44 +106,80 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Denver</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Denver — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Denver — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=denver&amp;mode=escape&amp;dest=rocky-mountain-np">
       <div class="dest-top"><div class="dest-name">Rocky Mountain NP</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Americas mountain paradise. Elk meadows, alpine lakes, Trail Ridge Road above the clouds.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Wildlife</span><span>Hiking</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Trail Ridge Road Drive</span><span class="ap">$35 park fee</span></li><li><span>Elk Viewing at Dawn</span><span class="ap">Free</span></li><li><span>Emerald Lake Hike</span><span class="ap">$35 park fee</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=denver&amp;mode=escape&amp;dest=breckenridge">
       <div class="dest-top"><div class="dest-name">Breckenridge</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Colorado ski town. Main Street, summer hiking, rafting and stunning mountain scenery.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Ski Town</span><span>Outdoor</span></div>
+      <div class="dest-price">🏨 Stays from <b>$140</b> / night</div>
+      <ul class="dest-acts"><li><span>Mountain Biking Breck</span><span class="ap">From $45</span></li><li><span>White Water Rafting</span><span class="ap">From $55</span></li><li><span>Main Street and Brews</span><span class="ap">From $20</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=denver&amp;mode=escape&amp;dest=colorado-springs">
       <div class="dest-top"><div class="dest-name">Colorado Springs</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Garden of the Gods, Pikes Peak, Cheyenne Mountain Zoo and US Olympic Training Center.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Family</span><span>Nature</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Garden of the Gods</span><span class="ap">Free</span></li><li><span>Pikes Peak Cog Railway</span><span class="ap">$65</span></li><li><span>Cheyenne Mountain Zoo</span><span class="ap">$25</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=denver&amp;mode=escape&amp;dest=vail">
       <div class="dest-top"><div class="dest-name">Vail</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">World-famous ski resort. European village, best skiing in the Rockies and summer hiking.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Ski Town</span><span>Upscale</span></div>
+      <div class="dest-price">🏨 Stays from <b>$200</b> / night</div>
+      <ul class="dest-acts"><li><span>Vail Mountain Ski</span><span class="ap">$240</span></li><li><span>Betty Ford Alpine Gardens</span><span class="ap">Free</span></li><li><span>Gondola One Ride</span><span class="ap">$30</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=denver&amp;mode=escape&amp;dest=aspen">
       <div class="dest-top"><div class="dest-name">Aspen</div><div class="dest-dr">3.5hr drive</div></div>
       <div class="dest-desc">Americas most glamorous mountain town. Celebrity skiing, gourmet food and music festivals.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Upscale</span><span>Ski Town</span></div>
+      <div class="dest-price">🏨 Stays from <b>$300</b> / night</div>
+      <ul class="dest-acts"><li><span>Aspen Mountain Ski</span><span class="ap">$260</span></li><li><span>Maroon Bells Hike</span><span class="ap">$10</span></li><li><span>Aspen Gondola Ride</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=denver&amp;mode=escape&amp;dest=moab">
       <div class="dest-top"><div class="dest-name">Moab</div><div class="dest-dr">3.5hr drive</div></div>
       <div class="dest-desc">Red rock adventure capital. Arches National Park, Canyonlands, mountain biking and stargazing.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Desert</span><span>Adventure</span><span>Camping</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Arches National Park</span><span class="ap">$35</span></li><li><span>Canyonlands Overlook</span><span class="ap">$35</span></li><li><span>Colorado River Rafting</span><span class="ap">$55</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=denver&amp;mode=escape&amp;dest=mesa-verde">
       <div class="dest-top"><div class="dest-name">Mesa Verde</div><div class="dest-dr">6hr drive</div></div>
       <div class="dest-desc">Ancestral Puebloan cliff dwellings. 700-year-old cliff palaces and mesa hikes.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Nature</span><span>Desert</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Cliff Palace Tour</span><span class="ap">$35</span></li><li><span>Balcony House Tour</span><span class="ap">$35</span></li><li><span>Chapin Mesa Trail</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=denver&amp;mode=escape&amp;dest=salt-lake-city">
       <div class="dest-top"><div class="dest-name">Salt Lake City</div><div class="dest-dr">6hr drive</div></div>
       <div class="dest-desc">Gateway to the West. Temple Square, Great Salt Lake and incredible skiing 30 min away.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Culture</span><span>Mountains</span><span>Outdoors</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Temple Square Tour</span><span class="ap">Free</span></li><li><span>Natural History Museum</span><span class="ap">$15</span></li><li><span>Bonneville Salt Flats</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=denver&amp;mode=escape&amp;dest=zion-national-park">
       <div class="dest-top"><div class="dest-name">Zion National Park</div><div class="dest-dr">7hr drive</div></div>
       <div class="dest-desc">Angels Landing, The Narrows, emerald pools. Americas most visited national park.</div>
-    </div>
+      <div class="dest-tags"><span>Nature</span><span>Hiking</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Angels Landing Hike</span><span class="ap">$35</span></li><li><span>The Narrows Hike</span><span class="ap">Free</span></li><li><span>Emerald Pools Trail</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Denver This Weekend</h2>

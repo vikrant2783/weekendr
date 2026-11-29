@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -96,38 +108,70 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
   <h2>Best Weekend Getaways from Columbus</h2>
   <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Columbus — sorted by distance, each with hotel prices and bookable activities once you open them in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=columbus&amp;mode=escape&amp;dest=hocking-hills">
       <div class="dest-top"><div class="dest-name">Hocking Hills</div><div class="dest-dr">1hr drive</div></div>
       <div class="dest-desc">Ohio's wild side. Waterfall caves, towering cliffs, forest cabins and the best hiking in the state.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Nature</span><span>Hiking</span><span>Cabins</span></div>
+      <div class="dest-price">🏨 Stays from <b>$70</b> / night</div>
+      <ul class="dest-acts"><li><span>Old Man's Cave Hike</span><span class="ap">Free</span></li><li><span>Ash Cave Waterfall</span><span class="ap">Free</span></li><li><span>Canopy Zipline Tour</span><span class="ap">From $89</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=columbus&amp;mode=escape&amp;dest=dayton">
       <div class="dest-top"><div class="dest-name">Dayton</div><div class="dest-dr">1.25hr drive</div></div>
       <div class="dest-desc">Birthplace of flight. The huge free Air Force museum, aviation history and a lively riverfront.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Family</span><span>Budget</span></div>
+      <div class="dest-price">🏨 Stays from <b>$75</b> / night</div>
+      <ul class="dest-acts"><li><span>National Museum of the US Air Force</span><span class="ap">Free</span></li><li><span>Carillon Historical Park</span><span class="ap">$14</span></li><li><span>Riverscape River Run</span><span class="ap">From $15</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=columbus&amp;mode=escape&amp;dest=amish-country">
       <div class="dest-top"><div class="dest-name">Amish Country</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Holmes County slow country. Buggy rides, cheese factories, quilt shops and farm-to-table pie.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Culture</span><span>Food</span><span>Peaceful</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Amish Farm Tour</span><span class="ap">From $25</span></li><li><span>Cheese Factory Tasting</span><span class="ap">Free</span></li><li><span>Berlin Village Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=columbus&amp;mode=escape&amp;dest=cincinnati">
       <div class="dest-top"><div class="dest-name">Cincinnati</div><div class="dest-dr">1.75hr drive</div></div>
       <div class="dest-desc">Riverfront city on the Ohio. Top-ranked zoo, chili parlors, markets and big-league sports.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>City</span><span>Food</span><span>Family</span></div>
+      <div class="dest-price">🏨 Stays from <b>$85</b> / night</div>
+      <ul class="dest-acts"><li><span>Cincinnati Zoo</span><span class="ap">$22</span></li><li><span>Findlay Market</span><span class="ap">Free</span></li><li><span>Riverfront Bike Ride</span><span class="ap">From $20</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=columbus&amp;mode=escape&amp;dest=cleveland">
       <div class="dest-top"><div class="dest-name">Cleveland</div><div class="dest-dr">2.25hr drive</div></div>
       <div class="dest-desc">Rock and roll on Lake Erie. The Hall of Fame, West Side Market and sunset lake cruises.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Music</span><span>City</span><span>Lake</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Rock &amp; Roll Hall of Fame</span><span class="ap">$35</span></li><li><span>West Side Market</span><span class="ap">Free</span></li><li><span>Lake Erie Sunset Cruise</span><span class="ap">From $30</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=columbus&amp;mode=escape&amp;dest=put-in-bay">
       <div class="dest-top"><div class="dest-name">Put-in-Bay</div><div class="dest-dr">2.5hr drive</div></div>
       <div class="dest-desc">Lake Erie island party. Ferry over, golf carts everywhere, lake beaches and island bars.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Island</span><span>Beach</span><span>Nightlife</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Miller Ferry Ride</span><span class="ap">$8</span></li><li><span>Perry's Victory Monument</span><span class="ap">$10</span></li><li><span>Island Golf Cart Day</span><span class="ap">From $60</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=columbus&amp;mode=escape&amp;dest=indianapolis">
       <div class="dest-top"><div class="dest-name">Indianapolis</div><div class="dest-dr">2.75hr drive</div></div>
       <div class="dest-desc">The Racing Capital. Speedway museum, a walkable canal and the world's biggest children's museum.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>City</span><span>Family</span><span>Sports</span></div>
+      <div class="dest-price">🏨 Stays from <b>$85</b> / night</div>
+      <ul class="dest-acts"><li><span>Indianapolis Motor Speedway Museum</span><span class="ap">$15</span></li><li><span>Canal Walk and Gondola</span><span class="ap">From $30</span></li><li><span>Children's Museum of Indianapolis</span><span class="ap">$30</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=columbus&amp;mode=escape&amp;dest=pittsburgh">
       <div class="dest-top"><div class="dest-name">Pittsburgh</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">City of bridges. Ride the inclines, eat in the Strip District and watch three rivers meet.</div>
-    </div>
+      <div class="dest-tags"><span>City</span><span>Views</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$95</b> / night</div>
+      <ul class="dest-acts"><li><span>Duquesne Incline</span><span class="ap">$5</span></li><li><span>Andy Warhol Museum</span><span class="ap">$25</span></li><li><span>Strip District Food Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Columbus This Weekend</h2>

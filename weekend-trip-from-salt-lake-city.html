@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -96,38 +108,70 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
   <h2>Best Weekend Getaways from Salt Lake City</h2>
   <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Salt Lake City — sorted by distance, each with hotel prices and bookable activities once you open them in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=saltlakecity&amp;mode=escape&amp;dest=park-city">
       <div class="dest-top"><div class="dest-name">Park City</div><div class="dest-dr">0.75hr drive</div></div>
       <div class="dest-desc">Ski town royalty. A storybook Main Street, Olympic legacy and alpine rides all year.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Upscale</span><span>Main Street</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Main Street Stroll</span><span class="ap">Free</span></li><li><span>Alpine Coaster</span><span class="ap">From $30</span></li><li><span>Utah Olympic Park</span><span class="ap">From $20</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=saltlakecity&amp;mode=escape&amp;dest=antelope-island">
       <div class="dest-top"><div class="dest-name">Antelope Island</div><div class="dest-dr">0.75hr drive</div></div>
       <div class="dest-desc">Bison on an island in the Great Salt Lake. Float in salt water and watch unreal sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Wildlife</span><span>Lake</span><span>Unique</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Bison Viewing Drive</span><span class="ap">$15</span></li><li><span>Float in the Great Salt Lake</span><span class="ap">Free</span></li><li><span>Island Hiking</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=saltlakecity&amp;mode=escape&amp;dest=ogden">
       <div class="dest-top"><div class="dest-name">Ogden</div><div class="dest-dr">0.75hr drive</div></div>
       <div class="dest-desc">Historic railroad town reborn. 25th Street eats, a free air museum and mountain adventures.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Mountains</span><span>Budget</span></div>
+      <div class="dest-price">🏨 Stays from <b>$75</b> / night</div>
+      <ul class="dest-acts"><li><span>Historic 25th Street</span><span class="ap">Free</span></li><li><span>Hill Aerospace Museum</span><span class="ap">Free</span></li><li><span>Ogden River Kayak</span><span class="ap">From $35</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=saltlakecity&amp;mode=escape&amp;dest=sundance-and-provo-canyon">
       <div class="dest-top"><div class="dest-name">Sundance and Provo Canyon</div><div class="dest-dr">1hr drive</div></div>
       <div class="dest-desc">Robert Redford's mountain hideaway. Waterfalls, the Alpine Loop and a famous zipline.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Waterfall</span><span>Mountains</span><span>Romantic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Bridal Veil Falls</span><span class="ap">Free</span></li><li><span>Sundance ZipTour</span><span class="ap">From $69</span></li><li><span>Alpine Loop Drive</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=saltlakecity&amp;mode=escape&amp;dest=moab">
       <div class="dest-top"><div class="dest-name">Moab</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Red rock capital. Arches and Canyonlands, river rafting and the best off-roading in America.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Desert</span><span>National Park</span><span>Adventure</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Arches National Park</span><span class="ap">$30 park fee</span></li><li><span>Delicate Arch Hike</span><span class="ap">Free</span></li><li><span>Colorado River Rafting</span><span class="ap">From $65</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=saltlakecity&amp;mode=escape&amp;dest=zion-national-park">
       <div class="dest-top"><div class="dest-name">Zion National Park</div><div class="dest-dr">4.25hr drive</div></div>
       <div class="dest-desc">Cathedral cliffs and The Narrows. Shuttle the canyon, wade the Virgin River, watch the light change.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>National Park</span><span>Hiking</span><span>Desert</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Zion Canyon Shuttle</span><span class="ap">$35 park fee</span></li><li><span>The Narrows Riverside Walk</span><span class="ap">Free</span></li><li><span>Canyon Overlook Trail</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=saltlakecity&amp;mode=escape&amp;dest=bryce-canyon">
       <div class="dest-top"><div class="dest-name">Bryce Canyon</div><div class="dest-dr">4.25hr drive</div></div>
       <div class="dest-desc">A forest of orange hoodoos. Sunrise at the rim, the Navajo Loop and the darkest skies around.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>National Park</span><span>Views</span><span>Unique</span></div>
+      <div class="dest-price">🏨 Stays from <b>$95</b> / night</div>
+      <ul class="dest-acts"><li><span>Navajo Loop Trail</span><span class="ap">$35 park fee</span></li><li><span>Sunrise Point</span><span class="ap">Free</span></li><li><span>Rim Trail Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=saltlakecity&amp;mode=escape&amp;dest=jackson-hole">
       <div class="dest-top"><div class="dest-name">Jackson Hole</div><div class="dest-dr">4.75hr drive</div></div>
       <div class="dest-desc">The Tetons and cowboy luxury. Grand Teton National Park, Jenny Lake and the famous antler arches.</div>
-    </div>
+      <div class="dest-tags"><span>Mountains</span><span>Wildlife</span><span>Upscale</span></div>
+      <div class="dest-price">🏨 Stays from <b>$150</b> / night</div>
+      <ul class="dest-acts"><li><span>Grand Teton National Park</span><span class="ap">$35 park fee</span></li><li><span>Jenny Lake Boat</span><span class="ap">From $20</span></li><li><span>Town Square Arches</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Salt Lake City This Weekend</h2>

@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -96,38 +108,70 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
   <h2>Best Weekend Getaways from Charlotte</h2>
   <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Charlotte — sorted by distance, each with hotel prices and bookable activities once you open them in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=charlotte&amp;mode=escape&amp;dest=lake-norman">
       <div class="dest-top"><div class="dest-name">Lake Norman</div><div class="dest-dr">0.5hr drive</div></div>
       <div class="dest-desc">Charlotte's big lake playground. Boat days, lakeside dinners and easy state park beaches.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Lake</span><span>Boating</span><span>Relaxed</span></div>
+      <div class="dest-price">🏨 Stays from <b>$85</b> / night</div>
+      <ul class="dest-acts"><li><span>Boat Rental</span><span class="ap">From $75</span></li><li><span>Lake Norman State Park</span><span class="ap">Free</span></li><li><span>Jet Ski Rental</span><span class="ap">From $65</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=charlotte&amp;mode=escape&amp;dest=blowing-rock">
       <div class="dest-top"><div class="dest-name">Blowing Rock</div><div class="dest-dr">1.75hr drive</div></div>
       <div class="dest-desc">Blue Ridge storybook town. Grandfather Mountain, parkway drives and a main street made for weekends.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Charming</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$95</b> / night</div>
+      <ul class="dest-acts"><li><span>Grandfather Mountain</span><span class="ap">$28</span></li><li><span>The Blowing Rock</span><span class="ap">$9</span></li><li><span>Blue Ridge Parkway Drive</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=charlotte&amp;mode=escape&amp;dest=greenville">
       <div class="dest-top"><div class="dest-name">Greenville</div><div class="dest-dr">1.75hr drive</div></div>
       <div class="dest-desc">The surprise of the South. A waterfall in the middle of downtown, bike trails and great food.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Waterfall</span><span>Food</span><span>Charming</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Falls Park on the Reedy</span><span class="ap">Free</span></li><li><span>Swamp Rabbit Trail Bike</span><span class="ap">From $25</span></li><li><span>Downtown Food Tour</span><span class="ap">From $55</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=charlotte&amp;mode=escape&amp;dest=asheville">
       <div class="dest-top"><div class="dest-name">Asheville</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Mountain arts town. Biltmore's grandeur, a legendary brewery scene and Blue Ridge views.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Art</span><span>Breweries</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Biltmore Estate</span><span class="ap">$85</span></li><li><span>Blue Ridge Parkway</span><span class="ap">Free</span></li><li><span>Brewery Tour</span><span class="ap">From $45</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=charlotte&amp;mode=escape&amp;dest=wilmington">
       <div class="dest-top"><div class="dest-name">Wilmington</div><div class="dest-dr">3.5hr drive</div></div>
       <div class="dest-desc">Historic port city. Riverwalk strolls, a WWII battleship and Wrightsville Beach minutes away.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Historic</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Riverwalk Stroll</span><span class="ap">Free</span></li><li><span>Wrightsville Beach Day</span><span class="ap">Free</span></li><li><span>Battleship North Carolina</span><span class="ap">$15</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=charlotte&amp;mode=escape&amp;dest=charleston">
       <div class="dest-top"><div class="dest-name">Charleston</div><div class="dest-dr">3.5hr drive</div></div>
       <div class="dest-desc">Crown jewel of the South. Rainbow Row, Fort Sumter, world-class restaurants and the best shrimp and grits.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Historic</span><span>Food</span><span>Beach</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Rainbow Row Walk</span><span class="ap">Free</span></li><li><span>Fort Sumter Ferry Tour</span><span class="ap">$35</span></li><li><span>Lowcountry Food Tour</span><span class="ap">$65</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=charlotte&amp;mode=escape&amp;dest=atlanta">
       <div class="dest-top"><div class="dest-name">Atlanta</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Capital of the New South. World of Coke, MLK historic sites, incredible food and the famous BeltLine.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>City</span><span>Culture</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>World of Coca-Cola</span><span class="ap">$20</span></li><li><span>MLK Historic Site</span><span class="ap">Free</span></li><li><span>Atlanta BeltLine</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=charlotte&amp;mode=escape&amp;dest=gatlinburg">
       <div class="dest-top"><div class="dest-name">Gatlinburg</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Gateway to the Smokies. Mountain coasters, moonshine tastings and America's most visited national park.</div>
-    </div>
+      <div class="dest-tags"><span>Mountains</span><span>Family</span><span>Cabins</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Great Smoky Mountains National Park</span><span class="ap">Free</span></li><li><span>Gatlinburg SkyPark</span><span class="ap">$30</span></li><li><span>Moonshine Tasting</span><span class="ap">From $10</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Charlotte This Weekend</h2>

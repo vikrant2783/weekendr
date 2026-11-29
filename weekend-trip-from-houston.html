@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,40 +106,72 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Houston</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Houston — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Houston — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=houston&amp;mode=escape&amp;dest=galveston">
       <div class="dest-top"><div class="dest-name">Galveston</div><div class="dest-dr">1hr drive</div></div>
       <div class="dest-desc">Gulf Coast island escape. Pleasure Pier, beach days and fresh Gulf shrimp.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>History</span><span>Family</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Pleasure Pier</span><span class="ap">From $25</span></li><li><span>Moody Gardens</span><span class="ap">From $25</span></li><li><span>Historic Strand District</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=houston&amp;mode=escape&amp;dest=lake-charles">
       <div class="dest-top"><div class="dest-name">Lake Charles</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Cajun Coast. Creole Nature Trail, amazing boudin and the best crawfish boils in Louisiana.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Cajun</span><span>Lake</span><span>Budget</span></div>
+      <div class="dest-price">🏨 Stays from <b>$70</b> / night</div>
+      <ul class="dest-acts"><li><span>Creole Nature Trail</span><span class="ap">Free</span></li><li><span>Crawfish Boil</span><span class="ap">$25</span></li><li><span>Contraband Bayou Kayak</span><span class="ap">$35</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=houston&amp;mode=escape&amp;dest=austin">
       <div class="dest-top"><div class="dest-name">Austin</div><div class="dest-dr">2.5hr drive</div></div>
       <div class="dest-desc">Live music capital. Sixth Street, legendary BBQ, Lady Bird Lake and best food trucks.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Music</span><span>Food</span><span>Nightlife</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>6th Street Live Music</span><span class="ap">Free</span></li><li><span>Franklin BBQ</span><span class="ap">$20</span></li><li><span>Lady Bird Lake Kayak</span><span class="ap">$25</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=houston&amp;mode=escape&amp;dest=san-antonio">
       <div class="dest-top"><div class="dest-name">San Antonio</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Texas history. The Alamo, River Walk, world-famous Tex-Mex and festive Pearl District.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Food</span><span>River Walk</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>River Walk Boat Tour</span><span class="ap">$12</span></li><li><span>The Alamo</span><span class="ap">Free</span></li><li><span>Tex-Mex Food Tour</span><span class="ap">$55</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=houston&amp;mode=escape&amp;dest=new-braunfels">
       <div class="dest-top"><div class="dest-name">New Braunfels</div><div class="dest-dr">3.5hr drive</div></div>
       <div class="dest-desc">Texas Riviera. Guadalupe River tubing, Schlitterbahn waterpark and German heritage.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Adventure</span><span>Family</span><span>River</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Guadalupe River Tubing</span><span class="ap">$25</span></li><li><span>Schlitterbahn Waterpark</span><span class="ap">$55</span></li><li><span>Gruene Historic District</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=houston&amp;mode=escape&amp;dest=port-aransas">
       <div class="dest-top"><div class="dest-name">Port Aransas</div><div class="dest-dr">3.5hr drive</div></div>
       <div class="dest-desc">Texas beach paradise. Pristine Gulf beaches, dolphin tours and deep-sea fishing.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Fishing</span><span>Nature</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Dolphin Tour</span><span class="ap">$25</span></li><li><span>Deep Sea Fishing</span><span class="ap">$85</span></li><li><span>Mustang Island Beach</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=houston&amp;mode=escape&amp;dest=fredericksburg">
       <div class="dest-top"><div class="dest-name">Fredericksburg</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Texas Hill Country gem. Wine trail with 50+ wineries, peach orchards and German Main Street.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Wine Country</span><span>Charming</span><span>Romantic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Wine Trail Tour</span><span class="ap">$65</span></li><li><span>Enchanted Rock Hike</span><span class="ap">$7</span></li><li><span>Peach Orchard Tour</span><span class="ap">$10</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=houston&amp;mode=escape&amp;dest=new-orleans">
       <div class="dest-top"><div class="dest-name">New Orleans</div><div class="dest-dr">5.5hr drive</div></div>
       <div class="dest-desc">Americas most unique city. Jazz, incredible Creole food, voodoo history and legendary nightlife.</div>
-    </div>
+      <div class="dest-tags"><span>Music</span><span>Food</span><span>Culture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>French Quarter Walk</span><span class="ap">Free</span></li><li><span>Frenchmen St Jazz</span><span class="ap">$5</span></li><li><span>Creole Food Tour</span><span class="ap">$55</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Houston This Weekend</h2>

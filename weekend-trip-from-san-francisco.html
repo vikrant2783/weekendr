@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,44 +106,80 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from San Francisco</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from San Francisco — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from San Francisco — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=sf&amp;mode=escape&amp;dest=napa-valley">
       <div class="dest-top"><div class="dest-name">Napa Valley</div><div class="dest-dr">1hr drive</div></div>
       <div class="dest-desc">World-famous wine country. Rolling vineyards, Michelin restaurants, hot air balloons.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Wine</span><span>Food Scene</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$160</b> / night</div>
+      <ul class="dest-acts"><li><span>Napa Wine Train</span><span class="ap">From $130</span></li><li><span>Hot Air Balloon</span><span class="ap">From $220</span></li><li><span>Wine Tasting Tour</span><span class="ap">From $85</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sf&amp;mode=escape&amp;dest=wine-country-sonoma">
       <div class="dest-top"><div class="dest-name">Wine Country Sonoma</div><div class="dest-dr">1hr drive</div></div>
       <div class="dest-desc">Californias best wine experience. More intimate than Napa, farm-to-table food and redwoods.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Wine Country</span><span>Food Scene</span><span>Relaxed</span></div>
+      <div class="dest-price">🏨 Stays from <b>$150</b> / night</div>
+      <ul class="dest-acts"><li><span>Sonoma Wine Tasting</span><span class="ap">$55</span></li><li><span>Sonoma Plaza Walk</span><span class="ap">Free</span></li><li><span>Armstrong Redwoods</span><span class="ap">$10</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sf&amp;mode=escape&amp;dest=santa-cruz">
       <div class="dest-top"><div class="dest-name">Santa Cruz</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Surf city. Boardwalk amusement park, redwood hikes, natural bridges and perfect waves.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Surfing</span><span>Nature</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Santa Cruz Boardwalk</span><span class="ap">$10</span></li><li><span>Redwood Hike UCSC</span><span class="ap">Free</span></li><li><span>Natural Bridges State Beach</span><span class="ap">$10</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sf&amp;mode=escape&amp;dest=point-reyes">
       <div class="dest-top"><div class="dest-name">Point Reyes</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Wild and windswept. Elephant seals, historic lighthouse, tule elk herds and coastal hiking.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Wildlife</span><span>Nature</span><span>Coast</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Elephant Seal Viewing</span><span class="ap">Free</span></li><li><span>Point Reyes Lighthouse</span><span class="ap">$15</span></li><li><span>Tule Elk Reserve</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sf&amp;mode=escape&amp;dest=monterey">
       <div class="dest-top"><div class="dest-name">Monterey</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Marine paradise. Sea otters at world-famous aquarium, 17-Mile Drive and Big Sur.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Marine Life</span><span>Scenic Drive</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$140</b> / night</div>
+      <ul class="dest-acts"><li><span>Monterey Bay Aquarium</span><span class="ap">$50</span></li><li><span>17-Mile Drive</span><span class="ap">$11.50</span></li><li><span>Whale Watching</span><span class="ap">From $45</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sf&amp;mode=escape&amp;dest=lake-tahoe">
       <div class="dest-top"><div class="dest-name">Lake Tahoe</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Sierra Nevada jewel. Crystal-clear mountain lake, skiing, kayaking and spectacular sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Lake</span><span>Adventure</span></div>
+      <div class="dest-price">🏨 Stays from <b>$160</b> / night</div>
+      <ul class="dest-acts"><li><span>Lake Tahoe Kayak</span><span class="ap">$45</span></li><li><span>Heavenly Ski Resort</span><span class="ap">$225</span></li><li><span>Emerald Bay Hike</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sf&amp;mode=escape&amp;dest=big-sur">
       <div class="dest-top"><div class="dest-name">Big Sur</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Most dramatic coastline in America. McWay Falls, Bixby Bridge and Pfeiffer Beach purple sand.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Coast</span><span>Nature</span><span>Romantic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$200</b> / night</div>
+      <ul class="dest-acts"><li><span>McWay Falls</span><span class="ap">$10</span></li><li><span>Bixby Bridge Photo</span><span class="ap">Free</span></li><li><span>Pfeiffer Beach</span><span class="ap">$12</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sf&amp;mode=escape&amp;dest=mendocino">
       <div class="dest-top"><div class="dest-name">Mendocino</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Northern California coastal village. Headlands bluffs, whale watching and redwood wine country.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Scenic</span><span>Art</span><span>Romantic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$160</b> / night</div>
+      <ul class="dest-acts"><li><span>Headlands Bluff Walk</span><span class="ap">Free</span></li><li><span>Whale Watching Season</span><span class="ap">$45</span></li><li><span>Mendocino Art Center</span><span class="ap">$10</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sf&amp;mode=escape&amp;dest=yosemite">
       <div class="dest-top"><div class="dest-name">Yosemite</div><div class="dest-dr">3.5hr drive</div></div>
       <div class="dest-desc">Americas most iconic park. El Capitan, Half Dome, Yosemite Falls and stunning valley.</div>
-    </div>
+      <div class="dest-tags"><span>Mountains</span><span>Nature</span><span>Iconic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$150</b> / night</div>
+      <ul class="dest-acts"><li><span>Valley Floor Walk</span><span class="ap">$35</span></li><li><span>Yosemite Falls Hike</span><span class="ap">$35</span></li><li><span>Mirror Lake Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in San Francisco This Weekend</h2>

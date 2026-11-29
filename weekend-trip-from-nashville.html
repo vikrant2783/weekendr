@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,40 +106,72 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Nashville</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Nashville — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Nashville — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=nashville&amp;mode=escape&amp;dest=jack-daniels-distillery">
       <div class="dest-top"><div class="dest-name">Jack Daniels Distillery</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Lynchburg Tennessee. Birthplace of the worlds most popular whiskey and charming small town.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Whiskey</span><span>History</span><span>Charming</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Jack Daniels Distillery Tour</span><span class="ap">$20</span></li><li><span>Whiskey Tasting</span><span class="ap">$25</span></li><li><span>Lynchburg Village Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nashville&amp;mode=escape&amp;dest=chattanooga">
       <div class="dest-top"><div class="dest-name">Chattanooga</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Scenic city on Tennessee River. Lookout Mountain, Ruby Falls, Tennessee Aquarium.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Adventure</span><span>Family</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Lookout Mountain</span><span class="ap">$9</span></li><li><span>Ruby Falls Underground</span><span class="ap">$25</span></li><li><span>Tennessee Aquarium</span><span class="ap">$35</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nashville&amp;mode=escape&amp;dest=chattanooga">
       <div class="dest-top"><div class="dest-name">Chattanooga</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Tennessee Aquarium, Lookout Mountain, rock climbing and Tennessee River sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Adventure</span><span>Family</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Lookout Mountain</span><span class="ap">$9</span></li><li><span>Ruby Falls Underground</span><span class="ap">$25</span></li><li><span>Tennessee Aquarium</span><span class="ap">$35</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nashville&amp;mode=escape&amp;dest=great-smoky-mountains">
       <div class="dest-top"><div class="dest-name">Great Smoky Mountains</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Americas most visited national park. Elk herds, Clingmans Dome and mountain hiking.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Nature</span><span>Wildlife</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Alum Cave Trail</span><span class="ap">Free</span></li><li><span>Clingmans Dome</span><span class="ap">Free</span></li><li><span>Elk Watching Cataloochee</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nashville&amp;mode=escape&amp;dest=memphis">
       <div class="dest-top"><div class="dest-name">Memphis</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Blues music birthplace. Graceland, Beale Street, legendary BBQ ribs and Civil Rights Museum.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Music</span><span>Food</span><span>History</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Graceland Tour</span><span class="ap">$45</span></li><li><span>Beale Street Blues</span><span class="ap">$5</span></li><li><span>Central BBQ Memphis</span><span class="ap">$25</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nashville&amp;mode=escape&amp;dest=louisville">
       <div class="dest-top"><div class="dest-name">Louisville</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Bourbon capital of the world. Bourbon Trail, Louisville Slugger Museum and Churchill Downs.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Bourbon</span><span>Sports</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Kentucky Bourbon Trail</span><span class="ap">$65</span></li><li><span>Churchill Downs Tour</span><span class="ap">$20</span></li><li><span>Louisville Slugger Museum</span><span class="ap">$15</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nashville&amp;mode=escape&amp;dest=asheville">
       <div class="dest-top"><div class="dest-name">Asheville</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Mountain city with soul. Biltmore Estate, River Arts District and Blue Ridge Parkway.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Art</span><span>Mountains</span><span>Beer</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Biltmore Estate</span><span class="ap">$65</span></li><li><span>River Arts District</span><span class="ap">Free</span></li><li><span>Blue Ridge Parkway Drive</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nashville&amp;mode=escape&amp;dest=atlanta">
       <div class="dest-top"><div class="dest-name">Atlanta</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Capital of the New South. World of Coke, MLK historic sites and the famous BeltLine.</div>
-    </div>
+      <div class="dest-tags"><span>City</span><span>Culture</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>World of Coca-Cola</span><span class="ap">$20</span></li><li><span>MLK Historic Site</span><span class="ap">Free</span></li><li><span>Atlanta BeltLine</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Nashville This Weekend</h2>

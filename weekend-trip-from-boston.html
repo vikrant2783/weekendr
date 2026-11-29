@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,40 +106,72 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Boston</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Boston — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Boston — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=boston&amp;mode=escape&amp;dest=salem">
       <div class="dest-top"><div class="dest-name">Salem</div><div class="dest-dr">0.5hr drive</div></div>
       <div class="dest-desc">Witch trial history and a working harbor. Spooky museums, maritime past and seaside charm.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Culture</span><span>Budget</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Salem Witch Museum</span><span class="ap">$15</span></li><li><span>House of the Seven Gables</span><span class="ap">$18</span></li><li><span>Salem Harbor Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=boston&amp;mode=escape&amp;dest=newport">
       <div class="dest-top"><div class="dest-name">Newport</div><div class="dest-dr">1.2hr drive</div></div>
       <div class="dest-desc">Gilded Age grandeur. Oceanfront mansions, the famous Cliff Walk and a buzzing sailing harbor.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Coast</span><span>Charming</span></div>
+      <div class="dest-price">🏨 Stays from <b>$160</b> / night</div>
+      <ul class="dest-acts"><li><span>The Breakers Mansion</span><span class="ap">$29</span></li><li><span>Cliff Walk</span><span class="ap">Free</span></li><li><span>Newport Harbor Sail</span><span class="ap">$55</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=boston&amp;mode=escape&amp;dest=cape-cod">
       <div class="dest-top"><div class="dest-name">Cape Cod</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">New England classic. Sandy Atlantic beaches, lighthouse drives, fried clams and charming harbor towns.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Seafood</span><span>Charming</span></div>
+      <div class="dest-price">🏨 Stays from <b>$140</b> / night</div>
+      <ul class="dest-acts"><li><span>Race Point Beach</span><span class="ap">$25 parking</span></li><li><span>Cape Cod Rail Trail Bike</span><span class="ap">From $30</span></li><li><span>Whale Watching Tour</span><span class="ap">$65</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=boston&amp;mode=escape&amp;dest=portland">
       <div class="dest-top"><div class="dest-name">Portland</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Coastal foodie town. Working lobster wharves, craft breweries and a historic cobblestone Old Port.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Seafood</span><span>Coast</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$150</b> / night</div>
+      <ul class="dest-acts"><li><span>Old Port Food Walk</span><span class="ap">$45</span></li><li><span>Portland Head Light</span><span class="ap">Free</span></li><li><span>Casco Bay Lines Cruise</span><span class="ap">$25</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=boston&amp;mode=escape&amp;dest=mystic">
       <div class="dest-top"><div class="dest-name">Mystic</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Quaint seaport village. Tall ships, a famous drawbridge and the pizza that started it all.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Maritime</span><span>Charming</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Mystic Seaport Museum</span><span class="ap">$30</span></li><li><span>Mystic Pizza</span><span class="ap">$15</span></li><li><span>Mystic Aquarium</span><span class="ap">$40</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=boston&amp;mode=escape&amp;dest=provincetown">
       <div class="dest-top"><div class="dest-name">Provincetown</div><div class="dest-dr">2.2hr drive</div></div>
       <div class="dest-desc">Bohemian beach town at lands end. Vibrant art galleries, whale watches and a famously fun Commercial Street.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Art</span><span>Nightlife</span></div>
+      <div class="dest-price">🏨 Stays from <b>$170</b> / night</div>
+      <ul class="dest-acts"><li><span>Pilgrim Monument Climb</span><span class="ap">$22</span></li><li><span>Commercial Street Walk</span><span class="ap">Free</span></li><li><span>Dune Shack Tour</span><span class="ap">$75</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=boston&amp;mode=escape&amp;dest=white-mountains">
       <div class="dest-top"><div class="dest-name">White Mountains</div><div class="dest-dr">2.5hr drive</div></div>
       <div class="dest-desc">Granite peaks and fall foliage capital. Scenic drives, waterfall hikes and cozy mountain inns.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Hiking</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Kancamagus Highway Drive</span><span class="ap">Free</span></li><li><span>Mount Washington Auto Road</span><span class="ap">$45</span></li><li><span>Dianas Baths Hike</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=boston&amp;mode=escape&amp;dest=marthas-vineyard">
       <div class="dest-top"><div class="dest-name">Marthas Vineyard</div><div class="dest-dr">2.5hr drive</div></div>
       <div class="dest-desc">Island escape of colorful Gingerbread cottages, candy-striped lighthouses and quiet bike trails.</div>
-    </div>
+      <div class="dest-tags"><span>Island</span><span>Charming</span><span>Beach</span></div>
+      <div class="dest-price">🏨 Stays from <b>$200</b> / night</div>
+      <ul class="dest-acts"><li><span>Aquinnah Cliffs</span><span class="ap">Free</span></li><li><span>Oak Bluffs Gingerbread Cottages</span><span class="ap">Free</span></li><li><span>Island Bike Trail Ride</span><span class="ap">From $35</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Boston This Weekend</h2>

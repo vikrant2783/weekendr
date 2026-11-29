@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,44 +106,80 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Phoenix</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Phoenix — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Phoenix — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=phoenix&amp;mode=escape&amp;dest=prescott">
       <div class="dest-top"><div class="dest-name">Prescott</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Arizonas Christmas city. Victorian Whiskey Row, craft breweries and Granite Dells hiking.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Charming</span><span>Nature</span><span>Budget</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Watson Lake Kayak</span><span class="ap">$25</span></li><li><span>Whiskey Row Walk</span><span class="ap">Free</span></li><li><span>Sharlot Hall Museum</span><span class="ap">$10</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=phoenix&amp;mode=escape&amp;dest=sedona">
       <div class="dest-top"><div class="dest-name">Sedona</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Red rock country. Stunning vortex hiking, Pink Jeep Tours and most spiritual landscape in America.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Red Rocks</span><span>Hiking</span><span>Spiritual</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Cathedral Rock Hike</span><span class="ap">$3 parking</span></li><li><span>Pink Jeep Tour</span><span class="ap">From $100</span></li><li><span>Slide Rock State Park</span><span class="ap">$15</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=phoenix&amp;mode=escape&amp;dest=sedona">
       <div class="dest-top"><div class="dest-name">Sedona</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Red rock magic. Vortex energy sites, Jeep canyon tours and world-class hiking.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Red Rocks</span><span>Hiking</span><span>Spiritual</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Cathedral Rock Hike</span><span class="ap">$3 parking</span></li><li><span>Pink Jeep Tour</span><span class="ap">From $100</span></li><li><span>Slide Rock State Park</span><span class="ap">$15</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=phoenix&amp;mode=escape&amp;dest=flagstaff">
       <div class="dest-top"><div class="dest-name">Flagstaff</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Mountain town at 7000ft. Skiing, craft beer, dark-sky stargazing and gateway to Grand Canyon.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Adventure</span><span>Stargazing</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Lowell Observatory</span><span class="ap">$20</span></li><li><span>Snowbowl Ski Resort</span><span class="ap">$90</span></li><li><span>Historic Route 66 Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=phoenix&amp;mode=escape&amp;dest=tucson">
       <div class="dest-top"><div class="dest-name">Tucson</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Desert art city. Saguaro National Park, Mexican food paradise and Biosphere 2.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Desert</span><span>Food</span><span>Art</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Saguaro National Park</span><span class="ap">$25</span></li><li><span>Mission San Xavier</span><span class="ap">Free</span></li><li><span>Biosphere 2 Tour</span><span class="ap">$25</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=phoenix&amp;mode=escape&amp;dest=jerome">
       <div class="dest-top"><div class="dest-name">Jerome</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Ghost town turned art colony. Perched on Cleopatra Hill with amazing views and galleries.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Art</span><span>History</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Jerome Mine Tour</span><span class="ap">$15</span></li><li><span>Douglas Mansion Museum</span><span class="ap">$5</span></li><li><span>Main Street Art Galleries</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=phoenix&amp;mode=escape&amp;dest=grand-canyon">
       <div class="dest-top"><div class="dest-name">Grand Canyon</div><div class="dest-dr">3.5hr drive</div></div>
       <div class="dest-desc">One of the seven natural wonders. Bright Angel Trail, mule rides and helicopter tours.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Nature</span><span>Desert</span><span>Iconic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$180</b> / night</div>
+      <ul class="dest-acts"><li><span>Bright Angel Trail</span><span class="ap">$35</span></li><li><span>Grand Canyon Helicopter</span><span class="ap">$199</span></li><li><span>Desert View Watchtower</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=phoenix&amp;mode=escape&amp;dest=antelope-canyon">
       <div class="dest-top"><div class="dest-name">Antelope Canyon</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Most photographed slot canyon. Shafts of light through sandstone on Navajo Nation.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Desert</span><span>Culture</span><span>Photography</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Upper Antelope Canyon</span><span class="ap">$80</span></li><li><span>Horseshoe Bend Hike</span><span class="ap">$10</span></li><li><span>Lake Powell Boat Tour</span><span class="ap">$60</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=phoenix&amp;mode=escape&amp;dest=las-vegas">
       <div class="dest-top"><div class="dest-name">Las Vegas</div><div class="dest-dr">4.5hr drive</div></div>
       <div class="dest-desc">Entertainment capital. Strip casinos, Cirque shows, incredible restaurants and free spectacles.</div>
-    </div>
+      <div class="dest-tags"><span>Nightlife</span><span>Entertainment</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Las Vegas Strip Walk</span><span class="ap">Free</span></li><li><span>Bellagio Fountains</span><span class="ap">Free</span></li><li><span>Fremont Street</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Phoenix This Weekend</h2>

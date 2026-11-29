@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,40 +106,72 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Atlanta</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Atlanta — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Atlanta — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=atlanta&amp;mode=escape&amp;dest=blue-ridge">
       <div class="dest-top"><div class="dest-name">Blue Ridge</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">North Georgia mountain escape. Scenic railroad, apple orchards, wine and charming downtown.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Charming</span><span>Nature</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Blue Ridge Scenic Railroad</span><span class="ap">$35</span></li><li><span>Aska Trail System Hike</span><span class="ap">Free</span></li><li><span>Georgia Apple Orchards</span><span class="ap">$10</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=atlanta&amp;mode=escape&amp;dest=chattanooga">
       <div class="dest-top"><div class="dest-name">Chattanooga</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Tennessee Aquarium, Lookout Mountain, rock climbing and Tennessee River sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Family</span><span>Adventure</span><span>Nature</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Tennessee Aquarium</span><span class="ap">$32</span></li><li><span>Lookout Mountain</span><span class="ap">$25</span></li><li><span>Walnut Street Bridge</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=atlanta&amp;mode=escape&amp;dest=savannah">
       <div class="dest-top"><div class="dest-name">Savannah</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Most beautiful city in the South. Spanish moss squares, antebellum mansions, ghost tours.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Historic</span><span>Charming</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Historic District Walk</span><span class="ap">From $25</span></li><li><span>Ghost Tour Savannah</span><span class="ap">From $20</span></li><li><span>Forsyth Park Brunch</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=atlanta&amp;mode=escape&amp;dest=savannah">
       <div class="dest-top"><div class="dest-name">Savannah</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Most beautiful city in the South. Spanish moss squares, antebellum mansions and ghost tours.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Historic</span><span>Charming</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Historic District Walk</span><span class="ap">From $25</span></li><li><span>Ghost Tour Savannah</span><span class="ap">From $20</span></li><li><span>Forsyth Park Brunch</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=atlanta&amp;mode=escape&amp;dest=nashville">
       <div class="dest-top"><div class="dest-name">Nashville</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Music City USA. Broadway honky tonks, country music history and incredible hot chicken.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Music</span><span>Nightlife</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Broadway Honky Tonks</span><span class="ap">$5</span></li><li><span>Country Music Hall of Fame</span><span class="ap">$25</span></li><li><span>Nashville Hot Chicken</span><span class="ap">$15</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=atlanta&amp;mode=escape&amp;dest=asheville">
       <div class="dest-top"><div class="dest-name">Asheville</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Mountain city with soul. Biltmore Estate, River Arts District and craft beer capital.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Art</span><span>Mountains</span><span>Beer</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Biltmore Estate Tour</span><span class="ap">$65</span></li><li><span>River Arts District</span><span class="ap">Free</span></li><li><span>Blue Ridge Parkway Drive</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=atlanta&amp;mode=escape&amp;dest=gatlinburg">
       <div class="dest-top"><div class="dest-name">Gatlinburg</div><div class="dest-dr">4.5hr drive</div></div>
       <div class="dest-desc">Gateway to Smoky Mountains. Cable car, moonshine and hiking in Americas most visited park.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Family</span><span>Nature</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Smoky Mountains Hike</span><span class="ap">Free</span></li><li><span>Anakeesta Skylift</span><span class="ap">$25</span></li><li><span>Ole Smoky Moonshine</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=atlanta&amp;mode=escape&amp;dest=charleston">
       <div class="dest-top"><div class="dest-name">Charleston</div><div class="dest-dr">5hr drive</div></div>
       <div class="dest-desc">Crown jewel of the South. Rainbow Row, Fort Sumter and the best shrimp and grits.</div>
-    </div>
+      <div class="dest-tags"><span>Historic</span><span>Food Scene</span><span>Beach</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Rainbow Row Walk</span><span class="ap">Free</span></li><li><span>Fort Sumter Ferry Tour</span><span class="ap">$35</span></li><li><span>Lowcountry Food Tour</span><span class="ap">$65</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Atlanta This Weekend</h2>

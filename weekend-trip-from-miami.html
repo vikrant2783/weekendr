@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,40 +106,72 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Miami</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Miami — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Miami — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=miami&amp;mode=escape&amp;dest=fort-lauderdale">
       <div class="dest-top"><div class="dest-name">Fort Lauderdale</div><div class="dest-dr">0.5hr drive</div></div>
       <div class="dest-desc">Venice of America. 300 miles of waterways, gorgeous beaches, great dining, far cheaper than Miami.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beaches</span><span>Water Taxis</span><span>Food Scene</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Water Taxi Tour</span><span class="ap">From $28</span></li><li><span>Las Olas Art Walk</span><span class="ap">Free</span></li><li><span>Everglades Airboat</span><span class="ap">From $35</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=miami&amp;mode=escape&amp;dest=key-largo">
       <div class="dest-top"><div class="dest-name">Key Largo</div><div class="dest-dr">1hr drive</div></div>
       <div class="dest-desc">Diving capital of the USA. Glass-bottom boats, coral reefs, wild dolphins and cheapest fresh seafood on East Coast.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Snorkeling</span><span>Budget Pick</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Glass Bottom Boat</span><span class="ap">From $25</span></li><li><span>Snorkeling Pennekamp</span><span class="ap">From $30</span></li><li><span>Kayak Mangroves</span><span class="ap">From $35</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=miami&amp;mode=escape&amp;dest=naples">
       <div class="dest-top"><div class="dest-name">Naples</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Gulf Coast gem. White powder beaches, upscale 5th Avenue dining, world-class shelling.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Upscale</span><span>Peaceful</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>5th Avenue Sunset Walk</span><span class="ap">Free</span></li><li><span>Everglades Boat Tour</span><span class="ap">From $35</span></li><li><span>Shelling Tigertail Beach</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=miami&amp;mode=escape&amp;dest=key-west">
       <div class="dest-top"><div class="dest-name">Key West</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Southernmost USA. Duval Street nightlife, Hemingway House, conch fritters and stunning sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Nightlife</span><span>Beach</span><span>Culture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$160</b> / night</div>
+      <ul class="dest-acts"><li><span>Sunset Catamaran</span><span class="ap">From $60</span></li><li><span>Duval Street Bar Crawl</span><span class="ap">From $25</span></li><li><span>Snorkel the Reef</span><span class="ap">From $40</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=miami&amp;mode=escape&amp;dest=tampa">
       <div class="dest-top"><div class="dest-name">Tampa</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Florida hidden gem. Ybor City nightlife, incredible Cuban sandwiches, Busch Gardens and world-class aquarium.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>City</span><span>Food</span><span>Family</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Ybor City Food Tour</span><span class="ap">$55</span></li><li><span>Florida Aquarium</span><span class="ap">$35</span></li><li><span>Busch Gardens</span><span class="ap">$89</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=miami&amp;mode=escape&amp;dest=orlando">
       <div class="dest-top"><div class="dest-name">Orlando</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Theme park capital. Universal Studios, Disney Springs, Discovery Cove and thriving food scene.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Family</span><span>Theme Parks</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$95</b> / night</div>
+      <ul class="dest-acts"><li><span>Universal Studios</span><span class="ap">$109</span></li><li><span>Disney Springs</span><span class="ap">Free</span></li><li><span>Discovery Cove</span><span class="ap">$199</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=miami&amp;mode=escape&amp;dest=sarasota">
       <div class="dest-top"><div class="dest-name">Sarasota</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Florida arts capital. Ringling Museum, Siesta Key beach ranked #1 in US and incredible sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Art</span><span>Beach</span><span>Upscale</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Siesta Key Beach</span><span class="ap">Free</span></li><li><span>Ringling Museum</span><span class="ap">$25</span></li><li><span>Kayak Siesta Key</span><span class="ap">$45</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=miami&amp;mode=escape&amp;dest=jacksonville">
       <div class="dest-top"><div class="dest-name">Jacksonville</div><div class="dest-dr">5hr drive</div></div>
       <div class="dest-desc">Florida's most underrated city. 22 miles of Atlantic beaches, excellent BBQ and the St Johns River.</div>
-    </div>
+      <div class="dest-tags"><span>Beach</span><span>Nature</span><span>Budget</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Ponte Vedra Beach</span><span class="ap">Free</span></li><li><span>Kayak St Johns River</span><span class="ap">$40</span></li><li><span>Cummer Museum</span><span class="ap">$15</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Miami This Weekend</h2>

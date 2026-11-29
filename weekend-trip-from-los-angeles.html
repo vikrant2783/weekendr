@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,44 +106,80 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Los Angeles</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Los Angeles — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Los Angeles — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=la&amp;mode=escape&amp;dest=santa-barbara">
       <div class="dest-top"><div class="dest-name">Santa Barbara</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">American Riviera. Spanish colonial, wine country, whale watching and perfect California weather.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Wine Country</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$150</b> / night</div>
+      <ul class="dest-acts"><li><span>Wine Country Tour</span><span class="ap">From $65</span></li><li><span>Whale Watching Cruise</span><span class="ap">From $45</span></li><li><span>Santa Barbara Mission</span><span class="ap">$12</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=la&amp;mode=escape&amp;dest=ojai">
       <div class="dest-top"><div class="dest-name">Ojai</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Spiritual valley escape. Pink-moment sunsets, avocado farms, meditation retreats and spas.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Wellness</span><span>Art</span><span>Romantic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$160</b> / night</div>
+      <ul class="dest-acts"><li><span>Pink Moment Sunset</span><span class="ap">Free</span></li><li><span>Olive Oil Tasting</span><span class="ap">$15</span></li><li><span>Ojai Valley Inn Spa</span><span class="ap">$150</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=la&amp;mode=escape&amp;dest=temecula">
       <div class="dest-top"><div class="dest-name">Temecula</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Southern California wine country. 40+ wineries, hot air balloons and charming Old Town.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Wine Country</span><span>Romantic</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Temecula Wine Tasting</span><span class="ap">$65</span></li><li><span>Hot Air Balloon Sunrise</span><span class="ap">$199</span></li><li><span>Old Town Temecula</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=la&amp;mode=escape&amp;dest=catalina-island">
       <div class="dest-top"><div class="dest-name">Catalina Island</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Mediterranean island 22 miles off LA. Snorkeling, bison herds, zip lines and clear water.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Island</span><span>Nature</span><span>Adventure</span></div>
+      <div class="dest-price">🏨 Stays from <b>$180</b> / night</div>
+      <ul class="dest-acts"><li><span>Snorkel Casino Point</span><span class="ap">$20</span></li><li><span>Glass Bottom Boat</span><span class="ap">$25</span></li><li><span>Zip Line Eco Tour</span><span class="ap">$120</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=la&amp;mode=escape&amp;dest=palm-springs">
       <div class="dest-top"><div class="dest-name">Palm Springs</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Desert playground. Mid-century modern, infinity pools, Joshua Tree day trips.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Desert</span><span>Pools</span><span>Architecture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Joshua Tree National Park</span><span class="ap">$35 park fee</span></li><li><span>Palm Springs Tramway</span><span class="ap">$30</span></li><li><span>Mid-Century Modern Tour</span><span class="ap">From $35</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=la&amp;mode=escape&amp;dest=big-bear-lake">
       <div class="dest-top"><div class="dest-name">Big Bear Lake</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Southern California mountain escape. Alpine lake kayaking, skiing, hiking and cabin rentals.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Camping</span><span>Skiing</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Big Bear Lake Kayak</span><span class="ap">$25</span></li><li><span>Snowboard Big Bear</span><span class="ap">$75</span></li><li><span>Castle Rock Hike</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=la&amp;mode=escape&amp;dest=joshua-tree">
       <div class="dest-top"><div class="dest-name">Joshua Tree</div><div class="dest-dr">2.5hr drive</div></div>
       <div class="dest-desc">Desert bohemian haven. Star gazing, rock climbing, unique Joshua trees and incredible sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Desert</span><span>Camping</span><span>Adventure</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Rock Climbing</span><span class="ap">Free</span></li><li><span>Skull Rock Trail</span><span class="ap">Free</span></li><li><span>Cholla Cactus Garden</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=la&amp;mode=escape&amp;dest=sedona">
       <div class="dest-top"><div class="dest-name">Sedona</div><div class="dest-dr">5.5hr drive</div></div>
       <div class="dest-desc">Red rock magic. Vortex energy sites, Jeep canyon tours and world-class spa resorts.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Desert</span><span>Wellness</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$160</b> / night</div>
+      <ul class="dest-acts"><li><span>Red Rock Jeep Tour</span><span class="ap">$95</span></li><li><span>Cathedral Rock Hike</span><span class="ap">Free</span></li><li><span>Vortex Energy Tour</span><span class="ap">$45</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=la&amp;mode=escape&amp;dest=grand-canyon">
       <div class="dest-top"><div class="dest-name">Grand Canyon</div><div class="dest-dr">8hr drive</div></div>
       <div class="dest-desc">One of the seven natural wonders. Bright Angel Trail, mule rides and helicopter tours.</div>
-    </div>
+      <div class="dest-tags"><span>Nature</span><span>Desert</span><span>Iconic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$180</b> / night</div>
+      <ul class="dest-acts"><li><span>Bright Angel Trail</span><span class="ap">$35</span></li><li><span>Grand Canyon Helicopter</span><span class="ap">$199</span></li><li><span>Desert View Watchtower</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Los Angeles This Weekend</h2>

@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,36 +106,64 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Portland</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Portland — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Portland — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=portland&amp;mode=escape&amp;dest=columbia-river-gorge">
       <div class="dest-top"><div class="dest-name">Columbia River Gorge</div><div class="dest-dr">1hr drive</div></div>
       <div class="dest-desc">Waterfall paradise. Multnomah Falls, Crown Point Vista House and stunning river views.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Waterfalls</span><span>Hiking</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Multnomah Falls</span><span class="ap">$2</span></li><li><span>Waterfall Trail Loop</span><span class="ap">$5</span></li><li><span>Crown Point Vista</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=portland&amp;mode=escape&amp;dest=mount-hood">
       <div class="dest-top"><div class="dest-name">Mount Hood</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Oregons iconic volcano. Year-round skiing, Timberline Lodge, Mirror Lake hike and mountain meadows.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Skiing</span><span>Nature</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Timberline Lodge Tour</span><span class="ap">Free</span></li><li><span>Mirror Lake Hike</span><span class="ap">Free</span></li><li><span>Ski Mt Hood Year Round</span><span class="ap">$85</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=portland&amp;mode=escape&amp;dest=cannon-beach">
       <div class="dest-top"><div class="dest-name">Cannon Beach</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Oregon coast paradise. Haystack Rock tide pools, Ecola State Park and charming art galleries.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Coast</span><span>Art</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Haystack Rock Tide Pools</span><span class="ap">Free</span></li><li><span>Ecola State Park Hike</span><span class="ap">$5</span></li><li><span>Cannon Beach Galleries</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=portland&amp;mode=escape&amp;dest=bend">
       <div class="dest-top"><div class="dest-name">Bend</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">High Desert adventure hub. Smith Rock climbing, Mt Bachelor skiing, Deschutes Brewery and sunshine.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Adventure</span><span>Outdoors</span><span>Beer</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Smith Rock State Park</span><span class="ap">$5</span></li><li><span>Mt Bachelor Skiing</span><span class="ap">$95</span></li><li><span>Deschutes Brewery Tour</span><span class="ap">$8</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=portland&amp;mode=escape&amp;dest=san-juan-islands">
       <div class="dest-top"><div class="dest-name">San Juan Islands</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Pacific Northwest archipelago. Orca whale watching, sea kayaking and stunning island sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Marine Life</span><span>Island</span><span>Adventure</span></div>
+      <div class="dest-price">🏨 Stays from <b>$150</b> / night</div>
+      <ul class="dest-acts"><li><span>Orca Whale Watching</span><span class="ap">$90</span></li><li><span>Lime Kiln Point</span><span class="ap">Free</span></li><li><span>Sea Kayak Tour</span><span class="ap">$75</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=portland&amp;mode=escape&amp;dest=olympic-np">
       <div class="dest-top"><div class="dest-name">Olympic NP</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Three ecosystems: rainforest, Pacific coast, glacier peaks. Americas most diverse national park.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Rainforest</span><span>Coast</span><span>Mountains</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Hoh Rain Forest Walk</span><span class="ap">$35</span></li><li><span>Hurricane Ridge Hike</span><span class="ap">$35</span></li><li><span>Rialto Beach</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=portland&amp;mode=escape&amp;dest=crater-lake">
       <div class="dest-top"><div class="dest-name">Crater Lake</div><div class="dest-dr">5hr drive</div></div>
       <div class="dest-desc">Americas deepest lake. Deepest blue water in the world, Wizard Island boat tours.</div>
-    </div>
+      <div class="dest-tags"><span>Scenic</span><span>Nature</span><span>Lake</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Crater Lake Rim Drive</span><span class="ap">$35</span></li><li><span>Wizard Island Boat Tour</span><span class="ap">$45</span></li><li><span>Discovery Point Trail</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Portland This Weekend</h2>

@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -96,38 +108,70 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
   <h2>Best Weekend Getaways from Sacramento</h2>
   <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Sacramento — sorted by distance, each with hotel prices and bookable activities once you open them in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=sacramento&amp;mode=escape&amp;dest=gold-country">
       <div class="dest-top"><div class="dest-name">Gold Country</div><div class="dest-dr">0.75hr drive</div></div>
       <div class="dest-desc">Placerville and the Highway 49 gold towns. Apple Hill farms, wine and 1849 history.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Wine</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$85</b> / night</div>
+      <ul class="dest-acts"><li><span>Marshall Gold Discovery Park</span><span class="ap">$8</span></li><li><span>Apple Hill Farms</span><span class="ap">Free</span></li><li><span>El Dorado Wine Tasting</span><span class="ap">From $20</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sacramento&amp;mode=escape&amp;dest=napa-valley">
       <div class="dest-top"><div class="dest-name">Napa Valley</div><div class="dest-dr">1.25hr drive</div></div>
       <div class="dest-desc">America's wine country. Estate tastings, the Wine Train and balloon rides over the vines.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Wine</span><span>Upscale</span><span>Romantic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$160</b> / night</div>
+      <ul class="dest-acts"><li><span>Winery Tasting</span><span class="ap">From $35</span></li><li><span>Napa Valley Wine Train</span><span class="ap">From $165</span></li><li><span>Oxbow Public Market</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sacramento&amp;mode=escape&amp;dest=san-francisco">
       <div class="dest-top"><div class="dest-name">San Francisco</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">The City by the Bay. Golden Gate walks, Alcatraz, cable cars and the Ferry Building feast.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>City</span><span>Food</span><span>Iconic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Golden Gate Walk</span><span class="ap">Free</span></li><li><span>Alcatraz Tour</span><span class="ap">$45</span></li><li><span>Ferry Building Food</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sacramento&amp;mode=escape&amp;dest=lake-tahoe">
       <div class="dest-top"><div class="dest-name">Lake Tahoe</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">The clearest big lake in America. Emerald Bay hikes, beach days and Sierra views in every direction.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Lake</span><span>Mountains</span><span>Beach</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Emerald Bay Hike</span><span class="ap">Free</span></li><li><span>Lake Beach Day</span><span class="ap">Free</span></li><li><span>Kayak Rental</span><span class="ap">From $40</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sacramento&amp;mode=escape&amp;dest=reno">
       <div class="dest-top"><div class="dest-name">Reno</div><div class="dest-dr">2.25hr drive</div></div>
       <div class="dest-desc">The Biggest Little City. Riverwalk afternoons, Midtown eats and casino nights at local prices.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Casinos</span><span>Budget</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$60</b> / night</div>
+      <ul class="dest-acts"><li><span>Riverwalk District</span><span class="ap">Free</span></li><li><span>National Automobile Museum</span><span class="ap">$15</span></li><li><span>Midtown Food Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sacramento&amp;mode=escape&amp;dest=santa-cruz">
       <div class="dest-top"><div class="dest-name">Santa Cruz</div><div class="dest-dr">2.75hr drive</div></div>
       <div class="dest-desc">Surf City USA. The classic Boardwalk, redwood trains and West Cliff sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Surf</span><span>Boardwalk</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Beach Boardwalk</span><span class="ap">From $45</span></li><li><span>Surf Lesson</span><span class="ap">From $80</span></li><li><span>West Cliff Drive Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sacramento&amp;mode=escape&amp;dest=yosemite-national-park">
       <div class="dest-top"><div class="dest-name">Yosemite National Park</div><div class="dest-dr">3.25hr drive</div></div>
       <div class="dest-desc">Granite cathedrals and giant waterfalls. The Valley Floor, Tunnel View and Glacier Point in one weekend.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>National Park</span><span>Waterfalls</span><span>Hiking</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Yosemite Falls Hike</span><span class="ap">$35 park fee</span></li><li><span>Valley Floor Tour</span><span class="ap">From $40</span></li><li><span>Tunnel View</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=sacramento&amp;mode=escape&amp;dest=mendocino">
       <div class="dest-top"><div class="dest-name">Mendocino</div><div class="dest-dr">3.5hr drive</div></div>
       <div class="dest-desc">New England-style village on wild California cliffs. Headlands, glass beach and total quiet.</div>
-    </div>
+      <div class="dest-tags"><span>Coast</span><span>Romantic</span><span>Peaceful</span></div>
+      <div class="dest-price">🏨 Stays from <b>$140</b> / night</div>
+      <ul class="dest-acts"><li><span>Mendocino Headlands</span><span class="ap">Free</span></li><li><span>Skunk Train</span><span class="ap">From $50</span></li><li><span>Glass Beach Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Sacramento This Weekend</h2>

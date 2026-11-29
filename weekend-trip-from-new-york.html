@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,52 +106,96 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from New York City</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from New York City — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from New York City — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=nyc&amp;mode=escape&amp;dest=hudson-valley">
       <div class="dest-top"><div class="dest-name">Hudson Valley</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">New York countryside. Fall foliage, farm-to-table dining, Storm King Art Center.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Nature</span><span>Art</span><span>Food Scene</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Storm King Art Center</span><span class="ap">$20</span></li><li><span>Hudson River Kayak</span><span class="ap">From $45</span></li><li><span>Catskills Hiking</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nyc&amp;mode=escape&amp;dest=philadelphia">
       <div class="dest-top"><div class="dest-name">Philadelphia</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Most historic US city. Liberty Bell, Independence Hall and best cheesesteaks on earth.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Food</span><span>Budget</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Historic Philly Tour</span><span class="ap">From $25</span></li><li><span>Cheesesteak Food Tour</span><span class="ap">From $45</span></li><li><span>Museum of Art Rocky Steps</span><span class="ap">$25</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nyc&amp;mode=escape&amp;dest=philadelphia">
       <div class="dest-top"><div class="dest-name">Philadelphia</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Most historic US city. Liberty Bell, cheesesteaks and Reading Terminal Market.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Food</span><span>Budget</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Historic Philly Tour</span><span class="ap">From $25</span></li><li><span>Cheesesteak Food Tour</span><span class="ap">From $45</span></li><li><span>Museum of Art Rocky Steps</span><span class="ap">$25</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nyc&amp;mode=escape&amp;dest=the-hamptons">
       <div class="dest-top"><div class="dest-name">The Hamptons</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Long Island luxury. Miles of pristine beach, celebrity sightings, farm stands and fresh lobster rolls.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Upscale</span><span>Summer Vibes</span></div>
+      <div class="dest-price">🏨 Stays from <b>$180</b> / night</div>
+      <ul class="dest-acts"><li><span>Beach Hopping</span><span class="ap">Free</span></li><li><span>Winery Tour</span><span class="ap">From $65</span></li><li><span>Kayak Georgica Pond</span><span class="ap">From $45</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nyc&amp;mode=escape&amp;dest=catskills">
       <div class="dest-top"><div class="dest-name">Catskills</div><div class="dest-dr">2.5hr drive</div></div>
       <div class="dest-desc">New York mountain escape. Woodstock vibes, fly fishing, glamping and farm-to-table food.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Camping</span><span>Bohemian</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Woodstock Village Walk</span><span class="ap">Free</span></li><li><span>Kaaterskill Falls Hike</span><span class="ap">Free</span></li><li><span>Fly Fishing Delaware</span><span class="ap">$85</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nyc&amp;mode=escape&amp;dest=cape-may">
       <div class="dest-top"><div class="dest-name">Cape May</div><div class="dest-dr">2.5hr drive</div></div>
       <div class="dest-desc">Americas oldest seaside resort. Victorian architecture, whale watching and pristine beaches.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Historic</span><span>Beach</span><span>Nature</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Victorian House Tour</span><span class="ap">$20</span></li><li><span>Whale Watching Cruise</span><span class="ap">$40</span></li><li><span>Cape May Beach</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nyc&amp;mode=escape&amp;dest=boston">
       <div class="dest-top"><div class="dest-name">Boston</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Americas most walkable city. Freedom Trail, Harvard, incredible seafood and Boston sports.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Food</span><span>Culture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$150</b> / night</div>
+      <ul class="dest-acts"><li><span>Freedom Trail Walk</span><span class="ap">$15</span></li><li><span>Harvard Campus Tour</span><span class="ap">Free</span></li><li><span>Clam Chowder Tour</span><span class="ap">$20</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nyc&amp;mode=escape&amp;dest=washington-dc">
       <div class="dest-top"><div class="dest-name">Washington DC</div><div class="dest-dr">4.5hr drive</div></div>
       <div class="dest-desc">Americas capital. All Smithsonian museums free — history, art, space and natural history.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Culture</span><span>Budget</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Smithsonian Air and Space</span><span class="ap">Free</span></li><li><span>Lincoln Memorial at Night</span><span class="ap">Free</span></li><li><span>National Gallery of Art</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nyc&amp;mode=escape&amp;dest=cape-cod">
       <div class="dest-top"><div class="dest-name">Cape Cod</div><div class="dest-dr">5hr drive</div></div>
       <div class="dest-desc">New England classic. Whale watching, lobster shacks, Race Point Beach and Provincetown.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Seafood</span><span>Charming</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Whale Watching Cruise</span><span class="ap">$50</span></li><li><span>Race Point Sunrise</span><span class="ap">Free</span></li><li><span>Provincetown Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nyc&amp;mode=escape&amp;dest=niagara-falls">
       <div class="dest-top"><div class="dest-name">Niagara Falls</div><div class="dest-dr">6.5hr drive</div></div>
       <div class="dest-desc">One of the worlds great wonders. Maid of the Mist, Cave of the Winds and incredible falls.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Nature</span><span>Scenic</span><span>Family</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Maid of the Mist</span><span class="ap">$22</span></li><li><span>Cave of the Winds</span><span class="ap">$22</span></li><li><span>Niagara Gorge Hike</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=nyc&amp;mode=escape&amp;dest=acadia-national-park">
       <div class="dest-top"><div class="dest-name">Acadia National Park</div><div class="dest-dr">7hr drive</div></div>
       <div class="dest-desc">Granite peaks, fjords and rocky coast. Cadillac Mountain sunrise and carriage road biking.</div>
-    </div>
+      <div class="dest-tags"><span>Nature</span><span>Mountains</span><span>Coast</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Cadillac Mountain Sunrise</span><span class="ap">$35</span></li><li><span>Jordan Pond Popovers</span><span class="ap">$15</span></li><li><span>Carriage Road Biking</span><span class="ap">$20</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in New York City This Weekend</h2>

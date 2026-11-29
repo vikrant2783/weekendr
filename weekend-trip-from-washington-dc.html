@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,48 +106,88 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Washington, DC</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Washington, DC — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Washington, DC — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=dc&amp;mode=escape&amp;dest=annapolis">
       <div class="dest-top"><div class="dest-name">Annapolis</div><div class="dest-dr">0.5hr drive</div></div>
       <div class="dest-desc">Sailing capital of the US. Historic State House, Naval Academy, Chesapeake Bay crabs.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Maritime</span><span>Historic</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>US Naval Academy Tour</span><span class="ap">$11</span></li><li><span>Maryland Crab Feast</span><span class="ap">$60</span></li><li><span>Historic District Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dc&amp;mode=escape&amp;dest=baltimore">
       <div class="dest-top"><div class="dest-name">Baltimore</div><div class="dest-dr">1hr drive</div></div>
       <div class="dest-desc">Charm City. Inner Harbor, National Aquarium, Fort McHenry and Fells Point crabs.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Maritime</span><span>History</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>National Aquarium</span><span class="ap">$40</span></li><li><span>Fort McHenry Tour</span><span class="ap">$15</span></li><li><span>Fells Point Crab House</span><span class="ap">$50</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dc&amp;mode=escape&amp;dest=shenandoah-valley">
       <div class="dest-top"><div class="dest-name">Shenandoah Valley</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Blue Ridge paradise. Skyline Drive 75 overlooks, Luray Caverns, apple orchards and wineries.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Scenic Drive</span><span>Wineries</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Skyline Drive</span><span class="ap">$35 park fee</span></li><li><span>Luray Caverns</span><span class="ap">$30</span></li><li><span>Shenandoah Wine Trail</span><span class="ap">From $45</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dc&amp;mode=escape&amp;dest=shenandoah-valley">
       <div class="dest-top"><div class="dest-name">Shenandoah Valley</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Virginia mountain escape. Skyline Drive, Luray Caverns, Dark Hollow Falls and stunning foliage.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Scenic Drive</span><span>Wineries</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Skyline Drive</span><span class="ap">$35 park fee</span></li><li><span>Luray Caverns</span><span class="ap">$30</span></li><li><span>Shenandoah Wine Trail</span><span class="ap">From $45</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dc&amp;mode=escape&amp;dest=gettysburg">
       <div class="dest-top"><div class="dest-name">Gettysburg</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Civil Wars turning point. Battlefield tours, Little Round Top and National Cemetery.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Nature</span><span>Culture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Battlefield Guided Tour</span><span class="ap">$35</span></li><li><span>Little Round Top Hike</span><span class="ap">Free</span></li><li><span>National Cemetery Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dc&amp;mode=escape&amp;dest=charlottesville">
       <div class="dest-top"><div class="dest-name">Charlottesville</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Jeffersons Virginia. Monticello, UVA campus, Blue Ridge foothills and outstanding wineries.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Wine Country</span><span>Charming</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Monticello Tour</span><span class="ap">$30</span></li><li><span>UVA Campus Walk</span><span class="ap">Free</span></li><li><span>Charlottesville Wine Tour</span><span class="ap">$55</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dc&amp;mode=escape&amp;dest=richmond">
       <div class="dest-top"><div class="dest-name">Richmond</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">River city revival. James River rapids, Carytown dining, craft breweries and Civil War history.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Adventure</span><span>Food</span><span>Art</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>James River Rafting</span><span class="ap">$35</span></li><li><span>Carytown Food Walk</span><span class="ap">$45</span></li><li><span>VMFA Art Museum</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dc&amp;mode=escape&amp;dest=philadelphia">
       <div class="dest-top"><div class="dest-name">Philadelphia</div><div class="dest-dr">2.5hr drive</div></div>
       <div class="dest-desc">Most historic city in America. Liberty Bell, Independence Hall, cheesesteaks and Reading Market.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Food</span><span>Culture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Historic Philly Tour</span><span class="ap">$25</span></li><li><span>Cheesesteak Tour</span><span class="ap">$45</span></li><li><span>Philadelphia Museum of Art</span><span class="ap">$25</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dc&amp;mode=escape&amp;dest=new-york-city">
       <div class="dest-top"><div class="dest-name">New York City</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">The city that never sleeps. Central Park, world-class museums and the best skyline.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>City</span><span>Culture</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$180</b> / night</div>
+      <ul class="dest-acts"><li><span>Central Park Morning Walk</span><span class="ap">Free</span></li><li><span>MoMA Modern Art</span><span class="ap">$25</span></li><li><span>Brooklyn Bridge Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dc&amp;mode=escape&amp;dest=asheville">
       <div class="dest-top"><div class="dest-name">Asheville</div><div class="dest-dr">10hr drive</div></div>
       <div class="dest-desc">Mountain city with soul. Biltmore Estate, River Arts District and Blue Ridge Parkway.</div>
-    </div>
+      <div class="dest-tags"><span>Art</span><span>Mountains</span><span>Beer</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Biltmore Estate</span><span class="ap">$65</span></li><li><span>River Arts District</span><span class="ap">Free</span></li><li><span>Blue Ridge Parkway Drive</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Washington, DC This Weekend</h2>

@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -96,38 +108,70 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
   <h2>Best Weekend Getaways from Richmond</h2>
   <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Richmond — sorted by distance, each with hotel prices and bookable activities once you open them in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=richmond&amp;mode=escape&amp;dest=williamsburg">
       <div class="dest-top"><div class="dest-name">Williamsburg</div><div class="dest-dr">1hr drive</div></div>
       <div class="dest-desc">Colonial America, alive. Costumed history, Busch Gardens thrills and the Historic Triangle.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Historic</span><span>Family</span><span>Theme Parks</span></div>
+      <div class="dest-price">🏨 Stays from <b>$85</b> / night</div>
+      <ul class="dest-acts"><li><span>Colonial Williamsburg</span><span class="ap">From $45</span></li><li><span>Busch Gardens</span><span class="ap">$89</span></li><li><span>Jamestown Settlement</span><span class="ap">$18</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=richmond&amp;mode=escape&amp;dest=charlottesville">
       <div class="dest-top"><div class="dest-name">Charlottesville</div><div class="dest-dr">1.25hr drive</div></div>
       <div class="dest-desc">Jefferson country. Monticello, orchard mountaintops, a beloved pedestrian mall and wine trails.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Wine</span><span>Mountains</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Monticello Tour</span><span class="ap">$42</span></li><li><span>Carter Mountain Orchard</span><span class="ap">Free</span></li><li><span>Downtown Mall Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=richmond&amp;mode=escape&amp;dest=norfolk">
       <div class="dest-top"><div class="dest-name">Norfolk</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Naval harbor city. Tour a battleship, a free art museum and a revived waterfront district.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Harbor</span><span>History</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$85</b> / night</div>
+      <ul class="dest-acts"><li><span>Battleship Wisconsin</span><span class="ap">$22</span></li><li><span>Chrysler Museum of Art</span><span class="ap">Free</span></li><li><span>Waterside District</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=richmond&amp;mode=escape&amp;dest=virginia-beach">
       <div class="dest-top"><div class="dest-name">Virginia Beach</div><div class="dest-dr">1.75hr drive</div></div>
       <div class="dest-desc">Virginia's classic beach weekend. A three-mile boardwalk, dolphins and First Landing's wild side.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Boardwalk</span><span>Family</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Boardwalk Bike Ride</span><span class="ap">From $15</span></li><li><span>Beach Day</span><span class="ap">Free</span></li><li><span>Virginia Aquarium</span><span class="ap">$30</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=richmond&amp;mode=escape&amp;dest=shenandoah-and-luray">
       <div class="dest-top"><div class="dest-name">Shenandoah and Luray</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">Caverns below, Skyline Drive above. The Blue Ridge at its most classic.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Caverns</span><span>Mountains</span><span>Scenic</span></div>
+      <div class="dest-price">🏨 Stays from <b>$85</b> / night</div>
+      <ul class="dest-acts"><li><span>Luray Caverns</span><span class="ap">$34</span></li><li><span>Skyline Drive</span><span class="ap">$30 park fee</span></li><li><span>Old Rag Hike</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=richmond&amp;mode=escape&amp;dest=washington-dc">
       <div class="dest-top"><div class="dest-name">Washington DC</div><div class="dest-dr">2hr drive</div></div>
       <div class="dest-desc">The capital, mostly free. Smithsonian museums, the National Mall and monuments by night.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Museums</span><span>History</span><span>Free</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Smithsonian Museums</span><span class="ap">Free</span></li><li><span>National Mall Walk</span><span class="ap">Free</span></li><li><span>Monuments by Night</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=richmond&amp;mode=escape&amp;dest=roanoke-and-the-blue-ridge">
       <div class="dest-top"><div class="dest-name">Roanoke and the Blue Ridge</div><div class="dest-dr">2.75hr drive</div></div>
       <div class="dest-desc">The Star City. Mill Mountain's giant star, parkway drives and McAfee Knob's famous ledge.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Mountains</span><span>Scenic</span><span>Budget</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Blue Ridge Parkway</span><span class="ap">Free</span></li><li><span>Mill Mountain Star</span><span class="ap">Free</span></li><li><span>McAfee Knob Hike</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=richmond&amp;mode=escape&amp;dest=outer-banks">
       <div class="dest-top"><div class="dest-name">Outer Banks</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Barrier island bliss. Wright Brothers history, lighthouses, giant dunes and wild horses.</div>
-    </div>
+      <div class="dest-tags"><span>Beach</span><span>Lighthouses</span><span>Peaceful</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>Wright Brothers Memorial</span><span class="ap">$10</span></li><li><span>Cape Hatteras Lighthouse</span><span class="ap">$17</span></li><li><span>Jockey's Ridge Dunes</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Richmond This Weekend</h2>

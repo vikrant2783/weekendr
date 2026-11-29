@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,36 +106,64 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Dallas</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Dallas — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Dallas — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=dallas&amp;mode=escape&amp;dest=fort-worth">
       <div class="dest-top"><div class="dest-name">Fort Worth</div><div class="dest-dr">0.5hr drive</div></div>
       <div class="dest-desc">Where the West begins. World-class free museums, Sundance Square nightlife and Stockyards cattle drives.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Culture</span><span>Nightlife</span><span>History</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Kimbell Art Museum</span><span class="ap">Free</span></li><li><span>Stockyards Cattle Drive</span><span class="ap">Free</span></li><li><span>Sundance Square Walk</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dallas&amp;mode=escape&amp;dest=waco">
       <div class="dest-top"><div class="dest-name">Waco</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Chip and Joanna Gaines hometown. Magnolia Market, Baylor campus and Czech bakeries.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Charming</span><span>Food</span><span>Family</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>Magnolia Market</span><span class="ap">Free</span></li><li><span>Waco Mammoth Site</span><span class="ap">$8</span></li><li><span>Texas Ranger Museum</span><span class="ap">$8</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dallas&amp;mode=escape&amp;dest=oklahoma-city">
       <div class="dest-top"><div class="dest-name">Oklahoma City</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Boomtown revival. OKC Memorial, Bricktown entertainment and incredible BBQ scene.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Food</span><span>Sports</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>OKC National Memorial</span><span class="ap">$15</span></li><li><span>Bricktown Canal Walk</span><span class="ap">Free</span></li><li><span>Stockyards City</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dallas&amp;mode=escape&amp;dest=austin">
       <div class="dest-top"><div class="dest-name">Austin</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Live music capital. Sixth Street, legendary BBQ, Lady Bird Lake and best food trucks in America.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Music</span><span>Food</span><span>Nightlife</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>6th Street Live Music</span><span class="ap">Free</span></li><li><span>Franklin BBQ</span><span class="ap">$20</span></li><li><span>Lady Bird Lake Kayak</span><span class="ap">$25</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dallas&amp;mode=escape&amp;dest=san-antonio">
       <div class="dest-top"><div class="dest-name">San Antonio</div><div class="dest-dr">4hr drive</div></div>
       <div class="dest-desc">Texas history capital. The Alamo, River Walk, world-famous Tex-Mex and festive Pearl District.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>History</span><span>Food</span><span>River Walk</span></div>
+      <div class="dest-price">🏨 Stays from <b>$80</b> / night</div>
+      <ul class="dest-acts"><li><span>River Walk Boat Tour</span><span class="ap">$12</span></li><li><span>The Alamo</span><span class="ap">Free</span></li><li><span>Tex-Mex Food Tour</span><span class="ap">$55</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dallas&amp;mode=escape&amp;dest=garner-state-park">
       <div class="dest-top"><div class="dest-name">Garner State Park</div><div class="dest-dr">6hr drive</div></div>
       <div class="dest-desc">Texas most popular state park. Crystal Frio River swimming, camping and iconic outdoor dancing.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Nature</span><span>Camping</span><span>Swimming</span></div>
+      <div class="dest-price">🏨 Stays from <b>$60</b> / night</div>
+      <ul class="dest-acts"><li><span>Frio River Swimming</span><span class="ap">$7</span></li><li><span>Garner Night Dance</span><span class="ap">$5</span></li><li><span>Old Baldy Hike</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=dallas&amp;mode=escape&amp;dest=new-orleans">
       <div class="dest-top"><div class="dest-name">New Orleans</div><div class="dest-dr">8hr drive</div></div>
       <div class="dest-desc">Americas most unique city. Jazz, incredible Creole food, voodoo history and legendary Bourbon Street.</div>
-    </div>
+      <div class="dest-tags"><span>Music</span><span>Food</span><span>Culture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$110</b> / night</div>
+      <ul class="dest-acts"><li><span>French Quarter Walk</span><span class="ap">Free</span></li><li><span>Frenchmen St Jazz</span><span class="ap">$5</span></li><li><span>Creole Food Tour</span><span class="ap">$55</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Dallas This Weekend</h2>

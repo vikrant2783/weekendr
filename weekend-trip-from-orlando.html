@@ -76,6 +76,18 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 .faq-a{font-size:0.86rem;color:#5a6a60;}
 .footer{text-align:center;padding:30px 20px;font-size:0.74rem;color:#88a898;}
 .footer a{color:#2D8C6A;font-weight:600;text-decoration:none;}
+
+a.dest{display:block;text-decoration:none;color:inherit;transition:box-shadow .15s ease,transform .15s ease;}
+a.dest:hover{box-shadow:0 6px 20px rgba(26,61,40,.14);transform:translateY(-1px);}
+.dest-tags{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 8px;}
+.dest-tags span{font-size:0.64rem;font-weight:700;letter-spacing:.4px;color:#1a5a40;background:#E7F5EC;border:1px solid #C8E4D4;padding:3px 9px;border-radius:100px;text-transform:uppercase;}
+.dest-price{font-size:0.84rem;color:#1a2e22;margin:2px 0 8px;}
+.dest-price b{color:#2D8C6A;font-size:0.96rem;}
+.dest-acts{list-style:none;margin:0 0 10px;padding:0;}
+.dest-acts li{font-size:0.8rem;color:#5a6a60;padding:3px 0;border-top:1px dashed #E1EFE6;display:flex;justify-content:space-between;gap:10px;}
+.dest-acts li:first-child{border-top:none;padding-top:0;}
+.dest-acts .ap{font-weight:700;color:#1a5a40;white-space:nowrap;}
+.dest-cta{font-size:0.8rem;font-weight:700;color:#2D8C6A;}
 </style>
 </head>
 <body>
@@ -94,32 +106,56 @@ p{font-size:0.92rem;color:#3a4a40;margin-bottom:14px;}
 </div>
 <div class="wrap">
   <h2>Best Weekend Getaways from Orlando</h2>
-  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Orlando — sorted by distance, each with real hotel prices and bookable activities once you open them in wkndo.</p>
+  <p>Whether you've got an afternoon or a full weekend, here are real, driveable escapes from Orlando — sorted by distance, each with starting stay prices and top activities right on the card — tap any getaway to plan it in wkndo.</p>
   <div class="dest-list">
-    <div class="dest">
+    <a class="dest" href="/index.html?city=orlando&amp;mode=escape&amp;dest=st-augustine">
       <div class="dest-top"><div class="dest-name">St. Augustine</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Oldest city in America. Spanish Colonial fort, horse-drawn carriages, ghost tours and beautiful beaches.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Historic</span><span>Charming</span><span>Beach</span></div>
+      <div class="dest-price">🏨 Stays from <b>$90</b> / night</div>
+      <ul class="dest-acts"><li><span>Castillo de San Marcos</span><span class="ap">$15</span></li><li><span>Ghost Tour Historic District</span><span class="ap">$20</span></li><li><span>Anastasia State Park</span><span class="ap">$8</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=orlando&amp;mode=escape&amp;dest=clearwater-beach">
       <div class="dest-top"><div class="dest-name">Clearwater Beach</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">TripAdvisor #1 beach in US. Brilliant white sand, warm Gulf waters and incredible sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Family</span><span>Peaceful</span></div>
+      <div class="dest-price">🏨 Stays from <b>$130</b> / night</div>
+      <ul class="dest-acts"><li><span>Clearwater Beach Sunset</span><span class="ap">Free</span></li><li><span>Dolphin Encounter</span><span class="ap">$50</span></li><li><span>Paragliding</span><span class="ap">$65</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=orlando&amp;mode=escape&amp;dest=sarasota">
       <div class="dest-top"><div class="dest-name">Sarasota</div><div class="dest-dr">1.5hr drive</div></div>
       <div class="dest-desc">Florida arts capital. Ringling Museum, Siesta Key beach #1 in US and incredible Gulf sunsets.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Art</span><span>Beach</span><span>Upscale</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Siesta Key Beach</span><span class="ap">Free</span></li><li><span>Ringling Museum</span><span class="ap">$25</span></li><li><span>Kayak Siesta Key</span><span class="ap">$45</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=orlando&amp;mode=escape&amp;dest=amelia-island">
       <div class="dest-top"><div class="dest-name">Amelia Island</div><div class="dest-dr">3hr drive</div></div>
       <div class="dest-desc">Floridas pristine island. 13 miles of beach, wild horses, Victorian downtown and shrimping.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Beach</span><span>Charming</span><span>Nature</span></div>
+      <div class="dest-price">🏨 Stays from <b>$120</b> / night</div>
+      <ul class="dest-acts"><li><span>Wild Horses Tour</span><span class="ap">$35</span></li><li><span>Fort Clinch State Park</span><span class="ap">$6</span></li><li><span>Amelia Island Beach</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=orlando&amp;mode=escape&amp;dest=savannah">
       <div class="dest-top"><div class="dest-name">Savannah</div><div class="dest-dr">6hr drive</div></div>
       <div class="dest-desc">Most beautiful city in the South. Spanish moss squares, antebellum mansions and ghost tours.</div>
-    </div>
-    <div class="dest">
+      <div class="dest-tags"><span>Historic</span><span>Charming</span><span>Food</span></div>
+      <div class="dest-price">🏨 Stays from <b>$100</b> / night</div>
+      <ul class="dest-acts"><li><span>Historic District Walk</span><span class="ap">$25</span></li><li><span>Ghost Tour</span><span class="ap">$20</span></li><li><span>River Street Waterfront</span><span class="ap">Free</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
+    <a class="dest" href="/index.html?city=orlando&amp;mode=escape&amp;dest=key-west">
       <div class="dest-top"><div class="dest-name">Key West</div><div class="dest-dr">7hr drive</div></div>
       <div class="dest-desc">Southernmost USA. Duval Street nightlife, Hemingway House, conch fritters and legendary sunsets.</div>
-    </div>
+      <div class="dest-tags"><span>Nightlife</span><span>Beach</span><span>Culture</span></div>
+      <div class="dest-price">🏨 Stays from <b>$160</b> / night</div>
+      <ul class="dest-acts"><li><span>Sunset Catamaran</span><span class="ap">$60</span></li><li><span>Duval Street Bar Crawl</span><span class="ap">$25</span></li><li><span>Snorkel the Reef</span><span class="ap">$40</span></li></ul>
+      <div class="dest-cta">See stays &amp; plan this trip &rarr;</div>
+    </a>
   </div>
 
   <h2>Things to Do in Orlando This Weekend</h2>
