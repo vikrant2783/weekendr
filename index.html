@@ -465,19 +465,29 @@ if(!reduce && window.matchMedia && window.matchMedia("(pointer: fine)").matches)
 var hero = document.querySelector(".hero");
 var canvas = document.getElementById("wk3d");
 if(reduce || !hero || !canvas) return;
+if(window.innerWidth < 768) return; /* wkLazyGlobe: no Three.js on small viewports — static hero */
 var started = false;
 function loadThree(){
-  if(started) return; started = true;
+  if(started || window.innerWidth < 768) return; started = true;
   var sc = document.createElement("script");
   sc.src = "https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js";
   sc.onload = function(){ try{ init(window.THREE); }catch(e){} };
   sc.onerror = function(){};
   document.head.appendChild(sc);
 }
-if("IntersectionObserver" in window){
-  var io = new IntersectionObserver(function(en){ if(en[0].isIntersecting){ loadThree(); io.disconnect(); } }, {rootMargin:"200px"});
-  io.observe(hero);
-} else { loadThree(); }
+function startGlobe(){
+  if("IntersectionObserver" in window){
+    var io = new IntersectionObserver(function(en){ if(en[0].isIntersecting){ loadThree(); io.disconnect(); } }, {rootMargin:"200px"});
+    io.observe(hero);
+  } else { loadThree(); }
+}
+/* wkLazyGlobe: desktop only — start the globe after window load, on idle */
+function whenIdle(fn){
+  if("requestIdleCallback" in window){ requestIdleCallback(fn, {timeout:2500}); }
+  else { setTimeout(fn, 200); }
+}
+if(document.readyState === "complete"){ whenIdle(startGlobe); }
+else { window.addEventListener("load", function(){ whenIdle(startGlobe); }); }
 
 function init(THREE){
   if(!THREE) return;
