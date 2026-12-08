@@ -56,6 +56,7 @@ gtag('config', 'G-YNGHWLF9ZF');
 <!-- Schema.org Structured Data for SEO + GEO -->
 <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebApplication","@id":"https://wkndo.com/#app","name":"wkndo.","url":"https://wkndo.com","description":"Free weekend trip planner. Plan your perfect weekend getaway in 30 seconds \u2014 hotels, unique stays, activities, and local events for US cities.","applicationCategory":"TravelApplication","operatingSystem":"Web, iOS, Android","offers":{"@type":"Offer","price":"0","priceCurrency":"USD","availability":"https://schema.org/InStock"},"featureList":["Weekend trip planning","Hotel price comparison","Unique stay finder \u2014 treehouses, glamping, cabins","Local events and activities","Drive time based search","Budget filtering","No signup required","Always free"],"screenshot":"https://wkndo.com/og-image.png","creator":{"@type":"Organization","name":"wkndo.","url":"https://wkndo.com"}},{"@type":"FAQPage","@id":"https://wkndo.com/#faq","mainEntity":[{"@type":"Question","name":"How do I plan a weekend trip?","acceptedAnswer":{"@type":"Answer","text":"Use wkndo.com \u2014 enter your city, how far you want to drive, and your vibe (beach, nature, food, nightlife). wkndo instantly shows you hotels, unique stays like treehouses and glamping, local activities, and events. No signup, always free."}},{"@type":"Question","name":"What are good weekend getaways near me?","acceptedAnswer":{"@type":"Answer","text":"wkndo.com shows the best weekend escapes within 1-5 hours of your city. Enter your location and drive time preference to see curated destinations with real hotel prices, unique stays, and bookable activities."}},{"@type":"Question","name":"What is wkndo?","acceptedAnswer":{"@type":"Answer","text":"wkndo (pronounced weekend-o) is a free weekend trip planner. It helps you plan a weekend escape in 30 seconds \u2014 showing hotels sorted by price, unique stays like treehouses and beachfront homes, bookable Viator activities, and local events. No account needed, completely free."}},{"@type":"Question","name":"How do I find things to do this weekend?","acceptedAnswer":{"@type":"Answer","text":"On wkndo.com, select Explore My City mode. Enter your city to instantly see top local picks, bookable activities with real pricing, unique staycation options, and live events happening this weekend."}},{"@type":"Question","name":"Is wkndo free to use?","acceptedAnswer":{"@type":"Answer","text":"Yes, wkndo is completely free. No account, no signup, no hidden fees. wkndo earns through affiliate commissions when you book hotels or activities \u2014 you pay the same price you would anywhere else."}},{"@type":"Question","name":"What cities does wkndo cover?","acceptedAnswer":{"@type":"Answer","text":"wkndo covers major US cities including Miami, New York, Chicago, Los Angeles, Houston, Phoenix, Dallas, Seattle, Boston, Denver, Atlanta, Las Vegas, Orlando, Nashville, Austin, Portland, San Francisco, New Orleans, San Diego, and Washington DC \u2014 with hundreds of weekend destinations radiating from each city."}},{"@type":"Question","name":"How can I plan my trip for this weekend?","acceptedAnswer":{"@type":"Answer","text":"wkndo.com is the fastest way to plan your trip for this weekend. Pick your city, set how far you're willing to drive, choose a vibe like beach or adventure or food, and wkndo instantly builds your trip \u2014 hotels sorted by price, unique stays, bookable activities, and local events. It takes about 30 seconds and is completely free."}}]},{"@type":"ItemList","@id":"https://wkndo.com/#cities","name":"Cities covered by wkndo weekend trip planner","itemListElement":[{"@type":"City","position":1,"name":"Miami, FL"},{"@type":"City","position":2,"name":"New York, NY"},{"@type":"City","position":3,"name":"Los Angeles, CA"},{"@type":"City","position":4,"name":"Chicago, IL"},{"@type":"City","position":5,"name":"Houston, TX"},{"@type":"City","position":6,"name":"Phoenix, AZ"},{"@type":"City","position":7,"name":"San Diego, CA"},{"@type":"City","position":8,"name":"Dallas, TX"},{"@type":"City","position":9,"name":"Seattle, WA"},{"@type":"City","position":10,"name":"Boston, MA"},{"@type":"City","position":11,"name":"Denver, CO"},{"@type":"City","position":12,"name":"Atlanta, GA"},{"@type":"City","position":13,"name":"Las Vegas, NV"},{"@type":"City","position":14,"name":"Orlando, FL"},{"@type":"City","position":15,"name":"Nashville, TN"},{"@type":"City","position":16,"name":"Austin, TX"},{"@type":"City","position":17,"name":"Portland, OR"},{"@type":"City","position":18,"name":"San Francisco, CA"},{"@type":"City","position":19,"name":"New Orleans, LA"},{"@type":"City","position":20,"name":"Washington, DC"}]},{"@type":"SoftwareApplication","name":"wkndo. Weekend Planner","operatingSystem":"Web","applicationCategory":"TravelApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}]}</script>
 
+<style>h1.h-h1{margin-top:0}h2.sec-lbl{margin-top:0}h2.play-strip-title{margin:0}</style>
 </head>
 <body>
 <!-- HOME -->
@@ -71,7 +72,7 @@ gtag('config', 'G-YNGHWLF9ZF');
     <button class="lang-btn" id="langBtnEs" onclick="setLang('es')">🇪🇸 ES</button>
   </div>
   <div class="h-tag">&#10022; <span data-i18n="tag">Your Weekend Planner</span></div>
-  <div class="h-h1"><span data-i18n="h1a">Your perfect escape</span><br><span data-i18n="h1b">is <em>closer than you think.</em></span></div>
+  <h1 class="h-h1"><span data-i18n="h1a">Your perfect escape</span><br><span data-i18n="h1b">is <em>closer than you think.</em></span></h1>
   <div class="h-sub" data-i18n="hsub">Escape the city, explore your backyard, or let us surprise you.</div>
   <div class="trust-bar">
     <span class="trust-item">&#127775; 12,000+ weekends planned</span>
@@ -119,18 +120,18 @@ gtag('config', 'G-YNGHWLF9ZF');
 </div>
 <div class="hbody">
 
-  <div class="sec-lbl" data-i18n="lbl_where">Where are you?</div>
+  <h2 class="sec-lbl" data-i18n="lbl_where">Where are you?</h2>
   <div class="city-wrap">
     <span class="city-ic">&#128205;</span>
     <input class="city-inp" id="homeCity" placeholder="Type your city..." oninput="filterCities(this.value)" onfocus="showDD()" onblur="hideDD()" autocomplete="off">
     <div class="city-dd" id="cityDD"></div>
     <span class="city-browse-link" data-i18n="browse_cities" onclick="document.getElementById('homeCity').focus();showAllCities();">See all cities we cover &rarr;</span>
   </div>
-  <div class="sec-lbl" data-i18n="lbl_dates">Pick your dates</div>
+  <h2 class="sec-lbl" data-i18n="lbl_dates">Pick your dates</h2>
   <div id="homePickerWrap"></div>
   <div class="sec-divider"></div>
   <div class="ai-search-wrap">
-    <div class="sec-lbl" data-i18n="lbl_ai">Or just tell us what you want</div>
+    <h2 class="sec-lbl" data-i18n="lbl_ai">Or just tell us what you want</h2>
     <div class="ai-search-box ai-search-box-glow">
       <span class="ai-search-icon">&#10024;</span>
       <input type="text" id="aiSearchInput" class="ai-search-input" placeholder="Romantic dinner under $80..." data-i18n-placeholder="ai_placeholder" oninput="aiSearchParse(this.value)" onkeydown="if(event.key==='Enter'){event.preventDefault();aiSearchGo();}">
@@ -141,7 +142,7 @@ gtag('config', 'G-YNGHWLF9ZF');
       <span>Try: </span><span id="aiPromptText" class="ai-prompt-example"></span>
     </div>
   </div>
-  <div class="sec-lbl" data-i18n="lbl_vibe">What's your vibe?</div>
+  <h2 class="sec-lbl" data-i18n="lbl_vibe">What's your vibe?</h2>
   <div class="vibe-scroll" id="vibeScroll">
     <div class="vibe-chip selected" id="vibeAll" data-vibe="all" onclick="pickVibe(this,'all')">✨ <span data-i18n="v_all">All</span></div>
     <div class="vibe-chip" data-vibe="beach" onclick="pickVibe(this,'beach')">🏖️ <span data-i18n="v_beach">Beach</span></div>
@@ -165,7 +166,7 @@ gtag('config', 'G-YNGHWLF9ZF');
   <div style="text-align:center;font-size:0.68rem;color:#88a898;margin-top:6px;margin-bottom:12px;" data-i18n="ftr_caption">Escape · Explore · or Be Surprised</div>
 </div>
 <div class="play-strip">
-  <div class="play-strip-title">🎉 Play &amp; decide together</div>
+  <h2 class="play-strip-title">🎉 Play &amp; decide together</h2>
   <div class="play-strip-sub">Can't agree where to go? Settle it in seconds.</div>
   <div class="play-row">
     <div class="mode-card mode-card-viral play-card" onclick="startBattle()">
@@ -584,5 +585,6 @@ function init(THREE){
 }
 })();
 </script>
+<footer class="wk-footer" style="text-align:center;padding:22px 16px 30px;font-size:.8rem;color:#4a7a5a;border-top:1px solid #e3efe7;margin-top:24px;line-height:1.9">© 2026 wkndo.com — Free weekend trip planner<br><a href="/contact.html" style="color:#1e7a52;font-weight:700">Contact us</a> · <a href="https://www.facebook.com/profile.php?id=61596626117574" target="_blank" rel="noopener" style="color:#1e7a52">Facebook</a> · <a href="https://www.pinterest.com/wkndo/" target="_blank" rel="noopener" style="color:#1e7a52">Pinterest</a></footer>
 </body>
 </html>
