@@ -175,4 +175,9 @@
   <url><loc>https://wkndo.com/nightlife-weekend-from-richmond.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://wkndo.com/family-weekend-from-richmond.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
   <url><loc>https://wkndo.com/culture-weekend-from-richmond.html</loc><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url>
+    <loc>https://wkndo.com/contact.html</loc>
+    <changefreq>monthly</changefreq>
+    <priority>0.3</priority>
+  </url>
 </urlset>
