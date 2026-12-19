@@ -445,7 +445,7 @@ gtag('config', 'G-YNGHWLF9ZF');
 })();
 var _heroReadyPending=false;
 function heroReadyPlan(){
-  try{ if(typeof gtag==="function") gtag("event","hero_ready_plan_click"); }catch(e){}
+  try{ if(typeof gtag==="function"){ gtag("event","hero_ready_plan_click"); gtag("event","plan_started",{source:"hero"}); } }catch(e){}
   if(typeof selCity!=="undefined" && selCity && typeof runReadyPlan==="function"){ runReadyPlan(); return; }
   _heroReadyPending=true;
   setTimeout(function(){ _heroReadyPending=false; },90000);
