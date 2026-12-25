@@ -22,6 +22,7 @@
   <url><loc>https://wkndo.com/weekend-trip-from-atlanta.html</loc><lastmod>2026-06-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://wkndo.com/weekend-trip-from-las-vegas.html</loc><lastmod>2026-06-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://wkndo.com/weekend-trip-from-orlando.html</loc><lastmod>2026-06-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+  <url><loc>https://wkndo.com/weekend-trip-from-tampa.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://wkndo.com/weekend-trip-from-nashville.html</loc><lastmod>2026-06-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://wkndo.com/weekend-trip-from-austin.html</loc><lastmod>2026-06-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
   <url><loc>https://wkndo.com/weekend-trip-from-portland.html</loc><lastmod>2026-06-20</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
@@ -48,6 +49,7 @@
   <url><loc>https://wkndo.com/this-weekend-from-atlanta.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://wkndo.com/this-weekend-from-las-vegas.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://wkndo.com/this-weekend-from-orlando.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
+  <url><loc>https://wkndo.com/this-weekend-from-tampa.html</loc><lastmod>2026-12-24</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://wkndo.com/this-weekend-from-nashville.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://wkndo.com/this-weekend-from-austin.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
   <url><loc>https://wkndo.com/this-weekend-from-portland.html</loc><changefreq>weekly</changefreq><priority>0.7</priority></url>
@@ -180,4 +182,10 @@
     <changefreq>monthly</changefreq>
     <priority>0.3</priority>
   </url>
+  <url><loc>https://wkndo.com/beach-weekend-from-tampa.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://wkndo.com/nature-weekend-from-tampa.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://wkndo.com/family-weekend-from-tampa.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://wkndo.com/culture-weekend-from-tampa.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://wkndo.com/food-weekend-from-tampa.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+  <url><loc>https://wkndo.com/romantic-weekend-from-tampa.html</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
 </urlset>
