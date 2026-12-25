@@ -115,13 +115,13 @@ img,svg,canvas,video{max-width:100%}
   <div class="hero-price" data-i18n="hero_price">💰 Stays from <b>$60/night</b> <span>· sorted cheapest first · no signup</span></div>
   <div class="hero-cta-wrap">
     <button type="button" class="hero-cta" onclick="heroReadyPlan()"><span>⚡</span><span data-i18n="hero_cta">Get My Ready Plan — Free</span><span>→</span></button>
-    <div class="hero-cta-hint" id="heroCtaHint" data-i18n="hero_cta_hint">One tap: stay, drive time, top picks &amp; total cost for this weekend.</div>
+    <div class="hero-cta-hint" id="heroCtaHint">One tap: stay, drive time, top picks &amp; total cost for this weekend.</div>
   </div>
   <div class="hero-sample">
     <img src="/pins/plan-miami.png" alt="Sample wkndo ready plan for a Fort Lauderdale weekend — stays from $90 per night, estimated total about $419 for two people" width="92" height="138" decoding="async">
     <div>
-      <div class="hero-sample-tt" data-i18n="hero_sample_tt">This is a Ready Plan 👈</div>
-      <div class="hero-sample-tx" data-i18n="hero_sample_tx">Sample: Fort Lauderdale, 0.5 hr from Miami — stays from <b>$90/night</b>, ~$419 total for 2. Yours is built for your city in one tap.</div>
+      <div class="hero-sample-tt" id="heroSampleTt">This is a Ready Plan 👈</div>
+      <div class="hero-sample-tx" id="heroSampleTx">Sample: Fort Lauderdale, 0.5 hr from Miami — stays from <b>$90/night</b>, ~$419 total for 2. Yours is built for your city in one tap.</div>
     </div>
   </div>
   <div class="trust-bar">
@@ -139,7 +139,7 @@ img,svg,canvas,video{max-width:100%}
     <span class="city-ic">&#128205;</span>
     <input class="city-inp" id="homeCity" placeholder="Type your city..." oninput="filterCities(this.value)" onfocus="showDD()" onblur="hideDD()" autocomplete="off">
     <div class="city-dd" id="cityDD"></div>
-    <span class="city-browse-link" data-i18n="browse_cities" onclick="document.getElementById('homeCity').focus();showAllCities();">See all cities we cover &rarr;</span>
+    <button type="button" id="useLocBtn" onclick="useMyLocation()" style="display:block;margin-top:8px;background:none;border:none;color:#1e7a52;font-weight:700;font-size:0.8rem;cursor:pointer;padding:4px 0">📍 Use my location</button><div id="geoNote" style="font-size:0.68rem;color:#88a898;margin-top:2px"></div><span class="city-browse-link" data-i18n="browse_cities" onclick="document.getElementById('homeCity').focus();showAllCities();">See all cities we cover &rarr;</span>
   </div>
   <h2 class="sec-lbl" data-i18n="lbl_dates">Pick your dates</h2>
   <div id="homePickerWrap"></div>
@@ -330,12 +330,12 @@ img,svg,canvas,video{max-width:100%}
   <div class="fs">
     <div class="fs-tt" data-i18n="fs_drive">Max Drive Time</div>
     <div class="fs-sel" id="eDrive">
-      <div class="fs-opt" onclick="selOpt('eDrive',this,'1')"><span data-i18n="dr_1">1 hr</span></div>
-      <div class="fs-opt on" onclick="selOpt('eDrive',this,'2')"><span data-i18n="dr_2">2 hrs</span></div>
-      <div class="fs-opt" onclick="selOpt('eDrive',this,'3')"><span data-i18n="dr_3">3 hrs</span></div>
-      <div class="fs-opt" onclick="selOpt('eDrive',this,'5')"><span data-i18n="dr_5">5 hrs</span></div>
-      <div class="fs-opt" onclick="selOpt('eDrive',this,'8')"><span data-i18n="dr_8">8 hrs</span></div>
-      <div class="fs-opt" onclick="selOpt('eDrive',this,'10')"><span data-i18n="dr_10">10 hrs</span></div>
+      <div class="fs-opt" onclick="selOpt('eDrive',this,'1')"><span data-i18n="dr_1">Up to 1 hr</span></div>
+      <div class="fs-opt on" onclick="selOpt('eDrive',this,'2')"><span data-i18n="dr_2">Up to 2 hrs</span></div>
+      <div class="fs-opt" onclick="selOpt('eDrive',this,'3')"><span data-i18n="dr_3">Up to 3 hrs</span></div>
+      <div class="fs-opt" onclick="selOpt('eDrive',this,'5')"><span data-i18n="dr_5">Up to 5 hrs</span></div>
+      <div class="fs-opt" onclick="selOpt('eDrive',this,'8')"><span data-i18n="dr_8">Up to 8 hrs</span></div>
+      <div class="fs-opt" onclick="selOpt('eDrive',this,'10')"><span data-i18n="dr_10">Up to 10 hrs</span></div>
       <div class="fs-opt" onclick="selOpt('eDrive',this,'99')"><span data-i18n="dr_any">Any</span></div>
     </div>
   </div>
@@ -449,7 +449,7 @@ img,svg,canvas,video{max-width:100%}
   </div>
   <div class="rbody" id="rBody"></div>
 </div>
-<script src="/wkndo-app.js?v=20261225-mobile-fix" defer></script>
+<script src="/wkndo-app.js?v=20261225-dynamic-plan" defer></script>
 <footer class="wk-footer" style="text-align:center;padding:22px 16px 30px;font-size:.8rem;color:#4a7a5a;border-top:1px solid #e3efe7;margin-top:24px;line-height:1.9">© 2026 wkndo.com — Free weekend trip planner<br><a href="/contact.html" style="color:#1e7a52;font-weight:700">Contact us</a> · <a href="https://www.facebook.com/profile.php?id=61596626117574" target="_blank" rel="noopener" style="color:#1e7a52">Facebook</a> · <a href="https://www.pinterest.com/wkndo/" target="_blank" rel="noopener" style="color:#1e7a52">Pinterest</a></footer>
 <script>
 /* hero retention: Saturday urgency + Ready Plan CTA wiring */
