@@ -53,6 +53,22 @@ gtag('config', 'G-YNGHWLF9ZF');
 #wk3d{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none;opacity:.85}
 .hero>.lang-toggle,.hero>.h-tag,.hero>.h-h1,.hero>.h-sub,.hero>.trust-bar,.hero>.hero-people{position:relative;z-index:1}
 .dest-card{transition:transform .25s ease}
+/* Mobile overflow guard: Safari must never pan sideways or clip Visit buttons */
+html,body{width:100%;max-width:100%;overflow-x:clip;-webkit-text-size-adjust:100%}
+body{position:relative}
+.screen,.hero,.hbody,.form-body,.rbody,.wk-footer{width:100%;max-width:100%;min-width:0}
+.rbody,.dest-card,.ready-card,.ev-section,.ev-item,.hotel-card,.share-cta-card{max-width:100%;min-width:0}
+.dest-card,.ready-card{width:100%}
+.ev-item{width:100%}
+.ev-left{min-width:0;overflow-wrap:anywhere}
+.ev-name,.ev-venue,.ev-desc-sm,.ev-date,.dc-name,.dc-desc{overflow-wrap:anywhere}
+.ev-right{max-width:96px;min-width:0}
+.ev-price{max-width:100%;overflow-wrap:anywhere;text-align:right}
+.ev-book{max-width:100%;padding-left:12px;padding-right:12px}
+.city-dd-grid,.wts-grid,.unique-stay-grid,.ai-stays-grid{grid-template-columns:repeat(2,minmax(0,1fr))!important}
+.rv-grid{grid-template-columns:repeat(3,minmax(0,1fr))!important}
+img,svg,canvas,video{max-width:100%}
+@media(max-width:380px){.rbody{padding-left:12px;padding-right:12px}.ev-item{gap:8px;padding-left:12px;padding-right:12px}.ev-book{padding-left:10px;padding-right:10px}}
 </style>
 
 <!-- Schema.org Structured Data for SEO + GEO -->
@@ -433,7 +449,7 @@ gtag('config', 'G-YNGHWLF9ZF');
   </div>
   <div class="rbody" id="rBody"></div>
 </div>
-<script src="/wkndo-app.js" defer></script>
+<script src="/wkndo-app.js?v=20261225-mobile-fix" defer></script>
 <footer class="wk-footer" style="text-align:center;padding:22px 16px 30px;font-size:.8rem;color:#4a7a5a;border-top:1px solid #e3efe7;margin-top:24px;line-height:1.9">© 2026 wkndo.com — Free weekend trip planner<br><a href="/contact.html" style="color:#1e7a52;font-weight:700">Contact us</a> · <a href="https://www.facebook.com/profile.php?id=61596626117574" target="_blank" rel="noopener" style="color:#1e7a52">Facebook</a> · <a href="https://www.pinterest.com/wkndo/" target="_blank" rel="noopener" style="color:#1e7a52">Pinterest</a></footer>
 <script>
 /* hero retention: Saturday urgency + Ready Plan CTA wiring */
