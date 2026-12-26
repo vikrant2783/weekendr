@@ -111,12 +111,12 @@ img,svg,canvas,video{max-width:100%}
   </div>
   <h1 class="h-h1"><span data-i18n="h1a">Your perfect escape</span><br><span data-i18n="h1b">is <em>closer than you think.</em></span></h1>
   <div class="h-sub" data-i18n="hsub">Escape the city, explore your backyard, or let us surprise you.</div>
-  <div class="hero-urgency" id="heroUrgency" data-i18n="hero_urgency">🚗 Leaving this Saturday? Your ready plan takes 30 seconds.</div>
-  <div class="hero-price" data-i18n="hero_price">💰 Stays from <b>$60/night</b> <span>· sorted cheapest first · no signup</span></div>
-  <div class="hero-cta-wrap">
+    <div class="hero-cta-wrap">
     <button type="button" class="hero-cta" onclick="heroReadyPlan()"><span>⚡</span><span data-i18n="hero_cta">Get My Ready Plan — Free</span><span>→</span></button>
     <div class="hero-cta-hint" id="heroCtaHint">One tap: stay, drive time, top picks &amp; total cost for this weekend.</div>
   </div>
+  <div class="hero-urgency" id="heroUrgency" data-i18n="hero_urgency">🚗 Leaving this Saturday? Your ready plan takes 30 seconds.</div>
+  <div class="hero-price" data-i18n="hero_price">💰 Stays from <b>$60/night</b> <span>· sorted cheapest first · no signup</span></div>
   <div class="hero-sample">
     <img src="/pins/plan-miami.png" alt="Sample wkndo ready plan for a Fort Lauderdale weekend — stays from $90 per night, estimated total about $419 for two people" width="92" height="138" decoding="async">
     <div>
@@ -174,7 +174,7 @@ img,svg,canvas,video{max-width:100%}
   <button onclick="goMode()" style="width:100%;padding:16px 20px;background:linear-gradient(135deg,#2D8C6A,#1a5a40);color:#fff;border:none;border-radius:18px;font-size:1rem;font-weight:700;cursor:pointer;margin-top:12px;margin-bottom:4px;display:flex;align-items:center;justify-content:center;gap:8px;box-shadow:0 4px 16px rgba(45,140,106,0.35);">
     <span data-i18n="btn_plan">Plan My Weekend</span> <span style="font-size:1rem;">→</span>
   </button>
-  <button onclick="oneTapWeekend()" style="width:100%;padding:13px 20px;background:#fff;color:#2D8C6A;border:2px solid #2D8C6A;border-radius:18px;font-size:0.88rem;font-weight:700;cursor:pointer;margin-top:10px;display:flex;align-items:center;justify-content:center;gap:7px;">
+  <button onclick="oneTapWeekend()" style="width:100%;padding:10px 20px;background:none;color:#4a8a68;border:none;font-size:0.82rem;text-decoration:underline;font-weight:700;cursor:pointer;margin-top:10px;display:flex;align-items:center;justify-content:center;gap:7px;">
     <span>⚡</span><span data-i18n="btn_onetap">One-Tap Weekend</span>
   </button>
   <div style="text-align:center;font-size:0.68rem;color:#88a898;margin-top:6px;margin-bottom:12px;" data-i18n="ftr_caption">Escape · Explore · or Be Surprised</div>
@@ -449,7 +449,7 @@ img,svg,canvas,video{max-width:100%}
   </div>
   <div class="rbody" id="rBody"></div>
 </div>
-<script src="/wkndo-app.js?v=20261225-dynamic-plan" defer></script>
+<script src="/wkndo-app.js?v=20261226-conversion" defer></script>
 <footer class="wk-footer" style="text-align:center;padding:22px 16px 30px;font-size:.8rem;color:#4a7a5a;border-top:1px solid #e3efe7;margin-top:24px;line-height:1.9">© 2026 wkndo.com — Free weekend trip planner<br><a href="/contact.html" style="color:#1e7a52;font-weight:700">Contact us</a> · <a href="https://www.facebook.com/profile.php?id=61596626117574" target="_blank" rel="noopener" style="color:#1e7a52">Facebook</a> · <a href="https://www.pinterest.com/wkndo/" target="_blank" rel="noopener" style="color:#1e7a52">Pinterest</a></footer>
 <script>
 /* hero retention: Saturday urgency + Ready Plan CTA wiring */
@@ -479,5 +479,7 @@ if(typeof pickCity==="function"){
   };
 }
 </script>
+<div id="stickyReadyCta" style="display:none;position:fixed;left:12px;right:12px;bottom:12px;z-index:999;max-width:560px;margin:0 auto"><button type="button" onclick="heroReadyPlan()" style="width:100%;padding:15px;background:linear-gradient(135deg,#F5A623,#e05a2b);color:#fff;border:none;border-radius:100px;font-size:1rem;font-weight:800;cursor:pointer;box-shadow:0 8px 24px rgba(224,90,43,.45)">⚡ Get My Ready Plan — Free</button></div>
+<script>(function(){var bar=document.getElementById("stickyReadyCta");function upd(){var home=document.getElementById("homeScreen");var on=home&&home.classList.contains("on");bar.style.display=(on&&window.scrollY>520)?"block":"none"}window.addEventListener("scroll",upd,{passive:true});setInterval(upd,600);upd()})();</script>
 </body>
 </html>
