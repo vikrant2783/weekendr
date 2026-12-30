@@ -261,3 +261,5 @@ function init(THREE){
   }
   if(document.readyState==="loading")document.addEventListener("DOMContentLoaded",init);else init();
 })();
+function showDD(){showAllCities();var inp=document.getElementById("homeCity");if(inp&&window.innerWidth<640){setTimeout(function(){inp.scrollIntoView({block:"start",behavior:"smooth"})},50)}}
+function hideDD(){setTimeout(function(){var dd=document.getElementById("cityDD");dd&&(dd.className="city-dd")},350)}
